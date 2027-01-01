@@ -1,0 +1,49 @@
+{
+  "total": 50462,
+  "splits": {
+    "train": 36670,
+    "test": 7175,
+    "dev": 6617
+  },
+  "sources": {
+    "gold_span": 5134,
+    "negative": 1975,
+    "ledgar": 43353
+  },
+  "num_labels": 29,
+  "labels": {
+    "amendment": 1986,
+    "assignment": 2131,
+    "audit_rights": 1012,
+    "boilerplate": 4158,
+    "compliance": 1817,
+    "confidentiality": 1151,
+    "counterparts": 2832,
+    "definitions": 1078,
+    "dispute_resolution": 2407,
+    "entire_agreement": 3040,
+    "exclusivity": 277,
+    "expenses": 1567,
+    "governing_law": 4122,
+    "indemnification": 1364,
+    "insurance": 1752,
+    "intellectual_property": 1757,
+    "jurisdiction": 842,
+    "limitation_of_liability": 688,
+    "non_compete": 216,
+    "non_solicitation": 113,
+    "notices": 2852,
+    "other": 1975,
+    "payment_terms": 1614,
+    "pricing": 1177,
+    "taxes": 2316,
+    "term": 1840,
+    "termination": 1443,
+    "waiver": 1534,
+    "warranty": 1401
+  },
+  "duplicates_removed": 855,
+  "ledgar_train_rows": 37743,
+  "ledgar_test_rows": 6391,
+  "ledgar_dev_rows": 5663
+}

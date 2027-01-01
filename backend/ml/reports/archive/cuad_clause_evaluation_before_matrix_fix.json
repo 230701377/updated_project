@@ -1,0 +1,1121 @@
+{
+  "generated_at": "2026-12-08T18:12:51.221000+00:00",
+  "task": "Multi-class clause classification on CUAD gold spans plus same-contract negatives, split by contract 70/15/15.",
+  "dataset": {
+    "path": "C:\\Users\\Veronica\\Desktop\\final papers\\proj\\Contract_Management_System_2z-main\\backend\\ml\\datasets\\cuad_clauses.jsonl",
+    "clause_units": 7183,
+    "test_clause_units": 1000,
+    "test_contracts": 74,
+    "labels": [
+      "assignment",
+      "audit_rights",
+      "exclusivity",
+      "governing_law",
+      "insurance",
+      "intellectual_property",
+      "limitation_of_liability",
+      "non_compete",
+      "non_solicitation",
+      "termination",
+      "warranty",
+      "other"
+    ],
+    "label_counts_test": {
+      "governing_law": 73,
+      "termination": 33,
+      "assignment": 92,
+      "intellectual_property": 168,
+      "audit_rights": 68,
+      "limitation_of_liability": 91,
+      "warranty": 27,
+      "other": 292,
+      "exclusivity": 51,
+      "non_solicitation": 22,
+      "insurance": 58,
+      "non_compete": 25
+    },
+    "source": {
+      "dataset": "CUAD v1",
+      "citation": "Hendrycks, Burns, Chen, Ball. CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review. NeurIPS 2021 Datasets & Benchmarks. DOI 10.5281/zenodo.4595826",
+      "license": "CC BY 4.0",
+      "folder": "C:\\Users\\Veronica\\Desktop\\final papers\\proj\\CUAD_v1"
+    },
+    "mapping": {
+      "cuad_to_clm": {
+        "Governing Law": "governing_law",
+        "Non-Compete": "non_compete",
+        "Exclusivity": "exclusivity",
+        "No-Solicit Of Employees": "non_solicitation",
+        "No-Solicit Of Customers": "non_solicitation",
+        "Termination For Convenience": "termination",
+        "Anti-Assignment": "assignment",
+        "Audit Rights": "audit_rights",
+        "Cap On Liability": "limitation_of_liability",
+        "Uncapped Liability": "limitation_of_liability",
+        "Warranty Duration": "warranty",
+        "Insurance": "insurance",
+        "Renewal Term": "renewal",
+        "Notice Period To Terminate Renewal": "auto_renewal",
+        "Price Restrictions": "pricing",
+        "License Grant": "intellectual_property",
+        "Ip Ownership Assignment": "intellectual_property",
+        "Joint Ip Ownership": "intellectual_property",
+        "Non-Transferable License": "intellectual_property",
+        "Irrevocable Or Perpetual License": "intellectual_property",
+        "Affiliate License-Licensor": "intellectual_property",
+        "Affiliate License-Licensee": "intellectual_property",
+        "Unlimited/All-You-Can-Eat-License": "intellectual_property",
+        "Document Name": null,
+        "Parties": null,
+        "Agreement Date": null,
+        "Effective Date": null,
+        "Expiration Date": null,
+        "Most Favored Nation": null,
+        "Competitive Restriction Exception": null,
+        "Non-Disparagement": null,
+        "Rofr/Rofo/Rofn": null,
+        "Change Of Control": null,
+        "Revenue/Profit Sharing": null,
+        "Minimum Commitment": null,
+        "Volume Restriction": null,
+        "Source Code Escrow": null,
+        "Post-Termination Services": null,
+        "Liquidated Damages": null,
+        "Covenant Not To Sue": null,
+        "Third Party Beneficiary": null
+      },
+      "unmapped_reasons": {
+        "Document Name": "Metadata field (contract title), not a clause class.",
+        "Parties": "Entity extraction field, not a clause class.",
+        "Agreement Date": "Date extraction field, not a clause class.",
+        "Effective Date": "Date extraction field, not a clause class.",
+        "Expiration Date": "Date extraction field, not a clause class.",
+        "Most Favored Nation": "No matching category in the project taxonomy.",
+        "Competitive Restriction Exception": "Exception to a mapped clause; would contradict non_compete.",
+        "Non-Disparagement": "No matching category in the project taxonomy.",
+        "Rofr/Rofo/Rofn": "No matching category in the project taxonomy.",
+        "Change Of Control": "No matching category in the project taxonomy.",
+        "Revenue/Profit Sharing": "No matching category in the project taxonomy.",
+        "Minimum Commitment": "Purchase commitment; no matching clause category.",
+        "Volume Restriction": "No matching category in the project taxonomy.",
+        "Source Code Escrow": "No matching category in the project taxonomy.",
+        "Post-Termination Services": "No matching category in the project taxonomy.",
+        "Liquidated Damages": "No matching category in the project taxonomy.",
+        "Covenant Not To Sue": "No matching category in the project taxonomy.",
+        "Third Party Beneficiary": "No matching category in the project taxonomy."
+      },
+      "labels_used": [
+        "assignment",
+        "audit_rights",
+        "exclusivity",
+        "governing_law",
+        "insurance",
+        "intellectual_property",
+        "limitation_of_liability",
+        "non_compete",
+        "non_solicitation",
+        "termination",
+        "warranty",
+        "other"
+      ],
+      "excluded_low_support": {
+        "auto_renewal": {
+          "train": 12,
+          "dev": 1
+        },
+        "pricing": {
+          "test": 5,
+          "train": 14,
+          "dev": 5
+        },
+        "renewal": {
+          "test": 7,
+          "train": 71,
+          "dev": 19
+        }
+      },
+      "min_train_per_class": 40,
+      "min_test_per_class": 15
+    },
+    "splits": {
+      "contracts": 510,
+      "contracts_by_split": {
+        "train": 360,
+        "dev": 75,
+        "test": 75
+      },
+      "clause_units": 7183,
+      "units_by_split": {
+        "train": 5066,
+        "test": 1000,
+        "dev": 1117
+      },
+      "gold_spans_available": 13823,
+      "dropped": {
+        "unmapped_spans": 7175,
+        "too_short": 67,
+        "too_long": 56,
+        "duplicate": 515,
+        "ambiguous_overlap": 674
+      }
+    },
+    "negatives_per_contract": 4
+  },
+  "model": {
+    "version": "combined-clause-clf-v2",
+    "chosen_model": "logreg_c4_balanced",
+    "trained_at": "2026-12-08T17:07:45.691736+00:00",
+    "threshold": 0.45,
+    "dev_metrics": {
+      "logreg_c4_balanced": {
+        "samples": 6617,
+        "accuracy": 0.9151,
+        "macro_f1": 0.8975,
+        "weighted_f1": 0.9143,
+        "precision_macro": 0.8975
+      },
+      "logreg_c1_balanced": {
+        "samples": 6617,
+        "accuracy": 0.9068,
+        "macro_f1": 0.8879,
+        "weighted_f1": 0.9059,
+        "precision_macro": 0.8879
+      },
+      "complement_nb": {
+        "samples": 6617,
+        "accuracy": 0.8397,
+        "macro_f1": 0.773,
+        "weighted_f1": 0.8274,
+        "precision_macro": 0.773
+      }
+    }
+  },
+  "clause_level": {
+    "baseline": {
+      "samples": 1000,
+      "correct": 382,
+      "accuracy": 0.382,
+      "accuracy_ci95": [
+        0.3524,
+        0.4125
+      ],
+      "macro_f1": 0.2956,
+      "weighted_f1": 0.3603,
+      "per_class": {
+        "assignment": {
+          "precision": 0.5625,
+          "recall": 0.4891,
+          "f1": 0.5233,
+          "support": 92
+        },
+        "audit_rights": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 68
+        },
+        "exclusivity": {
+          "precision": 0.2097,
+          "recall": 0.2549,
+          "f1": 0.2301,
+          "support": 51
+        },
+        "governing_law": {
+          "precision": 0.3865,
+          "recall": 0.863,
+          "f1": 0.5339,
+          "support": 73
+        },
+        "insurance": {
+          "precision": 1.0,
+          "recall": 0.1207,
+          "f1": 0.2154,
+          "support": 58
+        },
+        "intellectual_property": {
+          "precision": 0.6042,
+          "recall": 0.1726,
+          "f1": 0.2685,
+          "support": 168
+        },
+        "limitation_of_liability": {
+          "precision": 0.8387,
+          "recall": 0.2857,
+          "f1": 0.4262,
+          "support": 91
+        },
+        "non_compete": {
+          "precision": 0.1404,
+          "recall": 0.32,
+          "f1": 0.1951,
+          "support": 25
+        },
+        "non_solicitation": {
+          "precision": 0.1221,
+          "recall": 0.7273,
+          "f1": 0.2092,
+          "support": 22
+        },
+        "termination": {
+          "precision": 1.0,
+          "recall": 0.1818,
+          "f1": 0.3077,
+          "support": 33
+        },
+        "warranty": {
+          "precision": 0.16,
+          "recall": 0.1481,
+          "f1": 0.1538,
+          "support": 27
+        },
+        "other": {
+          "precision": 0.4231,
+          "recall": 0.5651,
+          "f1": 0.4839,
+          "support": 292
+        }
+      }
+    },
+    "improved": {
+      "samples": 1000,
+      "correct": 799,
+      "accuracy": 0.799,
+      "accuracy_ci95": [
+        0.773,
+        0.8227
+      ],
+      "macro_f1": 0.8233,
+      "weighted_f1": 0.8345,
+      "per_class": {
+        "assignment": {
+          "precision": 0.9111,
+          "recall": 0.8913,
+          "f1": 0.9011,
+          "support": 92
+        },
+        "audit_rights": {
+          "precision": 0.9315,
+          "recall": 1.0,
+          "f1": 0.9645,
+          "support": 68
+        },
+        "exclusivity": {
+          "precision": 0.7826,
+          "recall": 0.7059,
+          "f1": 0.7423,
+          "support": 51
+        },
+        "governing_law": {
+          "precision": 0.9851,
+          "recall": 0.9041,
+          "f1": 0.9429,
+          "support": 73
+        },
+        "insurance": {
+          "precision": 1.0,
+          "recall": 0.9138,
+          "f1": 0.955,
+          "support": 58
+        },
+        "intellectual_property": {
+          "precision": 0.8926,
+          "recall": 0.7917,
+          "f1": 0.8391,
+          "support": 168
+        },
+        "limitation_of_liability": {
+          "precision": 0.9506,
+          "recall": 0.8462,
+          "f1": 0.8953,
+          "support": 91
+        },
+        "non_compete": {
+          "precision": 0.56,
+          "recall": 0.56,
+          "f1": 0.56,
+          "support": 25
+        },
+        "non_solicitation": {
+          "precision": 0.9091,
+          "recall": 0.9091,
+          "f1": 0.9091,
+          "support": 22
+        },
+        "termination": {
+          "precision": 0.7297,
+          "recall": 0.8182,
+          "f1": 0.7714,
+          "support": 33
+        },
+        "warranty": {
+          "precision": 0.6667,
+          "recall": 0.5926,
+          "f1": 0.6275,
+          "support": 27
+        },
+        "other": {
+          "precision": 0.8449,
+          "recall": 0.7089,
+          "f1": 0.7709,
+          "support": 292
+        }
+      }
+    },
+    "significance": {
+      "baseline_only_correct": 61,
+      "improved_only_correct": 478,
+      "statistic": 321.0686,
+      "p_value": 0.0
+    },
+    "per_class_delta": {
+      "assignment": {
+        "support": 92,
+        "baseline_f1": 0.5233,
+        "improved_f1": 0.9011,
+        "delta_f1": 0.3778,
+        "improved_precision": 0.9111,
+        "improved_recall": 0.8913
+      },
+      "audit_rights": {
+        "support": 68,
+        "baseline_f1": 0.0,
+        "improved_f1": 0.9645,
+        "delta_f1": 0.9645,
+        "improved_precision": 0.9315,
+        "improved_recall": 1.0
+      },
+      "exclusivity": {
+        "support": 51,
+        "baseline_f1": 0.2301,
+        "improved_f1": 0.7423,
+        "delta_f1": 0.5122,
+        "improved_precision": 0.7826,
+        "improved_recall": 0.7059
+      },
+      "governing_law": {
+        "support": 73,
+        "baseline_f1": 0.5339,
+        "improved_f1": 0.9429,
+        "delta_f1": 0.409,
+        "improved_precision": 0.9851,
+        "improved_recall": 0.9041
+      },
+      "insurance": {
+        "support": 58,
+        "baseline_f1": 0.2154,
+        "improved_f1": 0.955,
+        "delta_f1": 0.7396,
+        "improved_precision": 1.0,
+        "improved_recall": 0.9138
+      },
+      "intellectual_property": {
+        "support": 168,
+        "baseline_f1": 0.2685,
+        "improved_f1": 0.8391,
+        "delta_f1": 0.5706,
+        "improved_precision": 0.8926,
+        "improved_recall": 0.7917
+      },
+      "limitation_of_liability": {
+        "support": 91,
+        "baseline_f1": 0.4262,
+        "improved_f1": 0.8953,
+        "delta_f1": 0.4691,
+        "improved_precision": 0.9506,
+        "improved_recall": 0.8462
+      },
+      "non_compete": {
+        "support": 25,
+        "baseline_f1": 0.1951,
+        "improved_f1": 0.56,
+        "delta_f1": 0.3649,
+        "improved_precision": 0.56,
+        "improved_recall": 0.56
+      },
+      "non_solicitation": {
+        "support": 22,
+        "baseline_f1": 0.2092,
+        "improved_f1": 0.9091,
+        "delta_f1": 0.6999,
+        "improved_precision": 0.9091,
+        "improved_recall": 0.9091
+      },
+      "termination": {
+        "support": 33,
+        "baseline_f1": 0.3077,
+        "improved_f1": 0.7714,
+        "delta_f1": 0.4637,
+        "improved_precision": 0.7297,
+        "improved_recall": 0.8182
+      },
+      "warranty": {
+        "support": 27,
+        "baseline_f1": 0.1538,
+        "improved_f1": 0.6275,
+        "delta_f1": 0.4737,
+        "improved_precision": 0.6667,
+        "improved_recall": 0.5926
+      },
+      "other": {
+        "support": 292,
+        "baseline_f1": 0.4839,
+        "improved_f1": 0.7709,
+        "delta_f1": 0.287,
+        "improved_precision": 0.8449,
+        "improved_recall": 0.7089
+      }
+    },
+    "confusion_matrix_baseline": {
+      "labels": [
+        "assignment",
+        "audit_rights",
+        "exclusivity",
+        "governing_law",
+        "insurance",
+        "intellectual_property",
+        "limitation_of_liability",
+        "non_compete",
+        "non_solicitation",
+        "termination",
+        "warranty",
+        "other"
+      ],
+      "matrix": [
+        [
+          45,
+          0,
+          1,
+          6,
+          0,
+          1,
+          0,
+          0,
+          3,
+          0,
+          1,
+          35
+        ],
+        [
+          2,
+          0,
+          3,
+          14,
+          0,
+          2,
+          1,
+          6,
+          13,
+          0,
+          0,
+          27
+        ],
+        [
+          2,
+          0,
+          13,
+          3,
+          0,
+          3,
+          0,
+          9,
+          10,
+          0,
+          2,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          63,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        [
+          1,
+          0,
+          1,
+          9,
+          7,
+          1,
+          1,
+          0,
+          11,
+          0,
+          3,
+          24
+        ],
+        [
+          5,
+          0,
+          21,
+          24,
+          0,
+          29,
+          1,
+          13,
+          15,
+          0,
+          8,
+          52
+        ],
+        [
+          6,
+          0,
+          5,
+          2,
+          0,
+          3,
+          26,
+          2,
+          14,
+          0,
+          0,
+          33
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          8,
+          2,
+          0,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          16,
+          0,
+          0,
+          3
+        ],
+        [
+          8,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          1,
+          0,
+          6,
+          0,
+          13
+        ],
+        [
+          0,
+          0,
+          4,
+          3,
+          0,
+          0,
+          0,
+          4,
+          3,
+          0,
+          4,
+          9
+        ],
+        [
+          9,
+          0,
+          13,
+          33,
+          0,
+          9,
+          1,
+          11,
+          44,
+          0,
+          7,
+          165
+        ]
+      ]
+    },
+    "confusion_matrix_improved": {
+      "labels": [
+        "assignment",
+        "audit_rights",
+        "exclusivity",
+        "governing_law",
+        "insurance",
+        "intellectual_property",
+        "limitation_of_liability",
+        "non_compete",
+        "non_solicitation",
+        "termination",
+        "warranty",
+        "other"
+      ],
+      "matrix": [
+        [
+          82,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          3,
+          0,
+          2
+        ],
+        [
+          0,
+          68,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          36,
+          0,
+          0,
+          3,
+          0,
+          4,
+          2,
+          1,
+          1,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          66,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          53,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          8,
+          1,
+          5,
+          0,
+          0,
+          133,
+          0,
+          3,
+          0,
+          1,
+          0,
+          11
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          77,
+          0,
+          0,
+          1,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          14,
+          0,
+          2,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          20,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          0,
+          0,
+          16,
+          5
+        ],
+        [
+          0,
+          2,
+          4,
+          1,
+          0,
+          6,
+          2,
+          1,
+          0,
+          2,
+          7,
+          207
+        ]
+      ]
+    },
+    "top_confusions_baseline": [
+      {
+        "actual": "intellectual_property",
+        "predicted": "other",
+        "count": 52
+      },
+      {
+        "actual": "other",
+        "predicted": "non_solicitation",
+        "count": 44
+      },
+      {
+        "actual": "assignment",
+        "predicted": "other",
+        "count": 35
+      },
+      {
+        "actual": "limitation_of_liability",
+        "predicted": "other",
+        "count": 33
+      },
+      {
+        "actual": "other",
+        "predicted": "governing_law",
+        "count": 33
+      },
+      {
+        "actual": "audit_rights",
+        "predicted": "other",
+        "count": 27
+      },
+      {
+        "actual": "insurance",
+        "predicted": "other",
+        "count": 24
+      },
+      {
+        "actual": "intellectual_property",
+        "predicted": "governing_law",
+        "count": 24
+      },
+      {
+        "actual": "intellectual_property",
+        "predicted": "exclusivity",
+        "count": 21
+      },
+      {
+        "actual": "intellectual_property",
+        "predicted": "non_solicitation",
+        "count": 15
+      },
+      {
+        "actual": "audit_rights",
+        "predicted": "governing_law",
+        "count": 14
+      },
+      {
+        "actual": "limitation_of_liability",
+        "predicted": "non_solicitation",
+        "count": 14
+      },
+      {
+        "actual": "audit_rights",
+        "predicted": "non_solicitation",
+        "count": 13
+      },
+      {
+        "actual": "intellectual_property",
+        "predicted": "non_compete",
+        "count": 13
+      },
+      {
+        "actual": "termination",
+        "predicted": "other",
+        "count": 13
+      }
+    ],
+    "top_confusions_improved": [
+      {
+        "actual": "intellectual_property",
+        "predicted": "other",
+        "count": 11
+      },
+      {
+        "actual": "intellectual_property",
+        "predicted": "assignment",
+        "count": 8
+      },
+      {
+        "actual": "other",
+        "predicted": "warranty",
+        "count": 7
+      },
+      {
+        "actual": "other",
+        "predicted": "intellectual_property",
+        "count": 6
+      },
+      {
+        "actual": "intellectual_property",
+        "predicted": "exclusivity",
+        "count": 5
+      },
+      {
+        "actual": "limitation_of_liability",
+        "predicted": "other",
+        "count": 5
+      },
+      {
+        "actual": "warranty",
+        "predicted": "other",
+        "count": 5
+      },
+      {
+        "actual": "exclusivity",
+        "predicted": "non_compete",
+        "count": 4
+      },
+      {
+        "actual": "exclusivity",
+        "predicted": "other",
+        "count": 4
+      },
+      {
+        "actual": "non_compete",
+        "predicted": "other",
+        "count": 4
+      },
+      {
+        "actual": "other",
+        "predicted": "exclusivity",
+        "count": 4
+      },
+      {
+        "actual": "assignment",
+        "predicted": "termination",
+        "count": 3
+      },
+      {
+        "actual": "exclusivity",
+        "predicted": "intellectual_property",
+        "count": 3
+      },
+      {
+        "actual": "intellectual_property",
+        "predicted": "non_compete",
+        "count": 3
+      },
+      {
+        "actual": "limitation_of_liability",
+        "predicted": "intellectual_property",
+        "count": 3
+      }
+    ]
+  },
+  "leakage_check": {
+    "test_clauses": 1000,
+    "exact_text_seen_in_train": 4,
+    "share": 0.004,
+    "interpretation": "Splits are by contract. A non-zero share is cross-contract boilerplate (e.g. the same 'governed by the laws of Delaware' sentence appearing in two contracts); it is reported so the effect on the score is visible."
+  },
+  "extraction": {
+    "test_contracts": 74,
+    "gold_spans_considered": 832,
+    "gold_spans_found_in_extracted_clauses": 654,
+    "recall": 0.7861,
+    "per_category": {
+      "assignment": {
+        "hit": 75,
+        "total": 93,
+        "recall": 0.8065
+      },
+      "audit_rights": {
+        "hit": 57,
+        "total": 68,
+        "recall": 0.8382
+      },
+      "exclusivity": {
+        "hit": 53,
+        "total": 69,
+        "recall": 0.7681
+      },
+      "governing_law": {
+        "hit": 45,
+        "total": 73,
+        "recall": 0.6164
+      },
+      "insurance": {
+        "hit": 48,
+        "total": 58,
+        "recall": 0.8276
+      },
+      "intellectual_property": {
+        "hit": 201,
+        "total": 247,
+        "recall": 0.8138
+      },
+      "limitation_of_liability": {
+        "hit": 86,
+        "total": 108,
+        "recall": 0.7963
+      },
+      "non_compete": {
+        "hit": 20,
+        "total": 28,
+        "recall": 0.7143
+      },
+      "non_solicitation": {
+        "hit": 19,
+        "total": 23,
+        "recall": 0.8261
+      },
+      "termination": {
+        "hit": 23,
+        "total": 35,
+        "recall": 0.6571
+      },
+      "warranty": {
+        "hit": 27,
+        "total": 30,
+        "recall": 0.9
+      }
+    },
+    "clauses_per_contract": {
+      "median": 35,
+      "min": 2,
+      "max": 286
+    },
+    "clause_size_chars": {
+      "median": 550,
+      "max": 35191,
+      "total_clauses": 3061
+    },
+    "note": "A gold span counts as found only if its exact normalised text appears inside one extracted clause body. This measures the regex heading extractor independently of the classifier."
+  },
+  "document_level": {
+    "test_contracts": 74,
+    "task": "Binary presence of each clause category per contract.",
+    "end_to_end_current_extractor": {
+      "note": "Clauses produced by app.services.ai.clauses.extract_clauses, i.e. the deployed path. One long clause receives one label, so recall here is dominated by segmentation granularity, not by the classifier.",
+      "baseline": {
+        "tp": 196,
+        "fp": 134,
+        "fn": 160,
+        "tn": 324,
+        "precision": 0.5939,
+        "recall": 0.5506,
+        "f1": 0.5714
+      },
+      "improved": {
+        "tp": 214,
+        "fp": 72,
+        "fn": 142,
+        "tn": 386,
+        "precision": 0.7483,
+        "recall": 0.6011,
+        "f1": 0.6667
+      }
+    },
+    "segmentation_matched_windows": {
+      "note": "Both classifiers score identical ~400-character sentence windows, so the comparison isolates the classifier from the extractor.",
+      "baseline": {
+        "tp": 283,
+        "fp": 237,
+        "fn": 73,
+        "tn": 221,
+        "precision": 0.5442,
+        "recall": 0.7949,
+        "f1": 0.6461
+      },
+      "improved": {
+        "tp": 335,
+        "fp": 192,
+        "fn": 21,
+        "tn": 266,
+        "precision": 0.6357,
+        "recall": 0.941,
+        "f1": 0.7588
+      }
+    }
+  }
+}

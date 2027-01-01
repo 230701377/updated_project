@@ -1,0 +1,472 @@
+{
+  "task": "Intrinsic RAG retrieval/citation evaluation on the deployed corpus.",
+  "method": "Questions are generated from a clause heading plus a distinctive phrase; gold evidence is the source clause. Cross-clause questions pair two categories in the same contract.",
+  "corpus": {
+    "clauses": 4405,
+    "contracts": 80
+  },
+  "single_clause_global": {
+    "questions": 80,
+    "retrieval_recall_at_1": 0.05,
+    "retrieval_recall_at_5": 0.325,
+    "citation_accuracy": 0.325,
+    "page_citation_accuracy": 0.9875,
+    "answer_phrase_recall": 0.1,
+    "answer_support": 0.723,
+    "answers_supported_rate": 0.925
+  },
+  "single_clause_contract_scoped": {
+    "retrieval_recall_at_1": 0.3875,
+    "retrieval_recall_at_5": 0.7,
+    "citation_accuracy": 0.7,
+    "page_citation_accuracy": 1.0,
+    "answers_supported_rate": 0.875
+  },
+  "single_clause_phrase_grounded": {
+    "retrieval_recall_at_1": 0.8375,
+    "retrieval_recall_at_5": 0.9125,
+    "citation_accuracy": 0.9125
+  },
+  "cross_clause": {
+    "questions": 40,
+    "global_both_clauses_retrieved": 0.0,
+    "global_at_least_one_retrieved": 0.0,
+    "scoped_both_clauses_retrieved": 0.225,
+    "scoped_at_least_one_retrieved": 0.675
+  },
+  "examples": [
+    {
+      "question": "What does the contract say about Definitions.?",
+      "gold_clause_id": "3dc05f15-5555-4cd7-9660-1d3bd5519e5c",
+      "gold_contract_id": "42b5166e-dbbb-4d39-9f44-294bc8aa61df",
+      "gold_page": 1,
+      "gold_phrase": "Party the Recipient whether orally or in",
+      "retrieved": [
+        "0fcd9356-64c4-4340-852a-0bcff60bc0b4",
+        "3a4ee84e-91d8-4188-9338-6c01386d931a",
+        "04665d5d-002f-4bf1-b901-5b65a230d875",
+        "a1e3dbb4-23fc-4310-954f-ce2d74ca4bff",
+        "dc506097-afe3-4f27-b9b5-742929f10e21"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "page_cited": true,
+      "answer_contains_phrase": false,
+      "answer_support": 0.667,
+      "answer_tokens_supported": true
+    },
+    {
+      "question": "What does the contract say about Obligations of Recipient.?",
+      "gold_clause_id": "9ff0bc4b-d766-4ae3-b0db-ed01dd5c24e1",
+      "gold_contract_id": "42b5166e-dbbb-4d39-9f44-294bc8aa61df",
+      "gold_page": 1,
+      "gold_phrase": "of evaluating a potential business relationship between",
+      "retrieved": [
+        "baa31438-d166-4118-b36e-11a8dc5ef9d4",
+        "2c30c951-e30b-4ac9-bf41-4625a3398c18",
+        "56ea63de-177f-45da-918a-a8eff8b05769",
+        "67b1f502-3ada-4648-aa03-cdab2b549173",
+        "7ab018c5-a723-4380-9e3f-bbb9516048db"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "page_cited": true,
+      "answer_contains_phrase": false,
+      "answer_support": 0.882,
+      "answer_tokens_supported": true
+    },
+    {
+      "question": "What does the contract say about Exclusions.?",
+      "gold_clause_id": "2c30c951-e30b-4ac9-bf41-4625a3398c18",
+      "gold_contract_id": "42b5166e-dbbb-4d39-9f44-294bc8aa61df",
+      "gold_page": 1,
+      "gold_phrase": "Recipient b was already known to the",
+      "retrieved": [
+        "04665d5d-002f-4bf1-b901-5b65a230d875",
+        "8fa07d1e-8c59-4470-85d1-06a78d18d224",
+        "71cb8450-ba87-423e-bbaa-48213ddce69b",
+        "a7454d9d-1a61-4dfe-b1ee-09cbfbd16423",
+        "2129b649-9599-4fb8-bfbb-95ab48056927"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "page_cited": true,
+      "answer_contains_phrase": false,
+      "answer_support": 0.143,
+      "answer_tokens_supported": false
+    },
+    {
+      "question": "What does the contract say about This Agreement and information contained therein is?",
+      "gold_clause_id": "6087919d-3b85-436e-bef1-933d688d73f1",
+      "gold_contract_id": "c02cb559-b046-48f2-9333-f07d211a9ca0",
+      "gold_page": 1,
+      "gold_phrase": "Vendor except under written agreement by the",
+      "retrieved": [
+        "d444a1e7-412e-4094-9b36-6b3486c0781b",
+        "8406b589-9188-40da-a2fa-7efd311c0222",
+        "8a3e9083-5aed-4fbc-91f5-d051735d7ca7",
+        "be2cb890-7837-499d-b9b9-f4ab85b58d21",
+        "1d7f58d9-6c23-4ca0-867e-bd40224d1d0f"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "page_cited": true,
+      "answer_contains_phrase": true,
+      "answer_support": 0.81,
+      "answer_tokens_supported": true
+    },
+    {
+      "question": "What does the contract say about Governing Law.?",
+      "gold_clause_id": "39e5792e-e4b6-4160-b2ea-af193faa0b06",
+      "gold_contract_id": "42b5166e-dbbb-4d39-9f44-294bc8aa61df",
+      "gold_page": 1,
+      "gold_phrase": "the State of Delaware without regard to",
+      "retrieved": [
+        "91c56916-84f3-408c-aff1-79b1c904f91c",
+        "13b2f839-1086-4aec-a248-232590b29bf8",
+        "83609148-2c20-44db-ac0a-b7f3e8ccc95e",
+        "4ff9256b-75e9-4b07-b90f-019161b28651",
+        "14186d87-e894-4510-8a3e-59d8ef077067"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "page_cited": true,
+      "answer_contains_phrase": false,
+      "answer_support": 0.632,
+      "answer_tokens_supported": true
+    },
+    {
+      "question": "What does the contract say about Entire Agreement.?",
+      "gold_clause_id": "246b6720-6461-4931-a428-6685a28e8f20",
+      "gold_contract_id": "42b5166e-dbbb-4d39-9f44-294bc8aa61df",
+      "gold_page": 1,
+      "gold_phrase": "to the subject matter hereof and supersedes",
+      "retrieved": [
+        "246b6720-6461-4931-a428-6685a28e8f20",
+        "d6b1223f-d0de-43fd-8f29-a206c7c21d00",
+        "5946d5e0-8f6c-494f-ab8e-2b815ce7f10e",
+        "97b92117-90e2-47f5-bc01-2b1588484307",
+        "fbb9ba5c-19d7-4d1c-9965-1959719f8187"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "page_cited": true,
+      "answer_contains_phrase": true,
+      "answer_support": 0.857,
+      "answer_tokens_supported": true
+    },
+    {
+      "question": "What does the contract say about 15.3.4. For a period of?",
+      "gold_clause_id": "e073351b-b18e-4f74-a72d-b6213ef9293d",
+      "gold_contract_id": "2db93add-d724-465f-ae58-cf6a547e594e",
+      "gold_page": 1,
+      "gold_phrase": "including the failure to maintain or procure",
+      "retrieved": [
+        "60eefc5d-e333-4a8d-9e4a-bdd806003a49",
+        "db4c52b4-381d-45ae-b5a1-262e58f1495f",
+        "958de60e-58c5-41eb-b94d-976eec1348bf",
+        "04ce86b4-ea42-465c-9f7c-4fa139b8bf7e",
+        "7bde36f7-4875-4b13-83b5-81f0854b1aba"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "page_cited": true,
+      "answer_contains_phrase": false,
+      "answer_support": 0.8,
+      "answer_tokens_supported": true
+    },
+    {
+      "question": "What does the contract say about Term.?",
+      "gold_clause_id": "fd7ab4b8-facd-4d04-bc61-15798fd28cba",
+      "gold_contract_id": "6a2741e6-a767-45bd-98cf-6daafdace513",
+      "gold_page": 1,
+      "gold_phrase": "This Agreement will automatically renew for additional",
+      "retrieved": [
+        "6dd7583f-37c4-4b11-8f06-d85a082566a9",
+        "00feb6b6-7c90-4f23-b939-053e0a78d7b5",
+        "2129b649-9599-4fb8-bfbb-95ab48056927",
+        "549a7529-77d5-4357-826a-1bb446474eed",
+        "1da9b10b-600f-4434-9c8d-85713ea50ab0"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "page_cited": true,
+      "answer_contains_phrase": false,
+      "answer_support": 0.625,
+      "answer_tokens_supported": true
+    },
+    {
+      "question": "What does the contract say about Fees and Payment.?",
+      "gold_clause_id": "71cb8450-ba87-423e-bbaa-48213ddce69b",
+      "gold_contract_id": "6a2741e6-a767-45bd-98cf-6daafdace513",
+      "gold_page": 1,
+      "gold_phrase": "are payable Net 30 from the invoice",
+      "retrieved": [
+        "9f3586ac-8a33-40d1-84f4-e5dcbd98c42a",
+        "a9cfd65a-8278-4517-b1f0-7aeae8717983",
+        "ce3ef135-11a2-44f3-8e16-be238c369139",
+        "ec293e3b-1f1f-4c98-aec9-134ba837767a",
+        "438f54db-61c4-4ee1-aa6e-948977b605c5"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": false,
+      "page_cited": true,
+      "answer_contains_phrase": false,
+      "answer_support": 0.879,
+      "answer_tokens_supported": true
+    },
+    {
+      "question": "What does the contract say about Service Levels.?",
+      "gold_clause_id": "60ea5171-7c5a-4142-aabf-6da61189cc2d",
+      "gold_contract_id": "6a2741e6-a767-45bd-98cf-6daafdace513",
+      "gold_page": 1,
+      "gold_phrase": "on a rolling 30 day basis Service",
+      "retrieved": [
+        "e1a26f0a-0c7b-4d5f-ac74-36c61cb97030",
+        "60ea5171-7c5a-4142-aabf-6da61189cc2d",
+        "91573dc0-b285-4d79-8cbb-552c22597a7a",
+        "19af2689-cee3-4c6d-bd3d-5b644207691a",
+        "b4506b12-e1e2-418a-8b04-e482898460f2"
+      ],
+      "hit_at_1": false,
+      "hit_at_5": true,
+      "page_cited": true,
+      "answer_contains_phrase": false,
+      "answer_support": 0.842,
+      "answer_tokens_supported": true
+    }
+  ],
+  "cross_examples": [
+    {
+      "question": "How do the termination and governing law provisions interact?",
+      "gold_clause_ids": [
+        "cef8e029-dd1a-496a-bfeb-323f83e9e481",
+        "39e5792e-e4b6-4160-b2ea-af193faa0b06"
+      ],
+      "gold_pages": [
+        1,
+        1
+      ],
+      "retrieved": [
+        "13b2f839-1086-4aec-a248-232590b29bf8",
+        "4ff9256b-75e9-4b07-b90f-019161b28651",
+        "172c3d48-876f-47d7-92e5-ea44835d17fa",
+        "14186d87-e894-4510-8a3e-59d8ef077067",
+        "80f42562-5bf3-463a-bb40-3af0ae7896f5",
+        "2648e118-b346-478c-8647-1cd037286583",
+        "91c56916-84f3-408c-aff1-79b1c904f91c",
+        "83609148-2c20-44db-ac0a-b7f3e8ccc95e"
+      ],
+      "both_retrieved": false,
+      "one_retrieved": false
+    },
+    {
+      "question": "How do the termination and governing law provisions interact?",
+      "gold_clause_ids": [
+        "878bc500-9525-435d-9723-ded150eb8ada",
+        "720babac-3d6d-4fb2-a7e7-d2f4302a94ef"
+      ],
+      "gold_pages": [
+        1,
+        1
+      ],
+      "retrieved": [
+        "13b2f839-1086-4aec-a248-232590b29bf8",
+        "4ff9256b-75e9-4b07-b90f-019161b28651",
+        "172c3d48-876f-47d7-92e5-ea44835d17fa",
+        "14186d87-e894-4510-8a3e-59d8ef077067",
+        "80f42562-5bf3-463a-bb40-3af0ae7896f5",
+        "2648e118-b346-478c-8647-1cd037286583",
+        "91c56916-84f3-408c-aff1-79b1c904f91c",
+        "83609148-2c20-44db-ac0a-b7f3e8ccc95e"
+      ],
+      "both_retrieved": false,
+      "one_retrieved": false
+    },
+    {
+      "question": "How do the termination and governing law provisions interact?",
+      "gold_clause_ids": [
+        "7ee4cf33-d5ef-49fe-b60a-ddd469d348e1",
+        "dea006cc-e22c-4d00-9806-535c987da205"
+      ],
+      "gold_pages": [
+        1,
+        2
+      ],
+      "retrieved": [
+        "13b2f839-1086-4aec-a248-232590b29bf8",
+        "4ff9256b-75e9-4b07-b90f-019161b28651",
+        "172c3d48-876f-47d7-92e5-ea44835d17fa",
+        "14186d87-e894-4510-8a3e-59d8ef077067",
+        "80f42562-5bf3-463a-bb40-3af0ae7896f5",
+        "2648e118-b346-478c-8647-1cd037286583",
+        "91c56916-84f3-408c-aff1-79b1c904f91c",
+        "83609148-2c20-44db-ac0a-b7f3e8ccc95e"
+      ],
+      "both_retrieved": false,
+      "one_retrieved": false
+    },
+    {
+      "question": "How do the termination and governing law provisions interact?",
+      "gold_clause_ids": [
+        "66e6f071-d6bc-4d96-8a12-5eb6e5e04071",
+        "c984c63b-cae3-4b99-8704-bdc08ab95aac"
+      ],
+      "gold_pages": [
+        1,
+        1
+      ],
+      "retrieved": [
+        "13b2f839-1086-4aec-a248-232590b29bf8",
+        "4ff9256b-75e9-4b07-b90f-019161b28651",
+        "172c3d48-876f-47d7-92e5-ea44835d17fa",
+        "14186d87-e894-4510-8a3e-59d8ef077067",
+        "80f42562-5bf3-463a-bb40-3af0ae7896f5",
+        "2648e118-b346-478c-8647-1cd037286583",
+        "91c56916-84f3-408c-aff1-79b1c904f91c",
+        "83609148-2c20-44db-ac0a-b7f3e8ccc95e"
+      ],
+      "both_retrieved": false,
+      "one_retrieved": false
+    },
+    {
+      "question": "How do the termination and governing law provisions interact?",
+      "gold_clause_ids": [
+        "0e397df1-3da4-4d5e-b276-1200f3f4eef2",
+        "a8db0537-84a7-4bee-8e84-eff90101d934"
+      ],
+      "gold_pages": [
+        1,
+        1
+      ],
+      "retrieved": [
+        "13b2f839-1086-4aec-a248-232590b29bf8",
+        "4ff9256b-75e9-4b07-b90f-019161b28651",
+        "172c3d48-876f-47d7-92e5-ea44835d17fa",
+        "14186d87-e894-4510-8a3e-59d8ef077067",
+        "80f42562-5bf3-463a-bb40-3af0ae7896f5",
+        "2648e118-b346-478c-8647-1cd037286583",
+        "91c56916-84f3-408c-aff1-79b1c904f91c",
+        "83609148-2c20-44db-ac0a-b7f3e8ccc95e"
+      ],
+      "both_retrieved": false,
+      "one_retrieved": false
+    },
+    {
+      "question": "How do the termination and governing law provisions interact?",
+      "gold_clause_ids": [
+        "fa30c897-76c2-45f9-8c82-1273e3d2701f",
+        "9f4618d1-eeb3-47ee-a1ae-0ac1476a4f3e"
+      ],
+      "gold_pages": [
+        1,
+        1
+      ],
+      "retrieved": [
+        "13b2f839-1086-4aec-a248-232590b29bf8",
+        "4ff9256b-75e9-4b07-b90f-019161b28651",
+        "172c3d48-876f-47d7-92e5-ea44835d17fa",
+        "14186d87-e894-4510-8a3e-59d8ef077067",
+        "80f42562-5bf3-463a-bb40-3af0ae7896f5",
+        "2648e118-b346-478c-8647-1cd037286583",
+        "91c56916-84f3-408c-aff1-79b1c904f91c",
+        "83609148-2c20-44db-ac0a-b7f3e8ccc95e"
+      ],
+      "both_retrieved": false,
+      "one_retrieved": false
+    },
+    {
+      "question": "How do the termination and governing law provisions interact?",
+      "gold_clause_ids": [
+        "821c4111-c120-4056-b847-6c8120264a53",
+        "068b71d7-5cbe-4b0f-b8b9-cee503b76701"
+      ],
+      "gold_pages": [
+        1,
+        1
+      ],
+      "retrieved": [
+        "13b2f839-1086-4aec-a248-232590b29bf8",
+        "4ff9256b-75e9-4b07-b90f-019161b28651",
+        "172c3d48-876f-47d7-92e5-ea44835d17fa",
+        "14186d87-e894-4510-8a3e-59d8ef077067",
+        "80f42562-5bf3-463a-bb40-3af0ae7896f5",
+        "2648e118-b346-478c-8647-1cd037286583",
+        "91c56916-84f3-408c-aff1-79b1c904f91c",
+        "83609148-2c20-44db-ac0a-b7f3e8ccc95e"
+      ],
+      "both_retrieved": false,
+      "one_retrieved": false
+    },
+    {
+      "question": "How do the termination and governing law provisions interact?",
+      "gold_clause_ids": [
+        "1851f9cb-e6f4-484c-a0bb-13055658da4b",
+        "061cddd2-71b3-4973-bab7-56e44ca93093"
+      ],
+      "gold_pages": [
+        1,
+        1
+      ],
+      "retrieved": [
+        "13b2f839-1086-4aec-a248-232590b29bf8",
+        "4ff9256b-75e9-4b07-b90f-019161b28651",
+        "172c3d48-876f-47d7-92e5-ea44835d17fa",
+        "14186d87-e894-4510-8a3e-59d8ef077067",
+        "80f42562-5bf3-463a-bb40-3af0ae7896f5",
+        "2648e118-b346-478c-8647-1cd037286583",
+        "91c56916-84f3-408c-aff1-79b1c904f91c",
+        "83609148-2c20-44db-ac0a-b7f3e8ccc95e"
+      ],
+      "both_retrieved": false,
+      "one_retrieved": false
+    },
+    {
+      "question": "How do the termination and governing law provisions interact?",
+      "gold_clause_ids": [
+        "4fdeb74f-f288-493e-9d0d-e91e82036ae4",
+        "5c0fb650-eb20-43e1-a4b3-06a5c9e8dd73"
+      ],
+      "gold_pages": [
+        1,
+        1
+      ],
+      "retrieved": [
+        "13b2f839-1086-4aec-a248-232590b29bf8",
+        "4ff9256b-75e9-4b07-b90f-019161b28651",
+        "172c3d48-876f-47d7-92e5-ea44835d17fa",
+        "14186d87-e894-4510-8a3e-59d8ef077067",
+        "80f42562-5bf3-463a-bb40-3af0ae7896f5",
+        "2648e118-b346-478c-8647-1cd037286583",
+        "91c56916-84f3-408c-aff1-79b1c904f91c",
+        "83609148-2c20-44db-ac0a-b7f3e8ccc95e"
+      ],
+      "both_retrieved": false,
+      "one_retrieved": false
+    },
+    {
+      "question": "How do the termination and governing law provisions interact?",
+      "gold_clause_ids": [
+        "2f430b7e-1ce2-405a-8b3d-299490ea6a0a",
+        "4fd6e415-d0a7-4d0d-8c84-ad0ce954887b"
+      ],
+      "gold_pages": [
+        1,
+        1
+      ],
+      "retrieved": [
+        "13b2f839-1086-4aec-a248-232590b29bf8",
+        "4ff9256b-75e9-4b07-b90f-019161b28651",
+        "172c3d48-876f-47d7-92e5-ea44835d17fa",
+        "14186d87-e894-4510-8a3e-59d8ef077067",
+        "80f42562-5bf3-463a-bb40-3af0ae7896f5",
+        "2648e118-b346-478c-8647-1cd037286583",
+        "91c56916-84f3-408c-aff1-79b1c904f91c",
+        "83609148-2c20-44db-ac0a-b7f3e8ccc95e"
+      ],
+      "both_retrieved": false,
+      "one_retrieved": false
+    }
+  ],
+  "limitations": "Automatically constructed questions measure retrieval and citation, not legal reasoning quality; a human-annotated set (LegalBench-RAG) is still required for an external claim."
+}

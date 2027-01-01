@@ -1,0 +1,9 @@
+{
+  "generated_at": "2026-12-10T11:10:23.228844+00:00",
+  "status": "unavailable",
+  "model_key": "legal-bert",
+  "reason": "torch and transformers are not installed. Install them with `pip install -r requirements-experimental.txt`. The rest of the system does not need them.",
+  "note": "A transformer baseline was not measured. The paper must not report a transformer number until this status becomes 'available' and the measurement is rerun.",
+  "install": "pip install -r requirements-experimental.txt",
+  "allow_download_env": "NEURAL_BASELINE_ALLOW_DOWNLOAD=1"
+}

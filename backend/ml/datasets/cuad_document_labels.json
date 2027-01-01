@@ -1,0 +1,5198 @@
+{
+  "2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "ACCELERATEDTECHNOLOGIESHOLDINGCORP_04_24_2003-EX-10.13-JOINT VENTURE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "audit_rights": 1
+    }
+  },
+  "ACCURAYINC_09_01_2010-EX-10.31-DISTRIBUTOR AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "ADAPTIMMUNETHERAPEUTICSPLC_04_06_2017-EX-10.11-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "ADMA BioManufacturing, LLC -  Amendment #3 to Manufacturing Agreement ": {
+    "split": "train",
+    "labels": {
+      "limitation_of_liability": 1
+    }
+  },
+  "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "intellectual_property": 1
+    }
+  },
+  "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT(1)": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "AFSALABANCORPINC_08_01_1996-EX-1.1-AGENCY AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "AIRTECHINTERNATIONALGROUPINC_05_08_2000-EX-10.4-FRANCHISE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "ALAMOGORDOFINANCIALCORP_12_16_1999-EX-1-AGENCY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "ALCOSTORESINC_12_14_2005-EX-10.26-AGENCY AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "termination": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1
+    }
+  },
+  "ALLIANCEBANCORPINCOFPENNSYLVANIA_10_18_2006-EX-1.2-AGENCY AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "insurance": 1
+    }
+  },
+  "ALLISONTRANSMISSIONHOLDINGSINC_12_15_2014-EX-99.1-COOPERATION AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "insurance": 1
+    }
+  },
+  "AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "ANIXABIOSCIENCESINC_06_09_2020-EX-10.1-COLLABORATION AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "ARMSTRONGFLOORING,INC_01_07_2019-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "ASHWORTHINC_01_29_1999-EX-10.(D)-PROMOTION AGREEMENT AND NANTZ COMMUNICATIONS, INC.": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "insurance": 1
+    }
+  },
+  "ASIANDRAGONGROUPINC_08_11_2005-EX-10.5-Reseller Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "ASPIRITYHOLDINGSLLC_05_07_2012-EX-10.6-OUTSOURCING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "ATENTOSA_07_06_2020-EX-99.1-JOINT FILING AGREEMENT": {
+    "split": "train",
+    "labels": {}
+  },
+  "ATHENSBANCSHARESCORP_11_02_2009-EX-1.2-AGENCY AGREEMENT , 2009": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1
+    }
+  },
+  "AULAMERICANUNITTRUST_04_24_2020-EX-99.8.77-SERVICING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "AgapeAtpCorp_20191202_10-KA_EX-10.1_11911128_EX-10.1_Supply Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "Antares Pharma, Inc. - Manufacturing Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "Apollo Endosurgery - Manufacturing and Supply Agreement": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement": {
+    "split": "train",
+    "labels": {
+      "intellectual_property": 1
+    }
+  },
+  "ArcaUsTreasuryFund_20200207_N-2_EX-99.K5_11971930_EX-99.K5_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "ArconicRolledProductsCorp_20191217_10-12B_EX-2.7_11923804_EX-2.7_Trademark License Agreement": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1
+    }
+  },
+  "ArmstrongFlooringInc_20190107_8-K_EX-10.2_11471795_EX-10.2_Intellectual Property Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "ArtaraTherapeuticsInc_20200110_8-K_EX-10.5_11943350_EX-10.5_License Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "AtnInternationalInc_20191108_10-Q_EX-10.1_11878541_EX-10.1_Maintenance Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement1": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement2": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "BANGIINC_05_25_2005-EX-10-Premium Managed Hosting Agreement": {
+    "split": "test",
+    "labels": {}
+  },
+  "BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "BELLRINGBRANDS,INC_02_07_2020-EX-10.18-MASTER SUPPLY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "intellectual_property": 1
+    }
+  },
+  "BIOAMBERINC_04_10_2013-EX-10.34-DEVELOPMENT AGREEMENT (1)": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "BIOAMBERINC_04_10_2013-EX-10.34-DEVELOPMENT AGREEMENT - First Amendment": {
+    "split": "test",
+    "labels": {}
+  },
+  "BIOCEPTINC_08_19_2013-EX-10-COLLABORATION AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "BIOFRONTERAAG_04_29_2019-EX-4.17-SUPPLY AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "BLACKBOXSTOCKSINC_08_05_2014-EX-10.1-DISTRIBUTOR AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "BLACKROCKMUNIHOLDINGSINVESTMENTQUALITYFUND_04_07_2020-EX-99.01-JOINT FILING AGREEMENT": {
+    "split": "train",
+    "labels": {}
+  },
+  "BLACKSTONEGSOLONG-SHORTCREDITINCOMEFUND_05_11_2020-EX-99.(K)(1)-SERVICE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "BLUEFLYINC_03_27_2002-EX-10.27-e-business Hosting Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "BLUEHILLSBANCORP,INC_05_20_2014-EX-1.1-AGENCY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "BLUEROCKRESIDENTIALGROWTHREIT,INC_06_01_2016-EX-1.1-AGENCY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "BNLFINANCIALCORP_03_30_2007-EX-10.8-OUTSOURCING AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "pricing": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "assignment": 1
+    }
+  },
+  "BONTONSTORESINC_04_20_2018-EX-99.3-AGENCY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "BUFFALOWILDWINGSINC_06_05_1998-EX-10.3-FRANCHISE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement1": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement2": {
+    "split": "train",
+    "labels": {}
+  },
+  "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement3": {
+    "split": "train",
+    "labels": {}
+  },
+  "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement4": {
+    "split": "train",
+    "labels": {}
+  },
+  "BerkshireHillsBancorpInc_20120809_10-Q_EX-10.16_7708169_EX-10.16_Endorsement Agreement": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "BizzingoInc_20120322_8-K_EX-10.17_7504499_EX-10.17_Endorsement Agreement": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "BloomEnergyCorp_20180321_DRSA (on S-1)_EX-10_11240356_EX-10_Maintenance Agreement": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "BravatekSolutionsInc_20170418_8-K_EX-10.1_10205739_EX-10.1_Reseller Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "CARDAX,INC_08_19_2014-EX-10.1-COLLABORATION AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "CCAINDUSTRIESINC_04_14_2014-EX-10.1-OUTSOURCING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "CERES,INC_01_25_2012-EX-10.20-Collaboration Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "CHANGEPOINTCORP_03_08_2000-EX-10.6-LICENSE AND HOSTING AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "CHAPARRALRESOURCESINC_03_30_2000-EX-10.66-TRANSPORTATION CONTRACT": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "CHEETAHMOBILEINC_04_22_2014-EX-10.43-Cooperation Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "intellectual_property": 1
+    }
+  },
+  "CHERRYHILLMORTGAGEINVESTMENTCORP_09_26_2013-EX-10.1-Strategic Alliance Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "CHINARECYCLINGENERGYCORP_11_14_2013-EX-10.6-Cooperation Agreement": {
+    "split": "train",
+    "labels": {}
+  },
+  "CHIPMOSTECHNOLOGIESBERMUDALTD_04_18_2016-EX-4.72-Strategic Alliance Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "COOLTECHNOLOGIES,INC_10_25_2017-EX-10.71-Strategic Alliance Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1
+    }
+  },
+  "CORALGOLDRESOURCES,LTD_05_28_2020-EX-4.1-CONSULTING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "CURAEGISTECHNOLOGIES,INC_05_26_2010-EX-1-CORPORATE SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "audit_rights": 1
+    }
+  },
+  "CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement2": {
+    "split": "test",
+    "labels": {}
+  },
+  "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement3": {
+    "split": "train",
+    "labels": {}
+  },
+  "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement4": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "termination": 1,
+      "warranty": 1
+    }
+  },
+  "CcRealEstateIncomeFundadv_20181205_POS 8C_EX-99.(H)(3)_11447739_EX-99.(H)(3)_Marketing Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "Cerus Corporation - FIRST AMEND TO SUPPLY AND MANUFACTURING AGREEMENT": {
+    "split": "train",
+    "labels": {}
+  },
+  "ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "ClickstreamCorp_20200330_1-A_EX1A-6 MAT CTRCT_12089935_EX1A-6 MAT CTRCT_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "warranty": 1
+    }
+  },
+  "CnsPharmaceuticalsInc_20200326_8-K_EX-10.1_12079626_EX-10.1_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "audit_rights": 1
+    }
+  },
+  "CoherusBiosciencesInc_20200227_10-K_EX-10.29_12021376_EX-10.29_Development Agreement": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "Columbia Laboratories, (Bermuda) Ltd. - AMEND NO. 2 TO MANUFACTURING AND SUPPLY AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "CybergyHoldingsInc_20140520_10-Q_EX-10.27_8605784_EX-10.27_Affiliate Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1
+    }
+  },
+  "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "DRIVENDELIVERIES,INC_05_22_2020-EX-10.4-CONSULTING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "DRKOOPCOMINC_04_21_1999-EX-10.28-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "DYNTEKINC_07_30_1999-EX-10-ONLINE HOSTING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1
+    }
+  },
+  "DataCallTechnologies_20060918_SB-2A_EX-10.9_944510_EX-10.9_Content License Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1
+    }
+  },
+  "DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "ELANDIAINTERNATIONALINC_04_25_2007-EX-10.21-Outsourcing Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "pricing": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1
+    }
+  },
+  "ELFBEAUTY,INC_07_02_2020-EX-10.1-COOPERATION AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "EMERALDHEALTHTHERAPEUTICSINC_06_10_2020-EX-4.5-CONSULTING AGREEMENT - DR. GAETANO MORELLO N.D. INC.": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1
+    }
+  },
+  "ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "ENTERPRISEPRODUCTSPARTNERSLP_07_08_1998-EX-10.3-TRANSPORTATION CONTRACT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "pricing": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "ENTRUSTINC_07_24_1998-EX-10.5-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "EUROPEANMICROHOLDINGSINC_03_06_1998-EX-10.6-DISTRIBUTOR AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "EbixInc_20010515_10-Q_EX-10.3_4049767_EX-10.3_Co-Branding Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "EcoScienceSolutionsInc_20171117_8-K_EX-10.1_10956472_EX-10.1_Endorsement Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "EcoScienceSolutionsInc_20180406_8-K_EX-10.1_11135398_EX-10.1_Sponsorship Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "insurance": 1
+    }
+  },
+  "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "pricing": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "EhaveInc_20190515_20-F_EX-4.44_11678816_EX-4.44_License Agreement_ Reseller Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "ElPolloLocoHoldingsInc_20200306_10-K_EX-10.16_12041700_EX-10.16_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "insurance": 1
+    }
+  },
+  "EmbarkComInc_19991008_S-1A_EX-10.10_6487661_EX-10.10_Co-Branding Agreement": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "EmeraldHealthBioceuticalsInc_20200218_1-A_EX1A-6 MAT CTRCT_11987205_EX1A-6 MAT CTRCT_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1
+    }
+  },
+  "EmmisCommunicationsCorp_20191125_8-K_EX-10.6_11906433_EX-10.6_Marketing Agreement": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "ExactSciencesCorp_20180822_8-K_EX-10.1_11331629_EX-10.1_Promotion Agreement": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_AMENDMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_POWEROF": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_SECONDAMENDMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "FIBROGENINC_10_01_2014-EX-10.11-COLLABORATION AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "FIDELITYNATIONALINFORMATIONSERVICES,INC_08_05_2009-EX-10.3-INTELLECTUAL PROPERTY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "FLOTEKINDUSTRIESINCCN_05_09_2019-EX-10.1-SUPPLY AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "FOUNDATIONMEDICINE,INC_02_02_2015-EX-10.2-Collaboration Agreement": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "FTENETWORKS,INC_02_18_2016-EX-99.4-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "FUSIONPHARMACEUTICALSINC_06_05_2020-EX-10.17-Supply Agreement - FUSION": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "FerroglobePlc_20150624_F-4A_EX-10.20_9154746_EX-10.20_Outsourcing Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement": {
+    "split": "train",
+    "labels": {
+      "termination": 1,
+      "intellectual_property": 1
+    }
+  },
+  "FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "insurance": 1
+    }
+  },
+  "FuelcellEnergyInc_20191106_8-K_EX-10.1_11868007_EX-10.1_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "FulucaiProductionsLtd_20131223_10-Q_EX-10.9_8368347_EX-10.9_Content License Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1
+    }
+  },
+  "FuseMedicalInc_20190321_10-K_EX-10.43_11575454_EX-10.43_Distributor Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "GAINSCOINC_01_21_2010-EX-10.41-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "termination": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "intellectual_property": 1
+    }
+  },
+  "GALERATHERAPEUTICS,INC_02_14_2020-EX-99.A-JOINT FILING AGREEMENT": {
+    "split": "train",
+    "labels": {}
+  },
+  "GIGGLESN_HUGS,INC_06_23_2016-EX-10.2-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "assignment": 1
+    }
+  },
+  "GOCALLINC_03_30_2000-EX-10.7-Promotion Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "GOLDRESOURCECORP_12_11_2008-EX-10.1-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "GOOSEHEADINSURANCE,INC_04_02_2018-EX-10.6-Franchise Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "GRIDIRONBIONUTRIENTS,INC_02_05_2020-EX-10.3-SUPPLY AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1
+    }
+  },
+  "GSITECHNOLOGYINC_11_16_2009-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT between SONY ELECTRONICS INC. and GSI TECHNOLOGY, INC.": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1
+    }
+  },
+  "GSVINC_05_15_1998-EX-10-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "GWG HOLDINGS, INC. - ORDERLY MARKETING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1
+    }
+  },
+  "GarrettMotionInc_20181001_8-K_EX-2.4_11364532_EX-2.4_Intellectual Property Agreement": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "GentechHoldingsInc_20190808_1-A_EX1A-6 MAT CTRCT_11776814_EX1A-6 MAT CTRCT_Distributor Agreement": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "pricing": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "GlobalTechnologiesGroupInc_20050928_10KSB_EX-10.9_4148808_EX-10.9_Content License Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement1": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement2": {
+    "split": "train",
+    "labels": {
+      "exclusivity": 1,
+      "intellectual_property": 1
+    }
+  },
+  "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement3": {
+    "split": "train",
+    "labels": {
+      "intellectual_property": 1
+    }
+  },
+  "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement4": {
+    "split": "dev",
+    "labels": {}
+  },
+  "GopageCorp_20140221_10-K_EX-10.1_8432966_EX-10.1_Content License Agreement": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "pricing": 1,
+      "intellectual_property": 1
+    }
+  },
+  "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.8_11951679_EX-10.8_Service Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "GridironBionutrientsInc_20171206_8-K_EX-10.2_10972556_EX-10.2_Endorsement Agreement": {
+    "split": "train",
+    "labels": {}
+  },
+  "HALITRON,INC_03_01_2005-EX-10.15-SPONSORSHIP AND DEVELOPMENT AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "HC2HOLDINGS,INC_05_14_2020-EX-10.1-COOPERATION AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1)": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "pricing": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT - Escrow Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "insurance": 1
+    }
+  },
+  "HOLIDAYRVSUPERSTORESINC_04_15_2002-EX-10.13-ENDORSEMENT AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "HOSPITALITYINVESTORSTRUST,INC_04_07_2014-EX-10.26-FRANCHISE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "HUBEIMINKANGPHARMACEUTICALLTD_09_19_2006-EX-10.1-OUTSOURCING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "HYDRONTECHNOLOGIESINC_03_31_1997-EX-10.47-SPONSORSHIP AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "insurance": 1
+    }
+  },
+  "HYPERIONSOFTWARECORP_09_28_1994-EX-10.47-EXCLUSIVE DISTRIBUTOR AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "HealthcentralCom_19991108_S-1A_EX-10.27_6623292_EX-10.27_Co-Branding Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "HerImports_20161018_8-KA_EX-10.14_9765707_EX-10.14_Maintenance Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "HertzGroupRealtyTrustInc_20190920_S-11A_EX-10.8_11816941_EX-10.8_Trademark License Agreement": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "HfEnterprisesInc_20191223_S-1_EX-10.22_11931299_EX-10.22_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "ICORECONNECTINC_10_13_2010-EX-7.1-Strategic Alliance Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "IDREAMSKYTECHNOLOGYLTD_07_03_2014-EX-10.39-Cooperation Agreement on Mobile Game Business": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "non_compete": 1,
+      "assignment": 1
+    }
+  },
+  "IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1
+    }
+  },
+  "IMAGEWARESYSTEMSINC_12_20_1999-EX-10.22-MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "IMMUNOMEDICSINC_08_07_2019-EX-10.1-PROMOTION AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "IMPCOTECHNOLOGIESINC_04_15_2003-EX-10.65-JOINT VENTURE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "audit_rights": 1
+    }
+  },
+  "INGEVITYCORP_05_16_2016-EX-10.5-INTELLECTUAL PROPERTY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "termination": 1,
+      "intellectual_property": 1
+    }
+  },
+  "INKTOMICORP_06_08_1998-EX-10.14-SOFTWARE HOSTING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "INNOVIVA,INC_08_07_2014-EX-10.1-COLLABORATION AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1
+    }
+  },
+  "INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "IOVANCEBIOTHERAPEUTICS,INC_08_03_2017-EX-10.1-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "IPAYMENT,INC_05_14_2007-EX-10.1-SPONSORSHIP AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "IVILLAGEINC_03_17_1999-EX-10.16-SPONSORSHIP AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "IbioInc_20200313_8-K_EX-10.1_12052678_EX-10.1_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "IdeanomicsInc_20151124_8-K_EX-10.2_9354744_EX-10.2_Content License Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "ImineCorp_20180725_S-1_EX-10.5_11275970_EX-10.5_Distributor Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "ImpresseCorp_20000322_S-1A_EX-10.11_5199234_EX-10.11_Co-Branding Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "InmodeLtd_20190729_F-1A_EX-10.9_11743243_EX-10.9_Manufacturing Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "InnerscopeHearingTechnologiesInc_20181109_8-K_EX-10.6_11419704_EX-10.6_Distributor Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "IntegrityFunds_20200121_485BPOS_EX-99.E UNDR CONTR_11948727_EX-99.E UNDR CONTR_Service Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "audit_rights": 1
+    }
+  },
+  "IntegrityMediaInc_20010329_10-K405_EX-10.17_2373875_EX-10.17_Co-Branding Agreement": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1
+    }
+  },
+  "InvendaCorp_20000828_S-1A_EX-10.2_2588206_EX-10.2_Co-Branding Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "IpassInc_20181203_8-K_EX-99.1_11445874_EX-99.1_Reseller Agreement": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "JINGWEIINTERNATIONALLTD_10_04_2007-EX-10.7-INTELLECTUAL PROPERTY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "JOINTCORP_09_19_2014-EX-10.15-FRANCHISE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "KALLOINC_11_03_2011-EX-10.1-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "KENTUCKYUTILITIESCO_03_25_2003-EX-10.65-TRANSPORTATION AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "KIROMICBIOPHARMA,INC_04_08_2020-EX-10.28-JOINT VENTURE AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "insurance": 1
+    }
+  },
+  "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "KNOWLABS,INC_08_15_2005-EX-10-INTELLECTUAL PROPERTY AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "intellectual_property": 1
+    }
+  },
+  "KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part1": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part2": {
+    "split": "train",
+    "labels": {
+      "non_solicitation": 1
+    }
+  },
+  "KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "pricing": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "LECLANCHE\u0301 S.A. - JOINT DEVELOPMENT AND MARKETING AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "insurance": 1
+    }
+  },
+  "LEGACYTECHNOLOGYHOLDINGS,INC_12_09_2005-EX-10.2-DISTRIBUTOR AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "insurance": 1
+    }
+  },
+  "LEJUHOLDINGSLTD_03_12_2014-EX-10.34-INTERNET CHANNEL COOPERATION AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1
+    }
+  },
+  "LIGHTBRIDGECORP_11_23_2015-EX-10.26-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1
+    }
+  },
+  "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "pricing": 1,
+      "intellectual_property": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "LOGANSROADHOUSEINC_03_27_1998-EX-10.17-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "insurance": 1
+    }
+  },
+  "LOOKSMARTLTD_07_20_2012-EX-99.(D)(I)-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "LUCIDINC_04_15_2011-EX-10.9-DISTRIBUTOR AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "LeadersonlineInc_20000427_S-1A_EX-10.8_4991089_EX-10.8_Co-Branding Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "LegacyEducationAllianceInc_20141110_8-K_EX-10.9_8828866_EX-10.9_Endorsement Agreement": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1
+    }
+  },
+  "LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement1": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement2": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "LifewayFoodsInc_20160316_10-K_EX-10.24_9489766_EX-10.24_Endorsement Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "LinkPlusCorp_20050802_8-K_EX-10_3240252_EX-10_Affiliate Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "LiquidmetalTechnologiesInc_20200205_8-K_EX-10.1_11968198_EX-10.1_Development Agreement": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Supply Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "Loop Industries, Inc. - Marketing Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "MACY_S,INC_05_11_2020-EX-99.4-JOINT FILING AGREEMENT": {
+    "split": "train",
+    "labels": {}
+  },
+  "MANAKOASERVICESCORP_11_21_2007-EX-7.5-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1
+    }
+  },
+  "MANUFACTURERSSERVICESLTD_06_05_2000-EX-10.14-OUTSOURCING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "MARSHALLHOLDINGSINTERNATIONAL,INC_04_14_2004-EX-10.15-ENDORSEMENT AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "MARTINMIDSTREAMPARTNERSLP_01_23_2004-EX-10.3-TRANSPORTATION SERVICES AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "MEDALISTDIVERSIFIEDREIT,INC_05_18_2020-EX-10.1-CONSULTING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "insurance": 1
+    }
+  },
+  "MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "MEETGROUP,INC_06_29_2017-EX-10.1-COOPERATION AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "MERCATAINC_03_09_2000-EX-10.21-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "MERITLIFEINSURANCECO_06_19_2020-EX-10.(XIV)-MASTER SERVICES AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "MFAFINANCIAL,INC_07_06_2020-EX-99.D-JOINT FILING AGREEMENT": {
+    "split": "train",
+    "labels": {}
+  },
+  "MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "MOELIS_CO_03_24_2014-EX-10.19-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "MOSSIMOINC_04_14_2000-EX-10.14-ENDORSEMENT AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "MOVADOGROUPINC_04_30_2003-EX-10.28-ENDORSEMENT AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "MSCIINC_02_28_2008-EX-10.10-": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "MetLife, Inc. - Remarketing Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "Microgenics Corporation - Collaborative Development and Commercialization Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "MidwestEnergyEmissionsCorp_20080604_8-K_EX-10.2_3093976_EX-10.2_Content License Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "Monsanto Company - SECOND A_R EXCLUSIVE AGENCY AND MARKETING AGREEMENT ": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "MphaseTechnologiesInc_20030911_10-K_EX-10.15_1560667_EX-10.15_Co-Branding Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "MusclepharmCorp_20170208_10-KA_EX-10.38_9893581_EX-10.38_Co-Branding Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "NATIONALPROCESSINGINC_07_18_1996-EX-10.4-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT": {
+    "split": "train",
+    "labels": {}
+  },
+  "NEOMEDIATECHNOLOGIESINC_12_15_2005-EX-16.1-DISTRIBUTOR AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_Amendment": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1
+    }
+  },
+  "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_New": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "NETGEAR,INC_04_21_2003-EX-10.16- AMENDMENT #2 TO THE DISTRIBUTION AGREEMENT": {
+    "split": "train",
+    "labels": {}
+  },
+  "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR": {
+    "split": "dev",
+    "labels": {
+      "exclusivity": 1
+    }
+  },
+  "NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "NETGROCERINC_07_31_1998-EX-10.15-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "NETZEEINC_11_14_2002-EX-10.3-MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "pricing": 1
+    }
+  },
+  "NEXSTARFINANCEHOLDINGSINC_03_27_2002-EX-10.26-OUTSOURCING AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "NOVOINTEGRATEDSCIENCES,INC_12_23_2019-EX-10.1-JOINT VENTURE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "assignment": 1
+    }
+  },
+  "NUVEEN - REMARKETING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "audit_rights": 1
+    }
+  },
+  "NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII_04_10_2020-EX-99.8.KK-SERVICE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1
+    }
+  },
+  "NakedBrandGroupInc_20150731_POS AM (on S-1)_EX-10.75_9196027_EX-10.75_Endorsement Agreement": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "NeoformaInc_19991202_S-1A_EX-10.26_5224521_EX-10.26_Co-Branding Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "NeuroboPharmaceuticalsInc_20190903_S-4_EX-10.36_11802165_EX-10.36_Manufacturing Agreement_ Supply Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "audit_rights": 1,
+      "warranty": 1
+    }
+  },
+  "NlsPharmaceuticsLtd_20200228_F-1_EX-10.14_12029046_EX-10.14_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "NmfSlfIInc_20200115_10-12GA_EX-10.5_11946987_EX-10.5_Trademark License Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1
+    }
+  },
+  "OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "OFGBANCORP_03_28_2007-EX-10.23-OUTSOURCING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT1": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1
+    }
+  },
+  "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT2": {
+    "split": "train",
+    "labels": {}
+  },
+  "OMINTO,INC_03_29_2004-EX-10-RESELLER AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "ON4COMMUNICATIONSINC_07_02_2009-EX-10.1-PROMOTION AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1
+    }
+  },
+  "ONEMAINHOLDINGS,INC_02_20_2020-EX-99.D-JOINT FILING AGREEMENT": {
+    "split": "train",
+    "labels": {}
+  },
+  "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "OPTIMIZEDTRANSPORTATIONMANAGEMENT,INC_07_26_2000-EX-6.6-DISTRIBUTOR AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "warranty": 1
+    }
+  },
+  "ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1
+    }
+  },
+  "OTISWORLDWIDECORP_04_03_2020-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT by and among UNITED TECHNOLOGIES CORPORATION, OTIS WORLDWIDE CORPORATION and CARRIER ~1": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "PACIFICSYSTEMSCONTROLTECHNOLOGYINC_08_24_2000-EX-10.53-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "PANDIONTHERAPEUTICSHOLDCOLLC_05_22_2020-EX-10.17-CONSULTING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "PAXMEDICA,INC_07_02_2020-EX-10.12-Master Service Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "PHLVARIABLEINSURANCECOCT_08_17_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "PLAYAHOTELS_RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun)": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "PRECIGEN,INC_01_22_2020-EX-99.1-JOINT FILING AGREEMENT": {
+    "split": "train",
+    "labels": {}
+  },
+  "PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "intellectual_property": 1
+    }
+  },
+  "PRIMEENERGYRESOURCESCORP_04_02_2007-EX-10.28-COMPLETION AND LIQUIDITY MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "PROFOUNDMEDICALCORP_08_29_2019-EX-4.5-SUPPLY AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "PROLONGINTERNATIONALCORP_03_23_1998-EX-10.16-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "insurance": 1
+    }
+  },
+  "PacificapEntertainmentHoldingsInc_20051115_8-KA_EX-1.01_4300894_EX-1.01_Content License Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "exclusivity": 1,
+      "intellectual_property": 1
+    }
+  },
+  "PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "PaperexchangeComInc_20000322_S-1A_EX-10.4_5202103_EX-10.4_Co-Branding Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "ParatekPharmaceuticalsInc_20170505_10-KA_EX-10.29_10323872_EX-10.29_Outsourcing Agreement": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "pricing": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "PareteumCorp_20081001_8-K_EX-99.1_2654808_EX-99.1_Hosting Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement1": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement2": {
+    "split": "test",
+    "labels": {}
+  },
+  "PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement3": {
+    "split": "train",
+    "labels": {}
+  },
+  "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement1": {
+    "split": "train",
+    "labels": {}
+  },
+  "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "PerformanceSportsBrandsInc_20110909_S-1_EX-10.10_7220214_EX-10.10_Endorsement Agreement": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement1": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3": {
+    "split": "train",
+    "labels": {
+      "non_compete": 1,
+      "non_solicitation": 1
+    }
+  },
+  "PharmagenInc_20120803_8-KA_EX-10.1_7693204_EX-10.1_Endorsement Agreement": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "insurance": 1
+    }
+  },
+  "PhasebioPharmaceuticalsInc_20200330_10-K_EX-10.21_12086810_EX-10.21_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "PhoenixNewMediaLtd_20110421_F-1_EX-10.17_6958322_EX-10.17_Content License Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "PhotronicsInc_20171219_10-QA_EX-10.28_10982650_EX-10.28_Outsourcing Agreement": {
+    "split": "train",
+    "labels": {
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement1": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement2": {
+    "split": "train",
+    "labels": {
+      "non_compete": 1
+    }
+  },
+  "PrecheckHealthServicesInc_20200320_8-K_EX-99.2_12070169_EX-99.2_Distributor Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "termination": 1,
+      "assignment": 1
+    }
+  },
+  "Principal Life Insurance Company - Broker Dealer Marketing and Servicing Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "insurance": 1
+    }
+  },
+  "PrudentialBancorpInc_20170606_8-K_EX-10.4_10474434_EX-10.4_Endorsement Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1
+    }
+  },
+  "QBIOMEDINC_04_08_2020-EX-99.1-JOINT FILING AGREEMENT": {
+    "split": "train",
+    "labels": {}
+  },
+  "QIWI_06_16_2017-EX-99.(D)(2)-COOPERATION AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "Quaker Chemical Corporation - NON COMPETITION AND NON SOLICITATION AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "assignment": 1
+    }
+  },
+  "QuantumGroupIncFl_20090120_8-K_EX-99.2_3672910_EX-99.2_Hosting Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "REGANHOLDINGCORP_03_31_2008-EX-10-LICENSE AND HOSTING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "REWALKROBOTICSLTD_07_10_2014-EX-10.2-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1
+    }
+  },
+  "RISEEDUCATIONCAYMANLTD_04_17_2020-EX-4.23-SERVICE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "assignment": 1
+    }
+  },
+  "RMRGROUPINC_01_22_2020-EX-99.1-JOINT FILING AGREEMENT": {
+    "split": "train",
+    "labels": {}
+  },
+  "ROCKYMOUNTAINCHOCOLATEFACTORY,INC_12_23_2019-EX-10.2-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "insurance": 1
+    }
+  },
+  "RUBIOSRESTAURANTSINC_03_31_2008-EX-10.75-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "RaeSystemsInc_20001114_10-Q_EX-10.57_2631790_EX-10.57_Co-Branding Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "RandWorldwideInc_20010402_8-KA_EX-10.2_2102464_EX-10.2_Co-Branding Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "RangeResourcesLouisianaInc_20150417_8-K_EX-10.5_9045501_EX-10.5_Transportation Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "ReedsInc_20191113_10-Q_EX-10.4_11888303_EX-10.4_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "Reinsurance Group of America, Incorporated - A_R REMARKETING  AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "RemarkHoldingsInc_20081114_10-Q_EX-10.24_2895649_EX-10.24_Content License Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "RevolutionMedicinesInc_20200117_S-1_EX-10.1_11948417_EX-10.1_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_EX-10.18_Supply Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "ReynoldsConsumerProductsInc_20200121_S-1A_EX-10.22_11948918_EX-10.22_Service Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement": {
+    "split": "test",
+    "labels": {}
+  },
+  "RitterPharmaceuticalsInc_20200313_S-4A_EX-10.54_12055220_EX-10.54_Development Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "SANDRIDGEENERGYINC_08_06_2009-EX-10.6-OPERATIONS AND MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "SCOUTCAMINC_05_12_2020-EX-10.22-SERVICES AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1
+    }
+  },
+  "SEASPINEHOLDINGSCORP_10_10_2018-EX-10.1-SUPPLY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1
+    }
+  },
+  "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "termination": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "SFGFINANCIALCORP_05_12_2009-EX-10.1-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1
+    }
+  },
+  "SLINGERBAGINC_05_27_2020-EX-10.7-CONSULTING AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1
+    }
+  },
+  "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT": {
+    "split": "train",
+    "labels": {}
+  },
+  "SONUSCORP_03_12_1997-EX-10.11-SPONSORSHIP AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "SPHERE3DCORP_06_24_2020-EX-10.12-CONSULTING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1
+    }
+  },
+  "SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "insurance": 1
+    }
+  },
+  "SPIENERGYCO,LTD_07_10_2014-EX-10-Cooperation Agreement of 50MWp Photovoltaic Grid-connected Power Generation Project in Yangqiao of~1": {
+    "split": "train",
+    "labels": {}
+  },
+  "SPOKHOLDINGS,INC_06_19_2020-EX-10.1-COOPERATION AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1
+    }
+  },
+  "SPORTHALEYINC_09_29_1997-EX-10.2-10-ENDORSEMENT AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1
+    }
+  },
+  "SPRINGBANKPHARMACEUTICALS,INC_04_08_2020-EX-99.A-JOINT FILING AGREEMENT": {
+    "split": "test",
+    "labels": {}
+  },
+  "STAMPSCOMINC_06_24_1999-EX-10.18-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "STARTECGLOBALCOMMUNICATIONSCORP_11_16_1998-EX-10.30-CONSTRUCTION AND MAINTENANCE AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "SUMMAFOURINC_06_19_1998-EX-10.3-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "SUNTRONCORP_05_17_2006-EX-10.22-MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "SYKESHEALTHPLANSERVICESINC_04_24_1998-EX-10.14-OUTSOURCING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "audit_rights": 1
+    }
+  },
+  "SalesforcecomInc_20171122_10-Q_EX-10.1_10961535_EX-10.1_Reseller Agreement": {
+    "split": "dev",
+    "labels": {}
+  },
+  "ScansourceInc_20190509_10-Q_EX-10.2_11661422_EX-10.2_Distributor Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "ScansourceInc_20190822_10-K_EX-10.39_11793959_EX-10.39_Distributor Agreement": {
+    "split": "train",
+    "labels": {}
+  },
+  "SigaTechnologiesInc_20190603_8-K_EX-10.1_11695818_EX-10.1_Promotion Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "SightLife Surgical, Inc. - STRATEGIC SALES _ MARKETING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "insurance": 1
+    }
+  },
+  "SimplicityEsportsGamingCompany_20181130_8-K_EX-10.1_11444071_EX-10.1_Franchise Agreement": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "SmartRxSystemsInc_20180914_1-A_EX1A-6 MAT CTRCT_11351705_EX1A-6 MAT CTRCT_Distributor Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "Sonos, Inc. - Manufacturing Agreement ": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement1": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement2": {
+    "split": "train",
+    "labels": {}
+  },
+  "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement3": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement4": {
+    "split": "train",
+    "labels": {}
+  },
+  "SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "StaarSurgicalCompany_20180801_10-Q_EX-10.37_11289449_EX-10.37_Distributor Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "SteelVaultCorp_20081224_10-K_EX-10.16_3074935_EX-10.16_Affiliate Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "TALLGRASSENERGY,LP_02_20_2020-EX-99.26-JOINT FILING AGREEMENT": {
+    "split": "test",
+    "labels": {}
+  },
+  "TEARDROPGOLFCO_10_23_1996-EX-10.12-ENDORSEMENT AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1
+    }
+  },
+  "TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "TELKOMSALTD_01_30_2003-EX-10-LICENCE AND MAINTENANCE AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "THERAVANCEBIOPHARMA,INC_05_08_2020-EX-10.2-SERVICE AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "intellectual_property": 1
+    }
+  },
+  "TICKETSCOMINC_06_22_1999-EX-10.22-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "pricing": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "TRANSMONTAIGNEPARTNERSLLC_03_13_2020-EX-10.9-SERVICES AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1
+    }
+  },
+  "TRANSPHORM,INC_02_14_2020-EX-10.12(1)-JOINT VENTURE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1
+    }
+  },
+  "TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "TRIZETTOGROUPINC_08_18_1999-EX-10.17-TECHNICAL INFRASTRUCTURE MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "TRUENORTHENERGYCORP_02_08_2007-EX-10.1-DEVELOPMENT AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "TURNKEYCAPITAL,INC_07_20_2017-EX-1.1-Strategic Alliance Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "TcPipelinesLp_20160226_10-K_EX-99.12_9454048_EX-99.12_Transportation Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "TheglobeComInc_19990503_S-1A_EX-10.20_5416126_EX-10.20_Co-Branding Agreement": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "ThriventVariableInsuranceAccountB_20190701_N-6_EX-99.D(IV)_11720968_EX-99.D(IV)_Endorsement Agreement": {
+    "split": "dev",
+    "labels": {
+      "assignment": 1
+    }
+  },
+  "TodosMedicalLtd_20190328_20-F_EX-4.10_11587157_EX-4.10_Marketing Agreement_ Reseller Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "TubeMediaCorp_20060310_8-K_EX-10.1_513921_EX-10.1_Affiliate Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "UAGHINC_04_14_2004-EX-10.18-MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "pricing": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "UNITEDNATIONALBANCORP_03_03_1999-EX-99-Outsourcing Agreement with the BISYS Group, Inc.": {
+    "split": "train",
+    "labels": {}
+  },
+  "URSCORPNEW_03_17_2014-EX-99-COOPERATION AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "USASYNTHETICFUELCORP_10_21_2010-EX-10.10-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement": {
+    "split": "train",
+    "labels": {
+      "termination": 1,
+      "audit_rights": 1
+    }
+  },
+  "UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "pricing": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "audit_rights": 1
+    }
+  },
+  "VALENCETECHNOLOGYINC_02_14_2003-EX-10-JOINT VENTURE CONTRACT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "insurance": 1
+    }
+  },
+  "VAPOTHERM, INC. - Manufacturing and Supply Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "auto_renewal": 1,
+      "governing_law": 1
+    }
+  },
+  "VAXCYTE,INC_05_22_2020-EX-10.19-SUPPLY AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1
+    }
+  },
+  "VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "VERSOTECHNOLOGIESINC_12_28_2007-EX-99.3-INTELLECTUAL PROPERTY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "intellectual_property": 1
+    }
+  },
+  "VERTEXENERGYINC_08_14_2014-EX-10.24-OPERATION AND MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "VIOLINMEMORYINC_12_12_2012-EX-10.14-SPONSORSHIP AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "VIRGINGALACTICHOLDINGS,INC_04_08_2020-EX-99.1-JOINT FILING STATEMENT": {
+    "split": "dev",
+    "labels": {}
+  },
+  "VIRTUALSCOPICS,INC_11_12_2010-EX-10.1-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "VISIUMTECHNOLOGIES,INC_10_20_2004-EX-10.20-DISTRIBUTOR AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "VITAMINSHOPPECOMINC_09_13_1999-EX-10.26-SPONSORSHIP AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "VIVINT SOLAR, INC. - NON-COMPETITION AGREEMENT": {
+    "split": "train",
+    "labels": {}
+  },
+  "VNUE,INC_07_10_2015-EX-10.1-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "VerizonAbsLlc_20200123_8-K_EX-10.4_11952335_EX-10.4_Service Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "VertexEnergyInc_20200113_8-K_EX-10.1_11943624_EX-10.1_Marketing Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "audit_rights": 1
+    }
+  },
+  "VgrabCommunicationsInc_20200129_10-K_EX-10.33_11958828_EX-10.33_Development Agreement": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "intellectual_property": 1,
+      "warranty": 1
+    }
+  },
+  "VirtuosoSurgicalInc_20191227_1-A_EX1A-6 MAT CTRCT_11933379_EX1A-6 MAT CTRCT_License Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "VitalibisInc_20180316_8-K_EX-10.2_11100168_EX-10.2_Hosting Agreement": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "pricing": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "VnueInc_20150914_8-K_EX-10.1_9259571_EX-10.1_Promotion Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1
+    }
+  },
+  "WARNERCHILCOTTPLC_12_31_2003-EX-4.36-DEVELOPMENT AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "WARNINGMANAGEMENTSERVICESINC_12_10_1999-EX-10-ENDORSEMENT AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "intellectual_property": 1
+    }
+  },
+  "WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "WESTERN COPPER - NON-COMPETITION AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1
+    }
+  },
+  "WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "insurance": 1
+    }
+  },
+  "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement": {
+    "split": "train",
+    "labels": {
+      "intellectual_property": 1
+    }
+  },
+  "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT": {
+    "split": "dev",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "non_solicitation": 1,
+      "termination": 1,
+      "intellectual_property": 1,
+      "insurance": 1
+    }
+  },
+  "WatchitMediaInc_20061201_8-K_EX-10.1_4148672_EX-10.1_Content License Agreement": {
+    "split": "train",
+    "labels": {
+      "exclusivity": 1
+    }
+  },
+  "WaterNowInc_20191120_10-Q_EX-10.12_11900227_EX-10.12_Distributor Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "WebmdHealthCorp_20050908_S-1A_EX-10.7_1027007_EX-10.7_Content License Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "WestPharmaceuticalServicesInc_20200116_8-K_EX-10.1_11947529_EX-10.1_Supply Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "XACCT Technologies, Inc.SUPPORT AND MAINTENANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "XENCORINC_10_25_2013-EX-10.24-COLLABORATION AGREEMENT (3)": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1,
+      "insurance": 1
+    }
+  },
+  "XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "exclusivity": 1,
+      "intellectual_property": 1
+    }
+  },
+  "XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement": {
+    "split": "train",
+    "labels": {
+      "intellectual_property": 1,
+      "insurance": 1
+    }
+  },
+  "XYBERNAUTCORP_07_12_2002-EX-4-SPONSORSHIP AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "governing_law": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "intellectual_property": 1
+    }
+  },
+  "XpresspaGroupInc_20190401_10-K_EX-10.28_11599457_EX-10.28_Marketing Agreement": {
+    "split": "train",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "exclusivity": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "limitation_of_liability": 1
+    }
+  },
+  "ZONDWINDSYSTEMPARTNERSLTDSERIES85-B_04_03_2006-EX-10-MANAGEMENT AND MAINTENANCE AGREEMENT": {
+    "split": "test",
+    "labels": {}
+  },
+  "ZogenixInc_20190509_10-Q_EX-10.2_11663313_EX-10.2_Distributor Agreement": {
+    "split": "train",
+    "labels": {
+      "governing_law": 1,
+      "non_compete": 1,
+      "exclusivity": 1,
+      "termination": 1,
+      "assignment": 1,
+      "intellectual_property": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "insurance": 1
+    }
+  },
+  "Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT": {
+    "split": "test",
+    "labels": {
+      "renewal": 1,
+      "auto_renewal": 1,
+      "governing_law": 1,
+      "non_solicitation": 1,
+      "assignment": 1,
+      "audit_rights": 1,
+      "limitation_of_liability": 1,
+      "warranty": 1
+    }
+  },
+  "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement": {
+    "split": "train",
+    "labels": {
+      "insurance": 1
+    }
+  }
+}

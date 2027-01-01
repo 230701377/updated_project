@@ -1,0 +1,1128 @@
+{
+  "version": "1.0",
+  "default_company_role": "supplier",
+  "company_roles": [
+    "supplier",
+    "service_provider",
+    "customer",
+    "purchaser"
+  ],
+  "contract_type_aliases": {
+    "nda": "nda",
+    "non disclosure agreement": "nda",
+    "non-disclosure agreement": "nda",
+    "mutual nda": "nda",
+    "msa": "msa",
+    "master services agreement": "msa",
+    "master service agreement": "msa",
+    "sow": "sow",
+    "statement of work": "sow",
+    "vendor": "vendor",
+    "vendor agreement": "vendor",
+    "vendor services agreement": "vendor",
+    "supplier agreement": "vendor",
+    "service": "service",
+    "service agreement": "service",
+    "services agreement": "service"
+  },
+  "choice": {
+    "nda": "nda_standard",
+    "msa": "msa_standard",
+    "sow": "sow_standard",
+    "vendor": "vendor_standard",
+    "service": "service_standard"
+  },
+  "templates": [
+    {
+      "template_key": "nda_standard",
+      "name": "Standard NDA",
+      "document_title": "Mutual Non-Disclosure Agreement",
+      "contract_type": "nda",
+      "description": "Mutual non-disclosure agreement for two parties sharing confidential information before or during a business discussion.",
+      "company_roles": [
+        "supplier",
+        "service_provider",
+        "customer",
+        "purchaser"
+      ],
+      "required_clauses": [
+        "confidentiality",
+        "term",
+        "governing_law"
+      ],
+      "recommended_clauses": [
+        "notices",
+        "entire_agreement",
+        "severability",
+        "amendment"
+      ],
+      "expected_clause_categories": [
+        "confidentiality",
+        "term",
+        "governing_law",
+        "notices",
+        "entire_agreement",
+        "amendment",
+        "severability"
+      ],
+      "role_party_labels": {
+        "supplier": {
+          "our_label": "Party",
+          "counterparty_label": "Party",
+          "customer_label": "Party",
+          "provider_label": "Party"
+        },
+        "service_provider": {
+          "our_label": "Party",
+          "counterparty_label": "Party",
+          "customer_label": "Party",
+          "provider_label": "Party"
+        },
+        "customer": {
+          "our_label": "Party",
+          "counterparty_label": "Party",
+          "customer_label": "Party",
+          "provider_label": "Party"
+        },
+        "purchaser": {
+          "our_label": "Party",
+          "counterparty_label": "Party",
+          "customer_label": "Party",
+          "provider_label": "Party"
+        }
+      },
+      "preamble": "This Mutual Non-Disclosure Agreement (this \"Agreement\") is entered into as of {{effective_date}} (the \"Effective Date\") between {{our_company_name}} and {{counterparty_name}} (each a \"Party\" and together the \"Parties\").",
+      "fields": [
+        {
+          "key": "our_company_name",
+          "label": "Our company name",
+          "type": "text",
+          "required": true,
+          "max_length": 200
+        },
+        {
+          "key": "counterparty_name",
+          "label": "Counterparty name",
+          "type": "text",
+          "required": true,
+          "max_length": 200
+        },
+        {
+          "key": "effective_date",
+          "label": "Effective date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "confidentiality_years",
+          "label": "Confidentiality period (years)",
+          "type": "number",
+          "required": true,
+          "integer": true,
+          "min": 1,
+          "max": 10,
+          "default": 3
+        },
+        {
+          "key": "governing_law",
+          "label": "Governing law",
+          "type": "text",
+          "required": true,
+          "max_length": 200,
+          "default": "the laws of the State of New York"
+        },
+        {
+          "key": "notice_address",
+          "label": "Notice address",
+          "type": "text",
+          "required": false,
+          "max_length": 300,
+          "default": "the addresses set out in this Agreement"
+        }
+      ],
+      "clauses": [
+        {
+          "clause_number": "1",
+          "heading": "Purpose",
+          "body": "For the purposes of this Agreement, \"Confidential Information\" means all non-public information disclosed by one Party to the other Party, including business plans, technical data and customer lists. The following terms shall have the meanings set forth below."
+        },
+        {
+          "clause_number": "2",
+          "heading": "Confidentiality Obligations",
+          "body": "Each Party agrees to maintain the confidentiality of all Confidential Information disclosed by the other Party. The Receiving Party shall protect Confidential Information using the same degree of care it uses for its own confidential information and shall not disclose it to any third party."
+        },
+        {
+          "clause_number": "3",
+          "heading": "Permitted Disclosures",
+          "body": "The Receiving Party may disclose Confidential Information to its employees and professional advisers who need to know it, provided that Confidential Information is not disclosed to any third party without prior written consent. This obligation applies to every disclosure of Confidential Information under this Agreement."
+        },
+        {
+          "clause_number": "4",
+          "heading": "Term",
+          "body": "The term of this Agreement shall commence on the Effective Date and continue for a period of {{confidentiality_years}} years. The obligations of confidentiality survive termination of this Agreement."
+        },
+        {
+          "clause_number": "5",
+          "heading": "Return of Materials",
+          "body": "Upon termination of this Agreement, the Receiving Party shall return or destroy all Confidential Information in its possession. This obligation applies to all Confidential Information disclosed under this Agreement."
+        },
+        {
+          "clause_number": "6",
+          "heading": "Governing Law",
+          "body": "This Agreement shall be governed by and construed in accordance with {{governing_law}} without regard to its conflict of laws principles."
+        },
+        {
+          "clause_number": "7",
+          "heading": "Notices",
+          "body": "All notices under this Agreement shall be in writing and delivered to {{notice_address}}. Notices shall be delivered by hand or by recognized overnight courier."
+        },
+        {
+          "clause_number": "8",
+          "heading": "Entire Agreement",
+          "body": "This Agreement constitutes the entire agreement between the parties and supersedes all prior understandings relating to its subject matter."
+        },
+        {
+          "clause_number": "9",
+          "heading": "Amendment",
+          "body": "No amendment to this Agreement is effective unless made in writing and signed by both parties."
+        },
+        {
+          "clause_number": "10",
+          "heading": "Severability",
+          "body": "If any provision of this Agreement is held invalid or unenforceable, the remaining provisions shall remain in effect."
+        }
+      ]
+    },
+    {
+      "template_key": "msa_standard",
+      "name": "Standard MSA",
+      "document_title": "Master Services Agreement",
+      "contract_type": "msa",
+      "description": "Master services agreement for an ongoing services relationship. Individual engagements are described in statements of work.",
+      "company_roles": [
+        "supplier",
+        "service_provider",
+        "customer",
+        "purchaser"
+      ],
+      "required_clauses": [
+        "term",
+        "payment_terms",
+        "limitation_of_liability",
+        "confidentiality",
+        "intellectual_property",
+        "indemnification",
+        "governing_law"
+      ],
+      "recommended_clauses": [
+        "data_protection",
+        "termination",
+        "notices",
+        "entire_agreement"
+      ],
+      "expected_clause_categories": [
+        "term",
+        "deliverables",
+        "payment_terms",
+        "intellectual_property",
+        "confidentiality",
+        "indemnification",
+        "limitation_of_liability",
+        "warranty",
+        "data_protection",
+        "termination",
+        "governing_law",
+        "notices",
+        "entire_agreement"
+      ],
+      "role_party_labels": {
+        "supplier": {
+          "our_label": "Supplier",
+          "counterparty_label": "Customer",
+          "customer_label": "Customer",
+          "provider_label": "Supplier"
+        },
+        "service_provider": {
+          "our_label": "Service Provider",
+          "counterparty_label": "Customer",
+          "customer_label": "Customer",
+          "provider_label": "Service Provider"
+        },
+        "customer": {
+          "our_label": "Customer",
+          "counterparty_label": "Service Provider",
+          "customer_label": "Customer",
+          "provider_label": "Service Provider"
+        },
+        "purchaser": {
+          "our_label": "Customer",
+          "counterparty_label": "Supplier",
+          "customer_label": "Customer",
+          "provider_label": "Supplier"
+        }
+      },
+      "preamble": "This Master Services Agreement (this \"Agreement\") is entered into as of {{effective_date}} (the \"Effective Date\") between {{our_company_name}} (\"{{our_label}}\") and {{counterparty_name}} (\"{{counterparty_label}}\").",
+      "fields": [
+        {
+          "key": "our_company_name",
+          "label": "Our company name",
+          "type": "text",
+          "required": true,
+          "max_length": 200
+        },
+        {
+          "key": "counterparty_name",
+          "label": "Counterparty name",
+          "type": "text",
+          "required": true,
+          "max_length": 200
+        },
+        {
+          "key": "effective_date",
+          "label": "Effective date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "expiration_date",
+          "label": "Expiration date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "fees",
+          "label": "Total fees",
+          "type": "number",
+          "required": false,
+          "min": 0,
+          "max": 1000000000,
+          "default": 0
+        },
+        {
+          "key": "currency",
+          "label": "Currency",
+          "type": "select",
+          "required": true,
+          "options": [
+            "USD",
+            "EUR",
+            "GBP",
+            "INR"
+          ],
+          "default": "USD"
+        },
+        {
+          "key": "payment_days",
+          "label": "Payment days",
+          "type": "number",
+          "required": true,
+          "integer": true,
+          "min": 1,
+          "max": 180,
+          "default": 30
+        },
+        {
+          "key": "liability_cap_months",
+          "label": "Liability cap lookback (months)",
+          "type": "number",
+          "required": true,
+          "integer": true,
+          "min": 1,
+          "max": 36,
+          "default": 12
+        },
+        {
+          "key": "governing_law",
+          "label": "Governing law",
+          "type": "text",
+          "required": true,
+          "max_length": 200,
+          "default": "the laws of the State of New York"
+        },
+        {
+          "key": "notice_address",
+          "label": "Notice address",
+          "type": "text",
+          "required": false,
+          "max_length": 300,
+          "default": "the addresses set out in this Agreement"
+        }
+      ],
+      "clauses": [
+        {
+          "clause_number": "1",
+          "heading": "Term",
+          "body": "The term of this Agreement shall commence on the Effective Date and continue for a period ending on {{expiration_date}}. This Agreement may be terminated earlier in accordance with its terms."
+        },
+        {
+          "clause_number": "2",
+          "heading": "Statements of Work",
+          "body": "The parties may execute one or more statements of work describing the deliverables and services to be provided under this Agreement. Each statement of work is subject to the terms of this Agreement."
+        },
+        {
+          "clause_number": "3",
+          "heading": "Payment Terms",
+          "body": "{{customer_label}} shall pay all undisputed invoices within {{payment_days}} days of receipt. Invoices are payable Net {{payment_days}} from the invoice date and late payments accrue interest at one percent per month."
+        },
+        {
+          "clause_number": "4",
+          "heading": "Intellectual Property",
+          "body": "All intellectual property rights in the deliverables shall be owned by {{customer_label}} upon full payment. {{provider_label}} retains all right, title and interest in its pre-existing intellectual property."
+        },
+        {
+          "clause_number": "5",
+          "heading": "Confidentiality",
+          "body": "Each party agrees to maintain the confidentiality of all Confidential Information disclosed by the other party and shall protect Confidential Information using reasonable care."
+        },
+        {
+          "clause_number": "6",
+          "heading": "Indemnification",
+          "body": "Each party shall indemnify, defend and hold harmless the other party from third party claims arising from its breach of this Agreement or its negligence."
+        },
+        {
+          "clause_number": "7",
+          "heading": "Limitation of Liability",
+          "body": "In no event shall either party's aggregate liability exceed the fees paid in the {{liability_cap_months}} months preceding the claim. Neither party shall be liable for indirect or consequential damages."
+        },
+        {
+          "clause_number": "8",
+          "heading": "Warranty",
+          "body": "{{provider_label}} warrants that the services will be performed in a professional and workmanlike manner. Each party represents and warrants that it has authority to enter into this Agreement."
+        },
+        {
+          "clause_number": "9",
+          "heading": "Data Protection",
+          "body": "Each party shall implement appropriate technical and organizational measures to protect personal data. The parties shall comply with all applicable data protection laws, including GDPR and CCPA, when processing personal data under this Agreement."
+        },
+        {
+          "clause_number": "10",
+          "heading": "Termination",
+          "body": "Either party may terminate this Agreement for material breach upon thirty days written notice of termination. A party may terminate this Agreement immediately for cause."
+        },
+        {
+          "clause_number": "11",
+          "heading": "Governing Law",
+          "body": "This Agreement shall be governed by and construed in accordance with {{governing_law}} without regard to its conflict of laws principles."
+        },
+        {
+          "clause_number": "12",
+          "heading": "Notices",
+          "body": "All notices under this Agreement shall be in writing and delivered to {{notice_address}}. Notices shall be delivered by hand or by recognized overnight courier."
+        },
+        {
+          "clause_number": "13",
+          "heading": "Entire Agreement",
+          "body": "This Agreement constitutes the entire agreement between the parties and supersedes all prior understandings relating to its subject matter. No amendment is effective unless made in writing and signed by both parties."
+        }
+      ]
+    },
+    {
+      "template_key": "sow_standard",
+      "name": "Standard SOW",
+      "document_title": "Statement of Work",
+      "contract_type": "sow",
+      "description": "Statement of work for a defined project with scope, milestones, acceptance and fees.",
+      "company_roles": [
+        "supplier",
+        "service_provider",
+        "customer",
+        "purchaser"
+      ],
+      "required_clauses": [
+        "deliverables",
+        "milestones",
+        "acceptance",
+        "payment_terms",
+        "change_control"
+      ],
+      "recommended_clauses": [
+        "intellectual_property",
+        "confidentiality",
+        "warranty",
+        "governing_law",
+        "notices"
+      ],
+      "expected_clause_categories": [
+        "deliverables",
+        "milestones",
+        "acceptance",
+        "payment_terms",
+        "change_control",
+        "intellectual_property",
+        "confidentiality",
+        "warranty",
+        "term",
+        "governing_law",
+        "notices",
+        "limitation_of_liability"
+      ],
+      "role_party_labels": {
+        "supplier": {
+          "our_label": "Supplier",
+          "counterparty_label": "Customer",
+          "customer_label": "Customer",
+          "provider_label": "Supplier"
+        },
+        "service_provider": {
+          "our_label": "Service Provider",
+          "counterparty_label": "Customer",
+          "customer_label": "Customer",
+          "provider_label": "Service Provider"
+        },
+        "customer": {
+          "our_label": "Customer",
+          "counterparty_label": "Service Provider",
+          "customer_label": "Customer",
+          "provider_label": "Service Provider"
+        },
+        "purchaser": {
+          "our_label": "Customer",
+          "counterparty_label": "Supplier",
+          "customer_label": "Customer",
+          "provider_label": "Supplier"
+        }
+      },
+      "preamble": "This Statement of Work (this \"Agreement\") is entered into as of {{effective_date}} (the \"Effective Date\") between {{our_company_name}} (\"{{our_label}}\") and {{counterparty_name}} (\"{{counterparty_label}}\").",
+      "fields": [
+        {
+          "key": "our_company_name",
+          "label": "Our company name",
+          "type": "text",
+          "required": true,
+          "max_length": 200
+        },
+        {
+          "key": "counterparty_name",
+          "label": "Counterparty name",
+          "type": "text",
+          "required": true,
+          "max_length": 200
+        },
+        {
+          "key": "effective_date",
+          "label": "Effective date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "expiration_date",
+          "label": "Completion date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "scope_of_work",
+          "label": "Scope of work",
+          "type": "textarea",
+          "required": true,
+          "max_length": 4000
+        },
+        {
+          "key": "fees",
+          "label": "Total fees",
+          "type": "number",
+          "required": true,
+          "min": 0,
+          "max": 1000000000
+        },
+        {
+          "key": "currency",
+          "label": "Currency",
+          "type": "select",
+          "required": true,
+          "options": [
+            "USD",
+            "EUR",
+            "GBP",
+            "INR"
+          ],
+          "default": "USD"
+        },
+        {
+          "key": "payment_days",
+          "label": "Payment days",
+          "type": "number",
+          "required": true,
+          "integer": true,
+          "min": 1,
+          "max": 180,
+          "default": 30
+        },
+        {
+          "key": "acceptance_days",
+          "label": "Acceptance period (days)",
+          "type": "number",
+          "required": true,
+          "integer": true,
+          "min": 1,
+          "max": 90,
+          "default": 30
+        },
+        {
+          "key": "liability_cap_months",
+          "label": "Liability cap lookback (months)",
+          "type": "number",
+          "required": true,
+          "integer": true,
+          "min": 1,
+          "max": 36,
+          "default": 12
+        },
+        {
+          "key": "governing_law",
+          "label": "Governing law",
+          "type": "text",
+          "required": true,
+          "max_length": 200,
+          "default": "the laws of the State of New York"
+        },
+        {
+          "key": "notice_address",
+          "label": "Notice address",
+          "type": "text",
+          "required": false,
+          "max_length": 300,
+          "default": "the addresses set out in this Agreement"
+        }
+      ],
+      "clauses": [
+        {
+          "clause_number": "1",
+          "heading": "Scope of Work",
+          "body": "{{provider_label}} shall perform the following statement of work: {{scope_of_work}}. The deliverables are described in this statement of work and must be completed by {{expiration_date}}."
+        },
+        {
+          "clause_number": "2",
+          "heading": "Milestones",
+          "body": "The project schedule sets out the milestones and due dates for the deliverables. Each milestone must be completed by its due date."
+        },
+        {
+          "clause_number": "3",
+          "heading": "Acceptance",
+          "body": "{{customer_label}} shall have {{acceptance_days}} days to accept or reject the deliverables following delivery. Deliverables are deemed accepted unless {{customer_label}} provides written notice of rejection of the deliverables within the review period."
+        },
+        {
+          "clause_number": "4",
+          "heading": "Fees and Payment",
+          "body": "{{customer_label}} shall pay the total fee of {{currency}} {{fees}} set out in this statement of work. Invoices are payable Net {{payment_days}} from the invoice date."
+        },
+        {
+          "clause_number": "5",
+          "heading": "Change Requests",
+          "body": "This change control process requires a written change order approved by both parties. Any scope of work change requires a written change request signed by both parties. Changes to the services are effective only when agreed in writing."
+        },
+        {
+          "clause_number": "6",
+          "heading": "Intellectual Property",
+          "body": "All intellectual property rights in the deliverables shall be owned by {{customer_label}} upon full payment."
+        },
+        {
+          "clause_number": "7",
+          "heading": "Confidentiality",
+          "body": "Each party agrees to maintain the confidentiality of all Confidential Information disclosed by the other party under this Agreement."
+        },
+        {
+          "clause_number": "8",
+          "heading": "Warranty",
+          "body": "{{provider_label}} warrants that the services will be performed in a professional and workmanlike manner."
+        },
+        {
+          "clause_number": "9",
+          "heading": "Term",
+          "body": "The term of this Agreement shall commence on the Effective Date and continue until {{expiration_date}}."
+        },
+        {
+          "clause_number": "10",
+          "heading": "Limitation of Liability",
+          "body": "In no event shall either party's aggregate liability exceed the fees paid in the {{liability_cap_months}} months preceding the claim. Neither party shall be liable for consequential damages."
+        },
+        {
+          "clause_number": "11",
+          "heading": "Governing Law",
+          "body": "This Agreement shall be governed by and construed in accordance with {{governing_law}} without regard to its conflict of laws principles."
+        },
+        {
+          "clause_number": "12",
+          "heading": "Notices",
+          "body": "All notices under this Agreement shall be in writing and delivered to {{notice_address}}. Notices shall be delivered by hand or by recognized overnight courier."
+        }
+      ]
+    },
+    {
+      "template_key": "vendor_standard",
+      "name": "Vendor Services Agreement",
+      "document_title": "Vendor Services Agreement",
+      "contract_type": "vendor",
+      "description": "Agreement for goods or services bought from a vendor. Includes insurance, compliance, audit and liability limits.",
+      "company_roles": [
+        "supplier",
+        "service_provider",
+        "customer",
+        "purchaser"
+      ],
+      "required_clauses": [
+        "term",
+        "payment_terms",
+        "limitation_of_liability",
+        "warranty",
+        "compliance"
+      ],
+      "recommended_clauses": [
+        "termination",
+        "insurance",
+        "governing_law",
+        "notices",
+        "confidentiality"
+      ],
+      "expected_clause_categories": [
+        "term",
+        "warranty",
+        "payment_terms",
+        "insurance",
+        "compliance",
+        "confidentiality",
+        "intellectual_property",
+        "indemnification",
+        "limitation_of_liability",
+        "termination",
+        "governing_law",
+        "notices"
+      ],
+      "role_party_labels": {
+        "supplier": {
+          "our_label": "Supplier",
+          "counterparty_label": "Customer",
+          "customer_label": "Customer",
+          "provider_label": "Supplier"
+        },
+        "service_provider": {
+          "our_label": "Vendor",
+          "counterparty_label": "Customer",
+          "customer_label": "Customer",
+          "provider_label": "Vendor"
+        },
+        "customer": {
+          "our_label": "Customer",
+          "counterparty_label": "Vendor",
+          "customer_label": "Customer",
+          "provider_label": "Vendor"
+        },
+        "purchaser": {
+          "our_label": "Customer",
+          "counterparty_label": "Vendor",
+          "customer_label": "Customer",
+          "provider_label": "Vendor"
+        }
+      },
+      "preamble": "This Vendor Services Agreement (this \"Agreement\") is entered into as of {{effective_date}} (the \"Effective Date\") between {{our_company_name}} (\"{{our_label}}\") and {{counterparty_name}} (\"{{counterparty_label}}\").",
+      "fields": [
+        {
+          "key": "our_company_name",
+          "label": "Our company name",
+          "type": "text",
+          "required": true,
+          "max_length": 200
+        },
+        {
+          "key": "counterparty_name",
+          "label": "Counterparty name",
+          "type": "text",
+          "required": true,
+          "max_length": 200
+        },
+        {
+          "key": "effective_date",
+          "label": "Effective date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "expiration_date",
+          "label": "Expiration date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "fees",
+          "label": "Total fees",
+          "type": "number",
+          "required": true,
+          "min": 0,
+          "max": 1000000000
+        },
+        {
+          "key": "currency",
+          "label": "Currency",
+          "type": "select",
+          "required": true,
+          "options": [
+            "USD",
+            "EUR",
+            "GBP",
+            "INR"
+          ],
+          "default": "USD"
+        },
+        {
+          "key": "payment_days",
+          "label": "Payment days",
+          "type": "number",
+          "required": true,
+          "integer": true,
+          "min": 1,
+          "max": 180,
+          "default": 30
+        },
+        {
+          "key": "liability_cap_months",
+          "label": "Liability cap lookback (months)",
+          "type": "number",
+          "required": true,
+          "integer": true,
+          "min": 1,
+          "max": 36,
+          "default": 12
+        },
+        {
+          "key": "insurance_amount",
+          "label": "Insurance limit",
+          "type": "text",
+          "required": true,
+          "max_length": 120,
+          "default": "1,000,000 USD"
+        },
+        {
+          "key": "governing_law",
+          "label": "Governing law",
+          "type": "text",
+          "required": true,
+          "max_length": 200,
+          "default": "the laws of the State of New York"
+        },
+        {
+          "key": "notice_address",
+          "label": "Notice address",
+          "type": "text",
+          "required": false,
+          "max_length": 300,
+          "default": "the addresses set out in this Agreement"
+        }
+      ],
+      "clauses": [
+        {
+          "clause_number": "1",
+          "heading": "Term",
+          "body": "The term of this Agreement shall commence on the Effective Date and continue until {{expiration_date}}. This Agreement may be terminated earlier in accordance with its terms."
+        },
+        {
+          "clause_number": "2",
+          "heading": "Vendor Obligations",
+          "body": "{{provider_label}} warrants that the services will be performed in a professional and workmanlike manner. {{provider_label}} represents and warrants that it holds all licences needed to perform the services."
+        },
+        {
+          "clause_number": "3",
+          "heading": "Payment Terms",
+          "body": "{{customer_label}} shall pay all undisputed invoices within {{payment_days}} days of receipt. Invoices are payable Net {{payment_days}} from the invoice date and late payments accrue interest at one percent per month."
+        },
+        {
+          "clause_number": "4",
+          "heading": "Insurance",
+          "body": "{{provider_label}} shall maintain commercial general liability insurance with limits of not less than {{insurance_amount}} and shall provide a certificate of insurance on request."
+        },
+        {
+          "clause_number": "5",
+          "heading": "Compliance",
+          "body": "Each party shall comply with all applicable laws and regulations in performing this Agreement. The parties shall comply with anti-bribery and export control laws."
+        },
+        {
+          "clause_number": "6",
+          "heading": "Confidentiality",
+          "body": "Each party agrees to maintain the confidentiality of all Confidential Information disclosed by the other party and shall protect Confidential Information using reasonable care."
+        },
+        {
+          "clause_number": "7",
+          "heading": "Intellectual Property",
+          "body": "All intellectual property rights in the deliverables shall be owned by {{customer_label}} upon full payment."
+        },
+        {
+          "clause_number": "8",
+          "heading": "Indemnification",
+          "body": "Each party shall indemnify, defend and hold harmless the other party from third party claims arising from its breach of this Agreement or its negligence."
+        },
+        {
+          "clause_number": "9",
+          "heading": "Limitation of Liability",
+          "body": "In no event shall either party's aggregate liability exceed the fees paid in the {{liability_cap_months}} months preceding the claim. Neither party shall be liable for indirect or consequential damages."
+        },
+        {
+          "clause_number": "10",
+          "heading": "Termination",
+          "body": "Either party may terminate this Agreement for material breach upon thirty days written notice of termination. A party may terminate this Agreement immediately for cause."
+        },
+        {
+          "clause_number": "11",
+          "heading": "Governing Law",
+          "body": "This Agreement shall be governed by and construed in accordance with {{governing_law}} without regard to its conflict of laws principles."
+        },
+        {
+          "clause_number": "12",
+          "heading": "Notices",
+          "body": "All notices under this Agreement shall be in writing and delivered to {{notice_address}}. Notices shall be delivered by hand or by recognized overnight courier."
+        }
+      ]
+    },
+    {
+      "template_key": "service_standard",
+      "name": "Standard Service Agreement",
+      "document_title": "Service Agreement",
+      "contract_type": "service",
+      "description": "Service agreement for hosted or managed services. Includes service levels, data protection, renewal and liability limits.",
+      "company_roles": [
+        "supplier",
+        "service_provider",
+        "customer",
+        "purchaser"
+      ],
+      "required_clauses": [
+        "service_levels",
+        "payment_terms",
+        "term",
+        "confidentiality",
+        "limitation_of_liability"
+      ],
+      "recommended_clauses": [
+        "data_protection",
+        "auto_renewal",
+        "termination",
+        "indemnification",
+        "governing_law"
+      ],
+      "expected_clause_categories": [
+        "auto_renewal",
+        "confidentiality",
+        "data_protection",
+        "deliverables",
+        "entire_agreement",
+        "governing_law",
+        "indemnification",
+        "intellectual_property",
+        "limitation_of_liability",
+        "notices",
+        "payment_terms",
+        "service_levels",
+        "term",
+        "termination"
+      ],
+      "role_party_labels": {
+        "supplier": {
+          "our_label": "Service Provider",
+          "counterparty_label": "Customer",
+          "customer_label": "Customer",
+          "provider_label": "Service Provider"
+        },
+        "service_provider": {
+          "our_label": "Service Provider",
+          "counterparty_label": "Customer",
+          "customer_label": "Customer",
+          "provider_label": "Service Provider"
+        },
+        "customer": {
+          "our_label": "Customer",
+          "counterparty_label": "Service Provider",
+          "customer_label": "Customer",
+          "provider_label": "Service Provider"
+        },
+        "purchaser": {
+          "our_label": "Customer",
+          "counterparty_label": "Service Provider",
+          "customer_label": "Customer",
+          "provider_label": "Service Provider"
+        }
+      },
+      "preamble": "This Service Agreement (this \"Agreement\") is entered into as of {{effective_date}} (the \"Effective Date\") between {{our_company_name}} (\"{{our_label}}\") and {{counterparty_name}} (\"{{counterparty_label}}\").",
+      "fields": [
+        {
+          "key": "our_company_name",
+          "label": "Our company name",
+          "type": "text",
+          "required": true,
+          "max_length": 200
+        },
+        {
+          "key": "counterparty_name",
+          "label": "Counterparty name",
+          "type": "text",
+          "required": true,
+          "max_length": 200
+        },
+        {
+          "key": "effective_date",
+          "label": "Effective date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "expiration_date",
+          "label": "Expiration date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "key": "services_description",
+          "label": "Services description",
+          "type": "textarea",
+          "required": true,
+          "max_length": 4000
+        },
+        {
+          "key": "uptime_percent",
+          "label": "Monthly uptime target (%)",
+          "type": "number",
+          "required": true,
+          "min": 90,
+          "max": 100,
+          "default": 99
+        },
+        {
+          "key": "fees",
+          "label": "Total fees",
+          "type": "number",
+          "required": true,
+          "min": 0,
+          "max": 1000000000
+        },
+        {
+          "key": "currency",
+          "label": "Currency",
+          "type": "select",
+          "required": true,
+          "options": [
+            "USD",
+            "EUR",
+            "GBP",
+            "INR"
+          ],
+          "default": "USD"
+        },
+        {
+          "key": "payment_days",
+          "label": "Payment days",
+          "type": "number",
+          "required": true,
+          "integer": true,
+          "min": 1,
+          "max": 180,
+          "default": 30
+        },
+        {
+          "key": "liability_cap_months",
+          "label": "Liability cap lookback (months)",
+          "type": "number",
+          "required": true,
+          "integer": true,
+          "min": 1,
+          "max": 36,
+          "default": 12
+        },
+        {
+          "key": "renewal_notice_days",
+          "label": "Renewal notice (days)",
+          "type": "number",
+          "required": true,
+          "integer": true,
+          "min": 0,
+          "max": 365,
+          "default": 60
+        },
+        {
+          "key": "governing_law",
+          "label": "Governing law",
+          "type": "text",
+          "required": true,
+          "max_length": 200,
+          "default": "the laws of the State of New York"
+        },
+        {
+          "key": "notice_address",
+          "label": "Notice address",
+          "type": "text",
+          "required": false,
+          "max_length": 300,
+          "default": "the addresses set out in this Agreement"
+        }
+      ],
+      "clauses": [
+        {
+          "clause_number": "1",
+          "heading": "Services",
+          "body": "{{provider_label}} shall provide the following services to {{customer_label}}: {{services_description}}. The deliverables include the hosted services, documentation and support described in this Agreement."
+        },
+        {
+          "clause_number": "2",
+          "heading": "Service Levels",
+          "body": "The hosted service shall maintain a monthly uptime of {{uptime_percent}} percent. Service level credits shall be issued for failure to meet the agreed service levels."
+        },
+        {
+          "clause_number": "3",
+          "heading": "Data Protection",
+          "body": "Processor shall implement appropriate technical and organizational measures to protect personal data. The parties shall comply with all applicable data protection laws, including GDPR and CCPA. The data processing agreement describes the data subject rights of each party."
+        },
+        {
+          "clause_number": "4",
+          "heading": "Payment Terms",
+          "body": "{{customer_label}} shall pay all undisputed invoices within {{payment_days}} days of receipt. Invoices are payable Net {{payment_days}} from the invoice date and late payments accrue interest at one percent per month."
+        },
+        {
+          "clause_number": "5",
+          "heading": "Term",
+          "body": "The term of this Agreement shall commence on the Effective Date and continue until {{expiration_date}}."
+        },
+        {
+          "clause_number": "6",
+          "heading": "Auto-Renewal",
+          "body": "This Agreement will automatically renew for additional one-year periods unless either party gives written notice of non-renewal at least {{renewal_notice_days}} days prior to the end of the then-current period. Failure to provide written notice of non-renewal shall result in automatic renewal."
+        },
+        {
+          "clause_number": "7",
+          "heading": "Confidentiality",
+          "body": "Each party agrees to maintain the confidentiality of all Confidential Information disclosed by the other party and shall protect Confidential Information using reasonable care."
+        },
+        {
+          "clause_number": "8",
+          "heading": "Intellectual Property",
+          "body": "All intellectual property rights in the deliverables shall be owned by {{customer_label}} upon full payment. {{provider_label}} retains all right, title and interest in its pre-existing intellectual property."
+        },
+        {
+          "clause_number": "9",
+          "heading": "Limitation of Liability",
+          "body": "In no event shall either party's aggregate liability exceed the fees paid in the {{liability_cap_months}} months preceding the claim. Neither party shall be liable for indirect or consequential damages."
+        },
+        {
+          "clause_number": "10",
+          "heading": "Termination",
+          "body": "Either party may terminate this Agreement for material breach upon thirty days written notice of termination. A party may terminate this Agreement immediately for cause."
+        },
+        {
+          "clause_number": "11",
+          "heading": "Indemnification",
+          "body": "Each party shall indemnify, defend and hold harmless the other party from third party claims arising from its breach of this Agreement or its negligence."
+        },
+        {
+          "clause_number": "12",
+          "heading": "Governing Law",
+          "body": "This Agreement shall be governed by and construed in accordance with {{governing_law}} without regard to its conflict of laws principles."
+        },
+        {
+          "clause_number": "13",
+          "heading": "Notices",
+          "body": "All notices under this Agreement shall be in writing and delivered to {{notice_address}}. Notices shall be delivered by hand or by recognized overnight courier."
+        },
+        {
+          "clause_number": "14",
+          "heading": "Entire Agreement",
+          "body": "This Agreement constitutes the entire agreement between the parties and supersedes all prior understandings relating to its subject matter."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "generated_at": "2026-12-09T19:05:55.312948+00:00",
+  "task": "Classical external baseline (Linear SVM) on the identical CUAD contract-held-out split.",
+  "baseline_type": "classical (LinearSVC); NOT a transformer and not a legal-domain encoder",
+  "why_not_transformer": "torch, transformers and sentence-transformers are not installed; no legal-domain encoder was trained, so no transformer number is reported.",
+  "protocol": {
+    "dataset": "C:\\Users\\Veronica\\Desktop\\final papers\\proj\\Contract_Management_System_2z-main\\backend\\ml\\datasets\\cuad_clauses.jsonl",
+    "split": {
+      "train": 5066,
+      "dev": 1117,
+      "test": 1000
+    },
+    "labels": [
+      "assignment",
+      "audit_rights",
+      "exclusivity",
+      "governing_law",
+      "insurance",
+      "intellectual_property",
+      "limitation_of_liability",
+      "non_compete",
+      "non_solicitation",
+      "other",
+      "termination",
+      "warranty"
+    ],
+    "seed": 42,
+    "c_grid_dev_only": [
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "chosen_C": 0.5,
+    "feature_space": {
+      "word": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "max_features": 30000,
+        "sublinear_tf": true
+      },
+      "char_wb": {
+        "ngram_range": [
+          3,
+          5
+        ],
+        "min_df": 2,
+        "max_features": 50000,
+        "sublinear_tf": true
+      }
+    },
+    "class_weight": "balanced",
+    "max_iter": 5000
+  },
+  "dev_search": [
+    {
+      "C": 0.25,
+      "dev_macro_f1": 0.8881,
+      "fit_seconds": 2.6
+    },
+    {
+      "C": 0.5,
+      "dev_macro_f1": 0.8886,
+      "fit_seconds": 3.0
+    },
+    {
+      "C": 1.0,
+      "dev_macro_f1": 0.8882,
+      "fit_seconds": 3.6
+    },
+    {
+      "C": 2.0,
+      "dev_macro_f1": 0.886,
+      "fit_seconds": 4.5
+    },
+    {
+      "C": 4.0,
+      "dev_macro_f1": 0.8825,
+      "fit_seconds": 6.1
+    }
+  ],
+  "dev_macro_f1": 0.8886,
+  "test": {
+    "samples": 1000,
+    "accuracy": 0.893,
+    "macro_precision": 0.898,
+    "macro_recall": 0.8581,
+    "macro_f1": 0.8754,
+    "weighted_f1": 0.8919,
+    "per_class": {
+      "assignment": {
+        "precision": 0.9551,
+        "recall": 0.9239,
+        "f1": 0.9392,
+        "support": 92
+      },
+      "audit_rights": {
+        "precision": 0.9437,
+        "recall": 0.9853,
+        "f1": 0.964,
+        "support": 68
+      },
+      "exclusivity": {
+        "precision": 0.8919,
+        "recall": 0.6471,
+        "f1": 0.75,
+        "support": 51
+      },
+      "governing_law": {
+        "precision": 1.0,
+        "recall": 0.9452,
+        "f1": 0.9718,
+        "support": 73
+      },
+      "insurance": {
+        "precision": 0.9825,
+        "recall": 0.9655,
+        "f1": 0.9739,
+        "support": 58
+      },
+      "intellectual_property": {
+        "precision": 0.8855,
+        "recall": 0.875,
+        "f1": 0.8802,
+        "support": 168
+      },
+      "limitation_of_liability": {
+        "precision": 0.9286,
+        "recall": 0.8571,
+        "f1": 0.8914,
+        "support": 91
+      },
+      "non_compete": {
+        "precision": 0.6667,
+        "recall": 0.64,
+        "f1": 0.6531,
+        "support": 25
+      },
+      "non_solicitation": {
+        "precision": 0.913,
+        "recall": 0.9545,
+        "f1": 0.9333,
+        "support": 22
+      },
+      "other": {
+        "precision": 0.8379,
+        "recall": 0.9384,
+        "f1": 0.8853,
+        "support": 292
+      },
+      "termination": {
+        "precision": 0.8966,
+        "recall": 0.7879,
+        "f1": 0.8387,
+        "support": 33
+      },
+      "warranty": {
+        "precision": 0.875,
+        "recall": 0.7778,
+        "f1": 0.8235,
+        "support": 27
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "assignment",
+        "audit_rights",
+        "exclusivity",
+        "governing_law",
+        "insurance",
+        "intellectual_property",
+        "limitation_of_liability",
+        "non_compete",
+        "non_solicitation",
+        "other",
+        "termination",
+        "warranty"
+      ],
+      "matrix": [
+        [
+          85,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          67,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          33,
+          0,
+          0,
+          4,
+          1,
+          4,
+          2,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          69,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          56,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          0,
+          0,
+          147,
+          0,
+          3,
+          0,
+          13,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          78,
+          0,
+          0,
+          9,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          3,
+          0,
+          16,
+          0,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          21,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          0,
+          0,
+          9,
+          3,
+          0,
+          0,
+          274,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          26,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          3,
+          0,
+          21
+        ]
+      ]
+    }
+  },
+  "resources": {
+    "feature_matrix_shapes": {
+      "train": [
+        5066,
+        71151
+      ],
+      "test": [
+        1000,
+        71151
+      ]
+    },
+    "vectorizer_fit_seconds": 7.5,
+    "inference_ms_per_clause_mean": 0.045,
+    "inference_ms_per_clause_median": 0.04,
+    "process_working_set_mb_after_fit": 190.1,
+    "cpu": "Intel Core 7 240H, single process, default BLAS threads"
+  },
+  "comparison_with_deployed_system": {
+    "paired_rows": 1000,
+    "system_accuracy": 0.799,
+    "svm_accuracy": 0.893,
+    "mcnemar": {
+      "only_a_correct": 26,
+      "only_b_correct": 120,
+      "statistic": 59.2397,
+      "p_value": 0.0
+    },
+    "note": "a = deployed TF-IDF + logistic regression; b = Linear SVM baseline"
+  },
+  "limitations": [
+    "Linear SVM shares the TF-IDF feature family with the in-house system, so it is a strong classical reference, not an independent representation.",
+    "No transformer baseline was measured on this machine.",
+    "Single run, single seed; no confidence interval is reported for the baseline."
+  ]
+}

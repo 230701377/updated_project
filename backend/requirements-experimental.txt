@@ -1,0 +1,18 @@
+# Optional packages for the experimental neural baseline.
+#
+# They are NOT part of the served system and NOT part of the default install.
+# The application runs without them; the neural baseline reports
+# "unavailable" with a reason until they are installed.
+#
+# CPU wheels are enough. No paid API and no GPU are required.
+#
+#   pip install -r requirements-experimental.txt
+#
+# Sizes are large (torch alone is several hundred MB). Install only when the
+# transformer comparison is actually going to be run.
+
+torch==2.5.1
+transformers==4.46.3
+
+# Optional: faster tokenisation on CPU. Not needed for correctness.
+# tokenizers==0.20.3

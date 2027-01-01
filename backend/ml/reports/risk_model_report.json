@@ -1,0 +1,408 @@
+{
+  "version": "risk-clf-v2",
+  "generated_at": "2026-11-20T13:13:36.719414+00:00",
+  "dataset": {
+    "path": "E:\\Application\\CLM-1\\backend\\ml\\datasets\\risk_clauses.jsonl",
+    "sha256": "336e867de9141ae9cfeac22775d83c0066ac85016884eda28bf3cfec30418987",
+    "rows": 195,
+    "labels": [
+      "auto_renewal_trap",
+      "broad_indemnification",
+      "excessive_damages",
+      "ip_assignment",
+      "missing_data_protection",
+      "missing_warranty",
+      "non_compete_restriction",
+      "onerous_payment_terms",
+      "safe_clause",
+      "unfavorable_jurisdiction",
+      "unilateral_termination",
+      "unlimited_audit",
+      "unlimited_liability"
+    ]
+  },
+  "chosen_model": "logreg_c1_balanced",
+  "metrics": {
+    "holdout": {
+      "accuracy": 0.8776,
+      "macro_f1": 0.8981,
+      "weighted_f1": 0.8647,
+      "top2_accuracy": 0.9592,
+      "binary_accuracy": 0.9184,
+      "binary_roc_auc": 0.8323,
+      "samples": 49
+    },
+    "cross_validation": {
+      "complement_nb": {
+        "cv_macro_f1_mean": 0.7632,
+        "cv_macro_f1_std": 0.0695,
+        "folds": [
+          0.6372,
+          0.8192,
+          0.8154,
+          0.8055,
+          0.7385
+        ]
+      },
+      "logreg_c4_balanced": {
+        "cv_macro_f1_mean": 0.7783,
+        "cv_macro_f1_std": 0.0853,
+        "folds": [
+          0.6117,
+          0.8244,
+          0.7987,
+          0.8055,
+          0.8513
+        ]
+      },
+      "logreg_c1_balanced": {
+        "cv_macro_f1_mean": 0.8054,
+        "cv_macro_f1_std": 0.0299,
+        "folds": [
+          0.7762,
+          0.7996,
+          0.8564,
+          0.7769,
+          0.8179
+        ]
+      },
+      "multinomial_nb": {
+        "cv_macro_f1_mean": 0.7949,
+        "cv_macro_f1_std": 0.0366,
+        "folds": [
+          0.7279,
+          0.7833,
+          0.8239,
+          0.8188,
+          0.8205
+        ]
+      }
+    },
+    "per_class": {
+      "auto_renewal_trap": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1-score": 0.8571,
+        "support": 3.0
+      },
+      "broad_indemnification": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "excessive_damages": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "ip_assignment": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "missing_data_protection": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8889,
+        "support": 4.0
+      },
+      "missing_warranty": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1-score": 0.8571,
+        "support": 3.0
+      },
+      "non_compete_restriction": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "onerous_payment_terms": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "safe_clause": {
+        "precision": 1.0,
+        "recall": 0.375,
+        "f1-score": 0.5455,
+        "support": 8.0
+      },
+      "unfavorable_jurisdiction": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "unilateral_termination": {
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1-score": 0.8,
+        "support": 3.0
+      },
+      "unlimited_audit": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "unlimited_liability": {
+        "precision": 0.5714,
+        "recall": 1.0,
+        "f1-score": 0.7273,
+        "support": 4.0
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "auto_renewal_trap",
+        "broad_indemnification",
+        "excessive_damages",
+        "ip_assignment",
+        "missing_data_protection",
+        "missing_warranty",
+        "non_compete_restriction",
+        "onerous_payment_terms",
+        "safe_clause",
+        "unfavorable_jurisdiction",
+        "unilateral_termination",
+        "unlimited_audit",
+        "unlimited_liability"
+      ],
+      "matrix": [
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "misclassified": [
+    {
+      "text": "Either party may prevent automatic renewal by providing written notice of non-renewal at least sixty (60) days prior to the expiration date.",
+      "expected": "safe_clause",
+      "predicted": "auto_renewal_trap"
+    },
+    {
+      "text": "Company may cancel any order at any time before delivery without liability for materials already procured.",
+      "expected": "unilateral_termination",
+      "predicted": "unlimited_liability"
+    },
+    {
+      "text": "Supplier agrees to comply with applicable data protection laws, including GDPR and standard contractual clauses for cross-border data transfer.",
+      "expected": "safe_clause",
+      "predicted": "missing_data_protection"
+    },
+    {
+      "text": "Neither party shall be liable for indirect, incidental, special, or consequential damages arising out of this Agreement.",
+      "expected": "safe_clause",
+      "predicted": "unlimited_liability"
+    },
+    {
+      "text": "Supplier warrants that the Deliverables do not and will not infringe any third party intellectual property right.",
+      "expected": "safe_clause",
+      "predicted": "missing_warranty"
+    },
+    {
+      "text": "Each party's aggregate liability under this Agreement shall be limited to the total fees paid by Customer in the twelve (12) months preceding the claim.",
+      "expected": "safe_clause",
+      "predicted": "unlimited_liability"
+    }
+  ]
+}

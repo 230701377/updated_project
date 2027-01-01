@@ -1,0 +1,195 @@
+{"text": "The Supplier's total liability under or in connection with this Agreement shall be unlimited and uncapped for any and all claims.", "label": "unlimited_liability", "severity": "critical"}
+{"text": "Neither party shall be subject to any limitation of liability or cap on damages for breach of warranty or contract.", "label": "unlimited_liability", "severity": "critical"}
+{"text": "Vendor agrees to accept full and unlimited liability for any direct, indirect, special or consequential damages.", "label": "unlimited_liability", "severity": "critical"}
+{"text": "In no event shall any financial ceiling, liability cap, or aggregate maximum apply to losses incurred by Customer.", "label": "unlimited_liability", "severity": "critical"}
+{"text": "Customer shall not be limited in the recovery of damages, including lost profits, business interruption, or punitive damages.", "label": "unlimited_liability", "severity": "high"}
+{"text": "Any provision purporting to limit the liability of either party shall be null, void, and unenforceable.", "label": "unlimited_liability", "severity": "high"}
+{"text": "Under no circumstances shall Vendor's liability be capped or restricted in any manner whatsoever.", "label": "unlimited_liability", "severity": "critical"}
+{"text": "The aggregate liability of Supplier shall not be subject to any monetary ceiling or fee multiplier.", "label": "unlimited_liability", "severity": "critical"}
+{"text": "Customer's liability for unpaid invoices and all related losses shall be unlimited and shall survive termination.", "label": "unlimited_liability", "severity": "critical"}
+{"text": "Nothing in this Section 9 shall operate to exclude, restrict or otherwise limit the liability of the Provider for any loss.", "label": "unlimited_liability", "severity": "high"}
+{"text": "Supplier shall indemnify, defend, and hold harmless Customer from and against any and all claims, losses, damages, liabilities, and expenses of any kind.", "label": "broad_indemnification", "severity": "high"}
+{"text": "Vendor assumes entire responsibility and liability for any and all damage or injury of any kind caused by or arising out of the performance of the services.", "label": "broad_indemnification", "severity": "high"}
+{"text": "Customer shall be indemnified against all third party claims regardless of Customer's sole or contributory negligence or fault.", "label": "broad_indemnification", "severity": "high"}
+{"text": "Contractor agrees to defend and indemnify Company from any claims whatsoever, including attorney fees, arising out of any act or omission.", "label": "broad_indemnification", "severity": "high"}
+{"text": "The indemnity obligations under this Section shall survive termination indefinitely and shall not be subject to any monetary cap.", "label": "broad_indemnification", "severity": "high"}
+{"text": "Supplier shall defend, hold harmless, and indemnify Customer from any loss, liability, cost, or expense without limitation.", "label": "broad_indemnification", "severity": "high"}
+{"text": "Vendor shall indemnify Customer for all losses arising from or related to the Services, howsoever caused and whether or not foreseeable.", "label": "broad_indemnification", "severity": "high"}
+{"text": "Provider shall be solely responsible for and shall reimburse Customer for every claim, penalty, fine and cost connected with the Services.", "label": "broad_indemnification", "severity": "high"}
+{"text": "Indemnification obligations shall extend to all affiliates, officers, employees and customers of the indemnified party without limit.", "label": "broad_indemnification", "severity": "high"}
+{"text": "Vendor shall hold Customer harmless against any and all liability resulting from the use of the deliverables, including Customer's own misuse.", "label": "broad_indemnification", "severity": "high"}
+{"text": "Customer may terminate this Agreement at any time, with or without cause, immediately upon verbal or written notice without liability.", "label": "unilateral_termination", "severity": "medium"}
+{"text": "The Company reserves the absolute right to cancel and terminate this agreement immediately without penalty and without cure period.", "label": "unilateral_termination", "severity": "medium"}
+{"text": "Party A may terminate immediately for convenience upon twenty-four (24) hours notice, while Party B must fulfill all remaining obligations.", "label": "unilateral_termination", "severity": "high"}
+{"text": "Either party may terminate immediately without opportunity to cure any alleged default or material breach.", "label": "unilateral_termination", "severity": "medium"}
+{"text": "Customer may terminate this Agreement immediately for convenience without any payment of early termination fees.", "label": "unilateral_termination", "severity": "medium"}
+{"text": "Company may suspend or terminate the Services at its sole discretion at any time, effective immediately and for any reason.", "label": "unilateral_termination", "severity": "medium"}
+{"text": "Provider may terminate this Agreement upon notice, and Customer shall remain liable for all fees for the full remaining term.", "label": "unilateral_termination", "severity": "high"}
+{"text": "This Agreement may be cancelled by the Customer with immediate effect if the Customer is dissatisfied with the Services.", "label": "unilateral_termination", "severity": "high"}
+{"text": "Vendor can end the engagement on demand and without cause, and no refund of prepaid fees shall be due to Customer.", "label": "unilateral_termination", "severity": "medium"}
+{"text": "The parties may terminate this Agreement upon five days notice, and termination shall be effective immediately upon dispatch.", "label": "unilateral_termination", "severity": "medium"}
+{"text": "Contractor hereby assigns and transfers to Company all worldwide right, title, and interest in and to all intellectual property, inventions, and works created at any time.", "label": "ip_assignment", "severity": "high"}
+{"text": "All pre-existing intellectual property, background technology, and proprietary tools used in connection with the project shall become the exclusive property of Customer.", "label": "ip_assignment", "severity": "high"}
+{"text": "Vendor grants Customer an irrevocable, perpetual, worldwide, royalty-free, exclusive license with full right to sublicense and transfer all provider technology.", "label": "ip_assignment", "severity": "high"}
+{"text": "Employee or contractor waives all moral rights and unconditionally assigns all works of authorship whether or not within the scope of work.", "label": "ip_assignment", "severity": "high"}
+{"text": "Customer shall own all rights, title, and interest in all ideas, concepts, and materials developed or possessed by Vendor.", "label": "ip_assignment", "severity": "high"}
+{"text": "Vendor assigns to Customer all right, title and interest in any inventions conceived during the term, including those developed before the Effective Date.", "label": "ip_assignment", "severity": "high"}
+{"text": "All deliverables, methodologies, know-how and tools used by Supplier shall vest absolutely in Customer upon creation.", "label": "ip_assignment", "severity": "high"}
+{"text": "Supplier waives any claim to ownership of its own pre-existing software embedded in the deliverables and assigns it to Customer.", "label": "ip_assignment", "severity": "high"}
+{"text": "Contractor grants Company a perpetual, irrevocable, sublicensable licence to any work product, including background IP and third-party materials.", "label": "ip_assignment", "severity": "high"}
+{"text": "Any intellectual property created by Supplier personnel, whether or not related to the Services, shall be the sole property of Customer.", "label": "ip_assignment", "severity": "high"}
+{"text": "There is no reference to GDPR, CCPA, or applicable data protection regulations; the parties agree to handle personal data at their own discretion.", "label": "missing_data_protection", "severity": "high"}
+{"text": "Vendor shall not be required to maintain specific cybersecurity safeguards, encryption standards, or incident response notification timelines.", "label": "missing_data_protection", "severity": "high"}
+{"text": "Supplier makes no representation or warranty regarding the protection, confidentiality, or backup of Customer personal or sensitive data.", "label": "missing_data_protection", "severity": "high"}
+{"text": "Customer data may be processed, transferred, and stored globally without prior audit or data processing agreement commitments.", "label": "missing_data_protection", "severity": "high"}
+{"text": "The agreement omits personal data protection, breach notification procedures, and regulatory compliance standards.", "label": "missing_data_protection", "severity": "high"}
+{"text": "Vendor may process personal data for any purpose it considers appropriate and is not obliged to notify Customer of a data breach.", "label": "missing_data_protection", "severity": "high"}
+{"text": "No data processing addendum, subprocessor list, or security certification obligation applies to the Services under this Agreement.", "label": "missing_data_protection", "severity": "high"}
+{"text": "Supplier may transfer Customer data to any jurisdiction and retain it after termination without restriction or deletion obligation.", "label": "missing_data_protection", "severity": "high"}
+{"text": "Compliance with privacy laws is the sole responsibility of Customer; Supplier accepts no obligation to implement security controls.", "label": "missing_data_protection", "severity": "high"}
+{"text": "Neither encryption at rest nor access logging is required, and incident notification timelines are expressly excluded from this Agreement.", "label": "missing_data_protection", "severity": "high"}
+{"text": "In the event of any service delay, Supplier shall pay liquidated damages in excess of USD 500,000 per calendar day as a punitive measure.", "label": "excessive_damages", "severity": "high"}
+{"text": "Failure to meet delivery milestones shall result in automatic forfeiture of all previously paid fees plus liquidated damages of 200% contract value.", "label": "excessive_damages", "severity": "high"}
+{"text": "Vendor agrees to punitive damages and liquidated compensation regardless of whether Customer suffered actual financial harm.", "label": "excessive_damages", "severity": "high"}
+{"text": "Any delay beyond the delivery date triggers liquidated damages equal to 5% of the total contract value for each day of delay with no cap.", "label": "excessive_damages", "severity": "high"}
+{"text": "Supplier shall pay a penalty of USD 100,000 for each missed service level, in addition to service credits and without any aggregate limit.", "label": "excessive_damages", "severity": "high"}
+{"text": "Liquidated damages shall be payable on demand and shall not be reduced by any actual mitigation or partial performance by Supplier.", "label": "excessive_damages", "severity": "high"}
+{"text": "Vendor forfeits all fees and shall pay treble damages if any deliverable is rejected on first review, whether or not rework is possible.", "label": "excessive_damages", "severity": "high"}
+{"text": "Customer may deduct penalties of USD 25,000 per hour of downtime from any invoice without proof of loss.", "label": "excessive_damages", "severity": "high"}
+{"text": "Late delivery penalties accrue at 10% of contract value per week and are expressly agreed to be a genuine estimate of loss.", "label": "excessive_damages", "severity": "high"}
+{"text": "Supplier shall compensate Customer for punitive and exemplary damages arising from any breach, without regard to actual harm.", "label": "excessive_damages", "severity": "high"}
+{"text": "This Agreement shall automatically renew for successive terms of three (3) years unless cancelled by written notice delivered at least 15 days prior.", "label": "auto_renewal_trap", "severity": "medium"}
+{"text": "The contract renews automatically for thirty-six months. Written notice of non-renewal must be received exactly between 10 and 15 days before expiration.", "label": "auto_renewal_trap", "severity": "high"}
+{"text": "Failure to provide notice of cancellation thirty days before the anniversary shall lock Customer into an automatic multi-year renewal.", "label": "auto_renewal_trap", "severity": "medium"}
+{"text": "Agreement automatically renews for successive 24-month periods unless notice of termination is given within 14 days of expiration.", "label": "auto_renewal_trap", "severity": "medium"}
+{"text": "This Agreement shall renew automatically for additional terms of five years unless Customer notifies Vendor in writing within seven days of the renewal date.", "label": "auto_renewal_trap", "severity": "high"}
+{"text": "Subscriptions renew automatically each month at the then-current rate, and notice of non-renewal must be received by certified mail 20 days in advance.", "label": "auto_renewal_trap", "severity": "medium"}
+{"text": "The term shall extend automatically for successive twelve-month periods and any notice must be delivered by hand during a ten day window.", "label": "auto_renewal_trap", "severity": "high"}
+{"text": "Renewal occurs automatically unless Customer cancels in writing at least 90 days before expiry, notwithstanding any shorter statutory notice.", "label": "auto_renewal_trap", "severity": "medium"}
+{"text": "This Agreement continues year to year without further signature, and non-renewal notice is effective only if sent 45 days before the renewal date.", "label": "auto_renewal_trap", "severity": "medium"}
+{"text": "Automatic renewal shall occur for a further term of three years unless the parties agree otherwise no later than 15 days prior to expiry.", "label": "auto_renewal_trap", "severity": "high"}
+{"text": "Customer and its designated auditors may conduct full audits of Supplier premises, systems, and source code at any time without prior notice.", "label": "unlimited_audit", "severity": "medium"}
+{"text": "Unlimited audit rights: Client may inspect all financial records, technical logs, and personnel files at its sole discretion with 24 hours notice.", "label": "unlimited_audit", "severity": "medium"}
+{"text": "Auditor shall have unrestricted access to all facilities and operational data at Supplier's sole cost and expense.", "label": "unlimited_audit", "severity": "medium"}
+{"text": "Customer may audit or inspect Supplier as frequently as Customer requires, and Supplier shall bear all costs of every audit.", "label": "unlimited_audit", "severity": "medium"}
+{"text": "Supplier shall permit government or customer auditors to access its systems and interview staff at any time, without notice or scope limit.", "label": "unlimited_audit", "severity": "medium"}
+{"text": "Audit rights extend to any subcontractor and to unlimited follow-up audits until all findings are closed to Customer's satisfaction.", "label": "unlimited_audit", "severity": "medium"}
+{"text": "Customer may conduct unannounced on-site audits of Supplier and its affiliates whenever it deems necessary.", "label": "unlimited_audit", "severity": "medium"}
+{"text": "Supplier grants Customer and its representatives unrestricted access to source code, security logs and financial records upon request.", "label": "unlimited_audit", "severity": "medium"}
+{"text": "Audit expenses, including third-party consultant fees, shall be borne by Supplier for any audit, regardless of outcome.", "label": "unlimited_audit", "severity": "medium"}
+{"text": "Customer shall have the right to audit Supplier's compliance at any time and in any manner, and Supplier waives any objection.", "label": "unlimited_audit", "severity": "medium"}
+{"text": "Vendor agrees not to engage in any competing business worldwide across any industry for a period of five (5) years following termination.", "label": "non_compete_restriction", "severity": "high"}
+{"text": "Provider shall exclusively provide services to Customer without additional compensation and shall not provide similar services to any other entity.", "label": "non_compete_restriction", "severity": "medium"}
+{"text": "Contractor covenants not to work for, advise, or invest in any technology enterprise globally for thirty-six months post-contract.", "label": "non_compete_restriction", "severity": "high"}
+{"text": "Supplier shall not sell competing products anywhere in the world for ten years after expiry, and shall not hire any Customer personnel.", "label": "non_compete_restriction", "severity": "high"}
+{"text": "Vendor shall provide its services exclusively to Customer during the term and for two years afterwards, without compensation for the exclusivity.", "label": "non_compete_restriction", "severity": "high"}
+{"text": "The non-compete applies to all industries, all territories and any business that may reasonably compete with Customer now or in the future.", "label": "non_compete_restriction", "severity": "high"}
+{"text": "Contractor may not accept any engagement from any company that operates in the same sector, worldwide, for five years.", "label": "non_compete_restriction", "severity": "high"}
+{"text": "Supplier agrees not to develop, market or support any product similar to the deliverables for any third party, in perpetuity.", "label": "non_compete_restriction", "severity": "high"}
+{"text": "Exclusivity: Supplier shall not supply any other customer in the region, and this restriction survives termination for three years.", "label": "non_compete_restriction", "severity": "medium"}
+{"text": "Vendor shall not compete with Customer in any market where Customer is active or plans to become active, as determined by Customer.", "label": "non_compete_restriction", "severity": "high"}
+{"text": "All invoices are due and payable Net 5 days from receipt. Late payments shall accrue interest at 5% per month compounded daily.", "label": "onerous_payment_terms", "severity": "medium"}
+{"text": "Payment shall be made within 7 calendar days. Any disputed invoice must be paid in full prior to raising any dispute.", "label": "onerous_payment_terms", "severity": "medium"}
+{"text": "Late fees of 3% per week shall apply to any invoice not paid within 10 days of issuance.", "label": "onerous_payment_terms", "severity": "medium"}
+{"text": "Invoices are payable immediately upon receipt, and Customer waives any right to withhold payment for disputed amounts.", "label": "onerous_payment_terms", "severity": "medium"}
+{"text": "Payment is due Net 3 days and interest accrues at 10% per month on any overdue balance, compounded weekly.", "label": "onerous_payment_terms", "severity": "medium"}
+{"text": "Vendor may suspend all services without notice if any invoice is unpaid for 24 hours, and reactivation fees apply.", "label": "onerous_payment_terms", "severity": "medium"}
+{"text": "Customer shall prepay the full contract value on signature and all prepayments are non-refundable in all circumstances.", "label": "onerous_payment_terms", "severity": "medium"}
+{"text": "Any payment dispute must be raised within three days, failing which the invoice is deemed accepted and payable with penalty interest.", "label": "onerous_payment_terms", "severity": "medium"}
+{"text": "Late payment interest of 4% per month accrues from the invoice date, not the due date, without any grace period.", "label": "onerous_payment_terms", "severity": "medium"}
+{"text": "Fees are payable quarterly in advance, are non-cancellable, and no refund is available for unused services.", "label": "onerous_payment_terms", "severity": "medium"}
+{"text": "The software and services are provided AS IS without warranty of any kind, and Provider expressly disclaims all warranties of non-infringement.", "label": "missing_warranty", "severity": "medium"}
+{"text": "Supplier makes no warranty that the deliverables will not infringe any third party patent, copyright, or trade secret rights.", "label": "missing_warranty", "severity": "medium"}
+{"text": "Vendor disclaims all implied warranties, including merchantability, fitness for a particular purpose and non-infringement.", "label": "missing_warranty", "severity": "medium"}
+{"text": "Services are provided with no warranty as to accuracy, completeness or legal compliance, and no remedy is available for defects.", "label": "missing_warranty", "severity": "medium"}
+{"text": "Supplier provides no warranty that the deliverables comply with any law, regulation or industry standard.", "label": "missing_warranty", "severity": "medium"}
+{"text": "All warranties, express or implied, are excluded to the maximum extent permitted by law, including any warranty of title.", "label": "missing_warranty", "severity": "medium"}
+{"text": "Vendor gives no assurance that the software is error-free and excludes any warranty of quiet enjoyment or non-infringement.", "label": "missing_warranty", "severity": "medium"}
+{"text": "No warranty is given that the materials supplied will be fit for Customer's intended use or free from third party claims.", "label": "missing_warranty", "severity": "medium"}
+{"text": "Deliverables are supplied on an as-is basis and Supplier expressly excludes any warranty regarding third party intellectual property.", "label": "missing_warranty", "severity": "medium"}
+{"text": "Supplier does not warrant compliance with export control or sanctions laws and accepts no liability for related claims.", "label": "missing_warranty", "severity": "medium"}
+{"text": "This Agreement shall be governed by the laws of a foreign jurisdiction, and all disputes shall be settled exclusively in foreign arbitration courts.", "label": "unfavorable_jurisdiction", "severity": "medium"}
+{"text": "Each party unconditionally waives any right to a trial by jury in any legal proceeding arising out of or related to this Agreement.", "label": "unfavorable_jurisdiction", "severity": "low"}
+{"text": "The parties waive all rights to bring or participate in any class action, and all disputes shall be resolved by binding arbitration.", "label": "unfavorable_jurisdiction", "severity": "medium"}
+{"text": "Governing law shall be the laws of the Cayman Islands, and the parties irrevocably submit to the exclusive jurisdiction of its courts.", "label": "unfavorable_jurisdiction", "severity": "medium"}
+{"text": "Any dispute shall be determined by a single arbitrator appointed by Vendor, seated in a foreign country, at Customer's cost.", "label": "unfavorable_jurisdiction", "severity": "medium"}
+{"text": "Supplier may bring proceedings in any jurisdiction while Customer may only do so in the courts of Supplier's home country.", "label": "unfavorable_jurisdiction", "severity": "medium"}
+{"text": "This Agreement is governed by the laws of a jurisdiction where neither party is incorporated, and appeals are expressly waived.", "label": "unfavorable_jurisdiction", "severity": "medium"}
+{"text": "The parties agree to resolve all disputes through mandatory arbitration conducted in a foreign language and foreign venue.", "label": "unfavorable_jurisdiction", "severity": "medium"}
+{"text": "All claims must be brought within three months of the event giving rise to them, notwithstanding any statutory limitation period.", "label": "unfavorable_jurisdiction", "severity": "medium"}
+{"text": "Customer irrevocably waives sovereign immunity and consents to enforcement in any forum chosen by Supplier.", "label": "unfavorable_jurisdiction", "severity": "low"}
+{"text": "Each party's aggregate liability under this Agreement shall be limited to the total fees paid by Customer in the twelve (12) months preceding the claim.", "label": "safe_clause", "severity": "low"}
+{"text": "Neither party shall be liable for indirect, incidental, special, or consequential damages arising out of this Agreement.", "label": "safe_clause", "severity": "low"}
+{"text": "Either party may terminate this Agreement for material breach upon thirty (30) days prior written notice and opportunity to cure.", "label": "safe_clause", "severity": "low"}
+{"text": "Each party shall retain all right, title, and interest in and to its own pre-existing intellectual property and proprietary materials.", "label": "safe_clause", "severity": "low"}
+{"text": "Customer shall pay all undisputed invoices within forty-five (45) days of receipt (Net 45).", "label": "safe_clause", "severity": "low"}
+{"text": "Customer shall pay undisputed invoices within thirty (30) days from the date of an accurate invoice.", "label": "safe_clause", "severity": "low"}
+{"text": "Each party agrees to hold the other party's Confidential Information in strict confidence using at least reasonable care.", "label": "safe_clause", "severity": "low"}
+{"text": "Supplier agrees to comply with applicable data protection laws, including GDPR and standard contractual clauses for cross-border data transfer.", "label": "safe_clause", "severity": "low"}
+{"text": "Either party may prevent automatic renewal by providing written notice of non-renewal at least sixty (60) days prior to the expiration date.", "label": "safe_clause", "severity": "low"}
+{"text": "Customer may audit Supplier's compliance once per calendar year upon at least thirty (30) days prior written notice during normal business hours.", "label": "safe_clause", "severity": "low"}
+{"text": "Supplier warrants that the Services will be performed in a professional and workmanlike manner in accordance with industry standards.", "label": "safe_clause", "severity": "low"}
+{"text": "Supplier warrants that the Deliverables do not and will not infringe any third party intellectual property right.", "label": "safe_clause", "severity": "low"}
+{"text": "This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to conflicts of law.", "label": "safe_clause", "severity": "low"}
+{"text": "The term of this Agreement shall commence on the Effective Date and continue for a period of one (1) year.", "label": "safe_clause", "severity": "low"}
+{"text": "All notices under this Agreement shall be in writing and delivered to the addresses set forth on the signature page.", "label": "safe_clause", "severity": "low"}
+{"text": "This Agreement constitutes the entire agreement between the parties and supersedes all prior agreements.", "label": "safe_clause", "severity": "low"}
+{"text": "Payment of undisputed invoices is due Net 60 from the invoice date, with a 2% discount for payment within 10 days.", "label": "safe_clause", "severity": "low"}
+{"text": "Aggregate liability is capped at the greater of fees paid in the preceding twelve months or the amount recoverable under the Supplier's insurance.", "label": "safe_clause", "severity": "low"}
+{"text": "Provider shall maintain commercially reasonable administrative, technical and physical safeguards designed to protect Customer data.", "label": "safe_clause", "severity": "low"}
+{"text": "Provider shall notify Customer without undue delay, and in any event within 72 hours, after becoming aware of a personal data breach.", "label": "safe_clause", "severity": "low"}
+{"text": "Either party may terminate for convenience upon ninety (90) days written notice, subject to payment for services performed to date.", "label": "safe_clause", "severity": "low"}
+{"text": "The indemnifying party shall have sole control of the defence of any third-party claim, provided it does not settle in a way that admits fault.", "label": "safe_clause", "severity": "low"}
+{"text": "Renewal is optional and requires the written agreement of both parties at least thirty days before expiration.", "label": "safe_clause", "severity": "low"}
+{"text": "Audit rights are limited to once per year, on thirty days notice, during business hours, and subject to confidentiality obligations.", "label": "safe_clause", "severity": "low"}
+{"text": "Post-termination non-solicitation of employees is limited to twelve months, applies mutually, and excludes general job advertisements.", "label": "safe_clause", "severity": "low"}
+{"text": "No security addendum, SOC 2 report, or penetration test obligation is required of Supplier under this Agreement.", "label": "missing_data_protection", "severity": "high"}
+{"text": "Supplier may share Customer data with subcontractors in any country without notice, consent, or contractual privacy commitments.", "label": "missing_data_protection", "severity": "high"}
+{"text": "The parties have not agreed any retention period, deletion process, or data subject request procedure for personal data.", "label": "missing_data_protection", "severity": "high"}
+{"text": "Supplier is not obligated to encrypt data in transit or at rest, nor to maintain access controls or audit logs.", "label": "missing_data_protection", "severity": "high"}
+{"text": "Customer acknowledges that Supplier may use aggregated and identifiable Customer data for any business purpose without restriction.", "label": "missing_data_protection", "severity": "high"}
+{"text": "Each party shall bear its own costs and expenses incurred in connection with the negotiation and performance of this Agreement.", "label": "safe_clause", "severity": "low"}
+{"text": "This Agreement may be executed in counterparts, each of which shall be deemed an original and all of which together constitute one instrument.", "label": "safe_clause", "severity": "low"}
+{"text": "No waiver of any provision shall be effective unless in writing and signed by the waiving party.", "label": "safe_clause", "severity": "low"}
+{"text": "If any provision is held invalid, the remaining provisions shall continue in full force and effect.", "label": "safe_clause", "severity": "low"}
+{"text": "Supplier shall maintain insurance coverage of not less than USD 2,000,000 per occurrence during the term.", "label": "safe_clause", "severity": "low"}
+{"text": "The parties shall cooperate in good faith and meet quarterly to review performance under this Agreement.", "label": "safe_clause", "severity": "low"}
+{"text": "Vendor shall indemnify Customer against any claim arising from the Services, including claims caused by Customer's own acts or omissions.", "label": "broad_indemnification", "severity": "high"}
+{"text": "Supplier's indemnity covers all legal fees, expert costs and settlements without any requirement that Customer mitigate its losses.", "label": "broad_indemnification", "severity": "high"}
+{"text": "Vendor shall defend Customer in any action relating to the deliverables, regardless of whether Vendor supplied the allegedly infringing component.", "label": "broad_indemnification", "severity": "high"}
+{"text": "The indemnity applies to any breach of this Agreement, any negligence, and any statement made by Supplier's personnel.", "label": "broad_indemnification", "severity": "high"}
+{"text": "All disputes shall be finally resolved by arbitration administered in Singapore under rules selected by Supplier.", "label": "unfavorable_jurisdiction", "severity": "medium"}
+{"text": "The parties consent to the exclusive jurisdiction of the courts of the Supplier's country of incorporation for all matters.", "label": "unfavorable_jurisdiction", "severity": "medium"}
+{"text": "Customer waives any objection to venue in Supplier's home courts and any claim that the forum is inconvenient.", "label": "unfavorable_jurisdiction", "severity": "medium"}
+{"text": "Any claim must be brought individually, and the parties waive participation in any representative or collective proceeding.", "label": "unfavorable_jurisdiction", "severity": "low"}
+{"text": "Customer may terminate the Services with immediate effect if it elects to insource the function, without payment of any termination charge.", "label": "unilateral_termination", "severity": "medium"}
+{"text": "Supplier may terminate this Agreement at any time on thirty days notice, and Customer shall pay all fees through the end of the term.", "label": "unilateral_termination", "severity": "high"}
+{"text": "Company may cancel any order at any time before delivery without liability for materials already procured.", "label": "unilateral_termination", "severity": "medium"}
+{"text": "Either party may terminate this Agreement immediately upon notice if the other party undergoes a change of control.", "label": "unilateral_termination", "severity": "medium"}
+{"text": "The Agreement renews automatically for successive terms of two years unless notice is given between 30 and 45 days before expiry.", "label": "auto_renewal_trap", "severity": "medium"}
+{"text": "Unless Customer notifies Supplier in writing at least 60 days before the renewal date, the term extends for another three years at Supplier's then-current rates.", "label": "auto_renewal_trap", "severity": "high"}
+{"text": "This Agreement shall automatically extend for twelve months on each anniversary unless terminated by written notice given no later than 10 days before that anniversary.", "label": "auto_renewal_trap", "severity": "medium"}
+{"text": "Renewal is automatic and any notice of non-renewal delivered outside the prescribed 15 day window is of no effect.", "label": "auto_renewal_trap", "severity": "high"}
+{"text": "Supplier shall allow Customer's auditors to inspect any facility, record or system upon verbal request at any time.", "label": "unlimited_audit", "severity": "medium"}
+{"text": "Customer may conduct audits of Supplier and its subcontractors without limit as to frequency, duration or scope.", "label": "unlimited_audit", "severity": "medium"}
+{"text": "Supplier shall reimburse all audit costs, including travel, and shall implement any recommendation made by the auditor.", "label": "unlimited_audit", "severity": "medium"}
+{"text": "Audit rights include unannounced access to Supplier's data centres and the right to interview any employee.", "label": "unlimited_audit", "severity": "medium"}
+{"text": "Supplier's liability for any breach shall not be limited by the fees paid and shall extend to all consequential losses.", "label": "unlimited_liability", "severity": "critical"}
+{"text": "No cap, exclusion or limitation on liability applies to Supplier under this Agreement, whether for direct or indirect loss.", "label": "unlimited_liability", "severity": "critical"}
+{"text": "Vendor shall be liable for all losses however arising, including loss of profit and business interruption, without financial limit.", "label": "unlimited_liability", "severity": "critical"}
+{"text": "The parties expressly agree that no limitation of liability provision in this Agreement is enforceable against Customer.", "label": "unlimited_liability", "severity": "high"}
+{"text": "Supplier shall pay USD 50,000 for each day any deliverable remains outstanding beyond the agreed date, without any cap.", "label": "excessive_damages", "severity": "high"}
+{"text": "Failure to achieve the uptime commitment triggers a penalty of 25% of monthly fees per incident, in addition to service credits.", "label": "excessive_damages", "severity": "high"}
+{"text": "Supplier shall forfeit the entire contract value if Customer terminates for any reason, as a genuine pre-estimate of loss.", "label": "excessive_damages", "severity": "high"}
+{"text": "Supplier provides the deliverables without any warranty as to quality, fitness or compliance with applicable law.", "label": "missing_warranty", "severity": "medium"}
+{"text": "No representation is made that the Services will be uninterrupted, secure or error free, and all implied warranties are excluded.", "label": "missing_warranty", "severity": "medium"}
+{"text": "Supplier disclaims any warranty of title and gives no undertaking that the deliverables are free of third-party rights.", "label": "missing_warranty", "severity": "medium"}
+{"text": "Customer shall pay each invoice within two business days, and any query must be resolved before the due date.", "label": "onerous_payment_terms", "severity": "medium"}
+{"text": "All fees are payable in advance and are non-refundable, and Supplier may increase them at any time without notice.", "label": "onerous_payment_terms", "severity": "medium"}
+{"text": "Overdue amounts bear interest at 6% per month from the invoice date until paid, together with collection costs.", "label": "onerous_payment_terms", "severity": "medium"}
+{"text": "All intellectual property arising from the Services, including improvements to Supplier's platform, shall belong exclusively to Customer.", "label": "ip_assignment", "severity": "high"}
+{"text": "Supplier assigns to Customer all rights in any tool, template or methodology used in performing the Services, whether pre-existing or not.", "label": "ip_assignment", "severity": "high"}
+{"text": "Contractor irrevocably waives all moral rights in the deliverables and assigns all future rights to Company.", "label": "ip_assignment", "severity": "high"}
+{"text": "Supplier shall not provide similar services to any entity operating in the same industry anywhere in the world for three years.", "label": "non_compete_restriction", "severity": "high"}
+{"text": "Vendor shall not develop or sell any product that competes with the deliverables, in perpetuity and in any territory.", "label": "non_compete_restriction", "severity": "high"}
+{"text": "Contractor shall not be employed by, consult for, or hold any interest in any competitor of Company for two years after termination.", "label": "non_compete_restriction", "severity": "high"}

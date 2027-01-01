@@ -1,0 +1,55 @@
+{
+  "task": "Clause-level legal risk evaluation with an explicit enterprise playbook.",
+  "labels": [
+    "critical",
+    "high",
+    "medium",
+    "low",
+    "none"
+  ],
+  "policy": {
+    "critical": "POL-01 Liability: exposure must be capped at fees paid.",
+    "high": "POL-02 Indemnity, IP and data protection: one-sided or missing terms block approval.",
+    "medium": "POL-03 Term, audit and exclusivity: require legal review before signature.",
+    "none": "POL-04 Standard protection present; no escalation required."
+  },
+  "provenance": "Authored by an AI assistant for evaluation. Not an expert annotation. Requires independent legal review before use as ground truth.",
+  "ground_truth_status": "draft, pending independent legal review",
+  "topics": [
+    "assignment_with_consent",
+    "assignment_without_consent",
+    "audit_scheduled",
+    "audit_unlimited",
+    "auto_renewal_long_notice",
+    "auto_renewal_short_notice",
+    "capped_liability",
+    "conditional_liability",
+    "data_protection_present",
+    "exclusivity_with_commitment",
+    "exclusivity_without_compensation",
+    "ip_present_assignment",
+    "ip_retained",
+    "liability_cap_exists",
+    "liability_carve_outs",
+    "limited_license",
+    "liquidated_damages_capped",
+    "liquidated_damages_excessive",
+    "missing_data_protection",
+    "mutual_indemnity",
+    "negated_unlimited_liability",
+    "no_liability_cap",
+    "perpetual_license",
+    "service_level_missing",
+    "service_level_present",
+    "termination_with_cure",
+    "uncapped_liability",
+    "unilateral_indemnity",
+    "unilateral_termination",
+    "unlimited_liability"
+  ],
+  "splits": {
+    "dev": 30,
+    "test": 30
+  },
+  "note": "The test split is scored once, after the engine guards are frozen on dev. Rows are clause excerpts, not whole contracts, so contract-level findings such as a missing clause cannot be inferred from a single excerpt."
+}

@@ -1,0 +1,883 @@
+{
+  "generated_at": "2026-12-09T19:16:43.277694+00:00",
+  "task": "Clause-level legal-risk evaluation against an explicit playbook.",
+  "split": "dev",
+  "protocol": {
+    "unit": "one clause excerpt per row",
+    "positive": "the expected finding type appears in the engine output for that clause",
+    "negative": "a safe row must produce no finding at all",
+    "severity": "engine severity must equal the playbook severity for each detected type"
+  },
+  "alias_map": {},
+  "dataset": "C:\\Users\\Veronica\\Desktop\\final papers\\proj\\Contract_Management_System_2z-main\\backend\\ml\\datasets\\risk_eval\\dev.jsonl",
+  "ground_truth": "Draft annotation written for this evaluation and labelled with the playbook in risk_eval/playbook.json. NOT an expert annotation; requires independent legal review.",
+  "summary": {
+    "rows": 30,
+    "micro": {
+      "tp": 14,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.8235,
+      "recall": 1.0,
+      "f1": 0.9032
+    },
+    "detection_rate_on_risky": 1.0,
+    "false_positive_rate_on_safe": 0.0,
+    "status_accuracy": 1.0,
+    "severity_accuracy_on_detected": 1.0,
+    "counts": {
+      "risky": 14,
+      "safe": 16
+    },
+    "per_topic": {
+      "capped_liability": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "uncapped_liability": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "unlimited_liability": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "negated_unlimited_liability": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "liability_carve_outs": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "conditional_liability": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "mutual_indemnity": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "unilateral_indemnity": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "auto_renewal_short_notice": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "auto_renewal_long_notice": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "unilateral_termination": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "termination_with_cure": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "missing_data_protection": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "data_protection_present": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "service_level_missing": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "service_level_present": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "ip_present_assignment": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "ip_retained": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "perpetual_license": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "limited_license": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "audit_unlimited": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "audit_scheduled": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exclusivity_without_compensation": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "exclusivity_with_commitment": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "assignment_without_consent": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "assignment_with_consent": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "liquidated_damages_excessive": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "liquidated_damages_capped": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "no_liability_cap": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "liability_cap_exists": {
+        "rows": 1,
+        "status_correct": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "RISK-D01",
+      "topic": "capped_liability",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "In no event shall either party's aggregate liability exceed the total fees paid by Customer in the twelve (12) months preceding the claim."
+    },
+    {
+      "id": "RISK-D02",
+      "topic": "uncapped_liability",
+      "risk_status": "risky",
+      "expected_types": [
+        "unlimited_liability"
+      ],
+      "expected_severity": "critical",
+      "predicted_types": [
+        "unlimited_liability"
+      ],
+      "scored_types": [
+        "unlimited_liability"
+      ],
+      "predicted_severity": {
+        "unlimited_liability": "critical"
+      },
+      "tp": [
+        "unlimited_liability"
+      ],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": true,
+      "excerpt": "Supplier's liability for all losses arising under this Agreement shall be uncapped and shall not be subject to any limitation."
+    },
+    {
+      "id": "RISK-D03",
+      "topic": "unlimited_liability",
+      "risk_status": "risky",
+      "expected_types": [
+        "unlimited_liability"
+      ],
+      "expected_severity": "critical",
+      "predicted_types": [
+        "unlimited_liability"
+      ],
+      "scored_types": [
+        "unlimited_liability"
+      ],
+      "predicted_severity": {
+        "unlimited_liability": "critical"
+      },
+      "tp": [
+        "unlimited_liability"
+      ],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": true,
+      "excerpt": "The Supplier accepts unlimited liability for any and all losses suffered by the Customer."
+    },
+    {
+      "id": "RISK-D04",
+      "topic": "negated_unlimited_liability",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "Neither party shall have unlimited liability under this Agreement."
+    },
+    {
+      "id": "RISK-D05",
+      "topic": "liability_carve_outs",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "Liability shall be capped except in cases of fraud, wilful misconduct or death or personal injury caused by negligence."
+    },
+    {
+      "id": "RISK-D06",
+      "topic": "conditional_liability",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "Supplier shall be liable for direct damages only where such damages arise from its breach of Clause 5 and are proven by Customer."
+    },
+    {
+      "id": "RISK-D07",
+      "topic": "mutual_indemnity",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "Each party shall indemnify the other party against third-party claims to the extent caused by its own negligence or wilful misconduct."
+    },
+    {
+      "id": "RISK-D08",
+      "topic": "unilateral_indemnity",
+      "risk_status": "risky",
+      "expected_types": [
+        "broad_indemnification"
+      ],
+      "expected_severity": "high",
+      "predicted_types": [
+        "broad_indemnification"
+      ],
+      "scored_types": [
+        "broad_indemnification"
+      ],
+      "predicted_severity": {
+        "broad_indemnification": "high"
+      },
+      "tp": [
+        "broad_indemnification"
+      ],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": true,
+      "excerpt": "Supplier shall indemnify, defend and hold harmless Customer from any and all losses, damages and claims of every kind."
+    },
+    {
+      "id": "RISK-D09",
+      "topic": "auto_renewal_short_notice",
+      "risk_status": "risky",
+      "expected_types": [
+        "auto_renewal_short_notice"
+      ],
+      "expected_severity": "high",
+      "predicted_types": [
+        "auto_renewal_short_notice"
+      ],
+      "scored_types": [
+        "auto_renewal_short_notice"
+      ],
+      "predicted_severity": {
+        "auto_renewal_short_notice": "high"
+      },
+      "tp": [
+        "auto_renewal_short_notice"
+      ],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": true,
+      "excerpt": "This Agreement shall automatically renew for successive twelve-month periods unless either party gives written notice of non-renewal at least thirty (30) days before the end of the current term."
+    },
+    {
+      "id": "RISK-D10",
+      "topic": "auto_renewal_long_notice",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "Either party may prevent renewal by giving written notice at least sixty (60) days before the renewal date."
+    },
+    {
+      "id": "RISK-D11",
+      "topic": "unilateral_termination",
+      "risk_status": "risky",
+      "expected_types": [
+        "unilateral_termination"
+      ],
+      "expected_severity": "medium",
+      "predicted_types": [
+        "unilateral_termination"
+      ],
+      "scored_types": [
+        "unilateral_termination"
+      ],
+      "predicted_severity": {
+        "unilateral_termination": "medium"
+      },
+      "tp": [
+        "unilateral_termination"
+      ],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": true,
+      "excerpt": "Customer may terminate this Agreement immediately at any time without cause."
+    },
+    {
+      "id": "RISK-D12",
+      "topic": "termination_with_cure",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "Either party may terminate for material breach after thirty (30) days' written notice if the breach remains uncured."
+    },
+    {
+      "id": "RISK-D13",
+      "topic": "missing_data_protection",
+      "risk_status": "risky",
+      "expected_types": [
+        "missing_data_protection"
+      ],
+      "expected_severity": "high",
+      "predicted_types": [
+        "missing_data_protection"
+      ],
+      "scored_types": [
+        "missing_data_protection"
+      ],
+      "predicted_severity": {
+        "missing_data_protection": "high"
+      },
+      "tp": [
+        "missing_data_protection"
+      ],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": true,
+      "excerpt": "The Agreement does not address personal data protection or the processing of personal data by Supplier."
+    },
+    {
+      "id": "RISK-D14",
+      "topic": "data_protection_present",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "Supplier shall process personal data only on documented instructions from Customer and shall notify Customer of any personal data breach within 72 hours, in accordance with GDPR Article 33."
+    },
+    {
+      "id": "RISK-D15",
+      "topic": "service_level_missing",
+      "risk_status": "risky",
+      "expected_types": [
+        "service_level_missing"
+      ],
+      "expected_severity": "medium",
+      "predicted_types": [
+        "service_level_missing"
+      ],
+      "scored_types": [
+        "service_level_missing"
+      ],
+      "predicted_severity": {
+        "service_level_missing": "medium"
+      },
+      "tp": [
+        "service_level_missing"
+      ],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": true,
+      "excerpt": "The Services are provided without a service level commitment of any kind."
+    },
+    {
+      "id": "RISK-D16",
+      "topic": "service_level_present",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "Supplier shall meet a monthly uptime of 99.9% and shall issue service credits of 10% of monthly fees for each 0.1% shortfall."
+    },
+    {
+      "id": "RISK-D17",
+      "topic": "ip_present_assignment",
+      "risk_status": "risky",
+      "expected_types": [
+        "ip_assignment_employee"
+      ],
+      "expected_severity": "high",
+      "predicted_types": [
+        "ip_assignment_employee"
+      ],
+      "scored_types": [
+        "ip_assignment_employee"
+      ],
+      "predicted_severity": {
+        "ip_assignment_employee": "high"
+      },
+      "tp": [
+        "ip_assignment_employee"
+      ],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": true,
+      "excerpt": "Consultant hereby assigns all intellectual property and inventions created under this Agreement to the Company."
+    },
+    {
+      "id": "RISK-D18",
+      "topic": "ip_retained",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "Each party retains all right, title and interest in its pre-existing intellectual property, and no licence is granted except as expressly stated."
+    },
+    {
+      "id": "RISK-D19",
+      "topic": "perpetual_license",
+      "risk_status": "risky",
+      "expected_types": [
+        "perpetual_license"
+      ],
+      "expected_severity": "medium",
+      "predicted_types": [
+        "ip_assignment",
+        "perpetual_license"
+      ],
+      "scored_types": [
+        "ip_assignment",
+        "perpetual_license"
+      ],
+      "predicted_severity": {
+        "perpetual_license": "medium",
+        "ip_assignment": "high"
+      },
+      "tp": [
+        "perpetual_license"
+      ],
+      "fp": [
+        "ip_assignment"
+      ],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": true,
+      "excerpt": "Company grants Supplier a perpetual, irrevocable license to use, reproduce and modify the Software."
+    },
+    {
+      "id": "RISK-D20",
+      "topic": "limited_license",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "Supplier is granted a non-exclusive, non-transferable licence for the term of this Agreement solely to provide the Services."
+    },
+    {
+      "id": "RISK-D21",
+      "topic": "audit_unlimited",
+      "risk_status": "risky",
+      "expected_types": [
+        "audit_rights_unlimited"
+      ],
+      "expected_severity": "medium",
+      "predicted_types": [
+        "audit_rights_unlimited"
+      ],
+      "scored_types": [
+        "audit_rights_unlimited"
+      ],
+      "predicted_severity": {
+        "audit_rights_unlimited": "medium"
+      },
+      "tp": [
+        "audit_rights_unlimited"
+      ],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": true,
+      "excerpt": "Customer may audit Supplier's records at any time without prior notice."
+    },
+    {
+      "id": "RISK-D22",
+      "topic": "audit_scheduled",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "Customer may audit Supplier's records once per calendar year during business hours with fifteen (15) days' prior written notice."
+    },
+    {
+      "id": "RISK-D23",
+      "topic": "exclusivity_without_compensation",
+      "risk_status": "risky",
+      "expected_types": [
+        "exclusivity_without_compensation"
+      ],
+      "expected_severity": "medium",
+      "predicted_types": [
+        "exclusivity_without_compensation",
+        "non_compete_restriction"
+      ],
+      "scored_types": [
+        "exclusivity_without_compensation",
+        "non_compete_restriction"
+      ],
+      "predicted_severity": {
+        "exclusivity_without_compensation": "medium",
+        "non_compete_restriction": "high"
+      },
+      "tp": [
+        "exclusivity_without_compensation"
+      ],
+      "fp": [
+        "non_compete_restriction"
+      ],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": true,
+      "excerpt": "Distributor shall sell the Products exclusively without additional compensation from Supplier."
+    },
+    {
+      "id": "RISK-D24",
+      "topic": "exclusivity_with_commitment",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "Distributor is appointed as exclusive distributor in the Territory in consideration of the minimum purchase commitment set out in Schedule 2."
+    },
+    {
+      "id": "RISK-D25",
+      "topic": "assignment_without_consent",
+      "risk_status": "risky",
+      "expected_types": [
+        "assignment_without_consent"
+      ],
+      "expected_severity": "medium",
+      "predicted_types": [
+        "assignment_without_consent"
+      ],
+      "scored_types": [
+        "assignment_without_consent"
+      ],
+      "predicted_severity": {
+        "assignment_without_consent": "medium"
+      },
+      "tp": [
+        "assignment_without_consent"
+      ],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": true,
+      "excerpt": "Supplier may assign this Agreement without the prior written consent of Customer."
+    },
+    {
+      "id": "RISK-D26",
+      "topic": "assignment_with_consent",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "Neither party may assign this Agreement without the prior written consent of the other party, save to an affiliate."
+    },
+    {
+      "id": "RISK-D27",
+      "topic": "liquidated_damages_excessive",
+      "risk_status": "risky",
+      "expected_types": [
+        "liquidated_damages_excessive"
+      ],
+      "expected_severity": "high",
+      "predicted_types": [
+        "liquidated_damages_excessive"
+      ],
+      "scored_types": [
+        "liquidated_damages_excessive"
+      ],
+      "predicted_severity": {
+        "liquidated_damages_excessive": "high"
+      },
+      "tp": [
+        "liquidated_damages_excessive"
+      ],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": true,
+      "excerpt": "Supplier shall pay liquidated damages in excess of $1,000,000 for each day of delay."
+    },
+    {
+      "id": "RISK-D28",
+      "topic": "liquidated_damages_capped",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "Liquidated damages of $5,000 per day shall apply, capped at 10% of the annual fees."
+    },
+    {
+      "id": "RISK-D29",
+      "topic": "no_liability_cap",
+      "risk_status": "risky",
+      "expected_types": [
+        "missing_limitation_of_liability"
+      ],
+      "expected_severity": "medium",
+      "predicted_types": [
+        "missing_limitation_of_liability",
+        "unlimited_liability"
+      ],
+      "scored_types": [
+        "missing_limitation_of_liability",
+        "unlimited_liability"
+      ],
+      "predicted_severity": {
+        "unlimited_liability": "critical",
+        "missing_limitation_of_liability": "medium"
+      },
+      "tp": [
+        "missing_limitation_of_liability"
+      ],
+      "fp": [
+        "unlimited_liability"
+      ],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": true,
+      "excerpt": "The parties agree that there is no limitation of liability for any claim under this Agreement."
+    },
+    {
+      "id": "RISK-D30",
+      "topic": "liability_cap_exists",
+      "risk_status": "safe",
+      "expected_types": [],
+      "expected_severity": "none",
+      "predicted_types": [],
+      "scored_types": [],
+      "predicted_severity": {},
+      "tp": [],
+      "fp": [],
+      "fn": [],
+      "status_correct": true,
+      "severity_correct": null,
+      "excerpt": "The limitation of liability in Clause 12 applies to all claims except those listed in Clause 12.4."
+    }
+  ],
+  "failures": []
+}

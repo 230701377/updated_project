@@ -1,0 +1,30 @@
+item,input_path,type,used_by,notes
+cuad_clauses,backend/ml/datasets/cuad_clauses.jsonl,dataset,execute_cuad_clauses + transformer + ml_revision,7183 rows; splits train 5066 dev 1117 test 1000; contract-held-out
+cuad_meta,backend/ml/datasets/cuad_meta.json,metadata,clause eval,510 contracts; 12 labels mapping
+cuad_raw,../CUAD_v1,dataset,extraction recall and document-level eval,outside project folder
+cuad_predictions,backend/ml/reports/cuad_clause_predictions.jsonl,saved predictions,ml_revision,1000 test rows; served and prototype predictions
+svm_full_predictions,backend/ml/reports/external_baseline_svm_predictions.jsonl,saved predictions,ml_revision,1000 test rows; existing SVM 0.893
+svm_2000_predictions,backend/ml/reports/svm_train2000_predictions.jsonl,saved predictions,ml_revision,1000 test rows; SVM on 2000 train rows 0.844
+svm_full_report,backend/ml/reports/external_baseline_svm.json,report,numbers audit,existing SVM configuration
+served_model,backend/ml/models/cuad_clause_model.joblib,model artifact,ml_revision threshold table,combined-clause-clf-v2; 29 labels; threshold 0.45
+transformer_old_run,results/task-r3-ml/transformer-run-2026-12-12/,saved run,transformer baseline,LEGAL-BERT 0.847 DistilBERT 0.804 frozen probes 2000 train rows
+transformer_rerun,results/task-2.1-transformer/,evidence,transformer baseline,re-run 2026-12-16; see FINAL_REPORT
+risk_playbook_rows,backend/ml/datasets/risk_eval/dev.jsonl + test.jsonl,dataset,risk sheet and risk eval,60 draft excerpts 30 dev 30 test; not expert labels
+risk_playbook_policy,backend/ml/datasets/risk_eval/playbook.json,metadata,risk eval,4-level policy summary and topics
+live_db,postgresql://contracts:contracts@localhost:5432/contracts,live database,tenancy check,90 contracts 92 users 0 auth_user_id; role superuser BYPASSRLS
+ablation_db,postgresql://contracts:contracts@localhost:5432/contracts_ablation,disposable database,enforcement_ablation + audit_overhead,created 2026-12-16 migrated to 0019
+candidate_svm_model,backend/ml/models/cuad_clause_model_svm_calibrated.joblib,model artifact,task_f2_svm_29label,29-label calibrated LinearSVC candidate; not default; CLAUSE_MODEL selects it
+f2_predictions,results/task-f2-ml/,saved predictions,task_f2_svm_29label,29-class test 7175 and 12-label test 1000 predictions+metrics
+clean_demo_db,postgresql://contracts:contracts@localhost:5432/contracts_demo,disposable database,make_demo_db + anchor_tamper_test,clean seeded demo database; rebuilt by make_demo_db.py --recreate
+tenancy_db,postgresql://contracts:contracts@localhost:5432/contracts_tenancy,disposable database,tenant_rls_attack,RLS attack matrix; app role clm_app
+external_anchor,results/task-f6-anchor/,evidence,export_signed_anchor + verify_anchor_standalone,signed anchor files and tamper_test.json (demo key only)
+risk_label_sheets,results/task-r4-risk/,blank forms,score_risk_sheet,120 rows each; no labels filled by assistant
+study_kit,results/task-r5-study/,blank forms,analyze_decision_study,6 scenarios; participant record header only
+real_contracts_manifest,results/task-h-real/manifest.csv,dataset,task-h-real collection,h_real_collect.py; 60 SEC EDGAR EX-10 exhibits 10 per guessed type; seed 20261218
+real_contracts_raw,data/real_contracts/raw/,cached downloads,h_real_collect.py,SEC EDGAR exhibit files cached locally; not redistributed
+real_contracts_cache,data/real_contracts/cache/,cached search json,h_real_collect.py,EDGAR full-text search and company JSON cached locally
+realstudy_db,postgresql://contracts:contracts@localhost:5432/contracts_realstudy,disposable database,h_real_setup_db + h_real_pipeline + h_real_cuad_compare + h_real_build_kit + h_real_governance,study-only database; dropped and rebuilt by h_real_setup_db.py --recreate
+real_ops,results/task-h-real/operational.json,evidence,h_real_pipeline.py,upload and analysis measurements from the live study API
+real_cuad_vs_real,results/task-h-real/cuad_vs_real.json,evidence,h_real_cuad_compare.py,CUAD test vs real clauses; agreement is not accuracy
+real_human_kit,results/task-h-real/human_kit/,blank forms,h_real_build_kit + h_real_score_kit,200 clauses (2 annotator copies) and 40 findings; no labels filled
+real_governance,results/task-h-real/governance.json + external_anchor/,evidence,h_real_governance.py,10 real contracts approval + audit chain + signed anchor; study demo keys only

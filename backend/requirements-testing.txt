@@ -1,0 +1,4 @@
+# Extra packages used only by the r8 experimental evaluation.
+# Hypothesis 6.98.15 is pinned because newer builds ship a native DLL that is
+# blocked by the local Application Control policy.
+hypothesis==6.98.15

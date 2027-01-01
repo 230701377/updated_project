@@ -1,0 +1,606 @@
+{
+  "generated_at": "2026-12-09T19:00:32.023852+00:00",
+  "task": "Implementation facts extracted from live artifacts, source constants and the database.",
+  "versions": {
+    "python": "3.12.0",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "numpy": "2.2.6",
+    "scipy": "1.13.1",
+    "scikit_learn": "1.6.0",
+    "sqlalchemy": "2.0.36",
+    "pydantic": "2.10.3",
+    "joblib": "1.6.0",
+    "pgvector": "unknown",
+    "fastapi": "0.115.5",
+    "uvicorn": "0.32.1",
+    "psycopg2": "2.9.12 (dt dec pq3 ext lo64)",
+    "pymupdf": null,
+    "pytesseract": null
+  },
+  "threads": {
+    "OMP_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null,
+    "torch_available": false,
+    "numpy_threads_default": 16,
+    "note": "scikit-learn uses the BLAS thread pool; no explicit cap is set in code."
+  },
+  "artifacts": {
+    "cuad_clause_model.joblib": {
+      "path": "C:\\Users\\Veronica\\Desktop\\final papers\\proj\\Contract_Management_System_2z-main\\backend\\ml\\models\\cuad_clause_model.joblib",
+      "present": true,
+      "size_bytes": 8080157,
+      "artifact_keys": [
+        "chosen_model",
+        "dataset",
+        "labels",
+        "metrics",
+        "model",
+        "other_label",
+        "threshold",
+        "trained_at",
+        "vectorizer",
+        "version"
+      ],
+      "version": "combined-clause-clf-v2",
+      "trained_at": "2026-12-08T17:07:45.691736+00:00",
+      "threshold": 0.45,
+      "labels": [
+        "amendment",
+        "assignment",
+        "audit_rights",
+        "boilerplate",
+        "compliance",
+        "confidentiality",
+        "counterparts",
+        "definitions",
+        "dispute_resolution",
+        "entire_agreement",
+        "exclusivity",
+        "expenses",
+        "governing_law",
+        "indemnification",
+        "insurance",
+        "intellectual_property",
+        "jurisdiction",
+        "limitation_of_liability",
+        "non_compete",
+        "non_solicitation",
+        "notices",
+        "other",
+        "payment_terms",
+        "pricing",
+        "taxes",
+        "term",
+        "termination",
+        "waiver",
+        "warranty"
+      ],
+      "vectorizer": {
+        "class": "FeatureUnion",
+        "word_ngram_range": null,
+        "max_features": null,
+        "min_df": null,
+        "sublinear_tf": null,
+        "analyzer": null,
+        "n_features": null,
+        "components": {
+          "word": {
+            "class": "TfidfVectorizer",
+            "ngram_range": [
+              1,
+              2
+            ],
+            "max_features": 8000,
+            "analyzer": "word"
+          },
+          "char": {
+            "class": "TfidfVectorizer",
+            "ngram_range": [
+              3,
+              5
+            ],
+            "max_features": 30000,
+            "analyzer": "char_wb"
+          }
+        },
+        "output_dimension": 38000
+      },
+      "model": {
+        "class": "LogisticRegression",
+        "solver": "lbfgs",
+        "max_iter": 4000,
+        "C": 4.0,
+        "penalty": "l2",
+        "class_weight": "balanced",
+        "tol": 0.0001,
+        "classes": [
+          "amendment",
+          "assignment",
+          "audit_rights",
+          "boilerplate",
+          "compliance",
+          "confidentiality",
+          "counterparts",
+          "definitions",
+          "dispute_resolution",
+          "entire_agreement",
+          "exclusivity",
+          "expenses",
+          "governing_law",
+          "indemnification",
+          "insurance",
+          "intellectual_property",
+          "jurisdiction",
+          "limitation_of_liability",
+          "non_compete",
+          "non_solicitation",
+          "notices",
+          "other",
+          "payment_terms",
+          "pricing",
+          "taxes",
+          "term",
+          "termination",
+          "waiver",
+          "warranty"
+        ],
+        "n_classes": 29,
+        "coef_shape": [
+          29,
+          38000
+        ]
+      }
+    },
+    "contract_type_model.joblib": {
+      "path": "C:\\Users\\Veronica\\Desktop\\final papers\\proj\\Contract_Management_System_2z-main\\backend\\ml\\models\\contract_type_model.joblib",
+      "present": true,
+      "size_bytes": 5457394,
+      "artifact_keys": [
+        "chosen_model",
+        "dataset",
+        "labels",
+        "metrics",
+        "model",
+        "threshold",
+        "trained_at",
+        "vectorizer",
+        "version"
+      ],
+      "version": "contract-type-clf-v3-cuad",
+      "trained_at": "2026-12-08T18:21:24.572665+00:00",
+      "threshold": 0.45,
+      "labels": [
+        "consulting",
+        "customer",
+        "employment",
+        "insurance",
+        "lease",
+        "license",
+        "maintenance",
+        "msa",
+        "nda",
+        "other",
+        "partnership",
+        "procurement",
+        "purchase",
+        "service",
+        "sla",
+        "software",
+        "sow",
+        "supplier",
+        "vendor"
+      ],
+      "vectorizer": {
+        "class": "FeatureUnion",
+        "word_ngram_range": null,
+        "max_features": null,
+        "min_df": null,
+        "sublinear_tf": null,
+        "analyzer": null,
+        "n_features": null,
+        "components": {
+          "word": {
+            "class": "TfidfVectorizer",
+            "ngram_range": [
+              1,
+              2
+            ],
+            "max_features": 8000,
+            "analyzer": "word"
+          },
+          "char": {
+            "class": "TfidfVectorizer",
+            "ngram_range": [
+              3,
+              5
+            ],
+            "max_features": 30000,
+            "analyzer": "char_wb"
+          }
+        },
+        "output_dimension": 38000
+      },
+      "model": {
+        "class": "LogisticRegression",
+        "solver": "lbfgs",
+        "max_iter": 3000,
+        "C": 4.0,
+        "penalty": "l2",
+        "class_weight": "balanced",
+        "tol": 0.0001,
+        "classes": [
+          "consulting",
+          "customer",
+          "employment",
+          "insurance",
+          "lease",
+          "license",
+          "maintenance",
+          "msa",
+          "nda",
+          "other",
+          "partnership",
+          "procurement",
+          "purchase",
+          "service",
+          "sla",
+          "software",
+          "sow",
+          "supplier",
+          "vendor"
+        ],
+        "n_classes": 19,
+        "coef_shape": [
+          19,
+          38000
+        ]
+      }
+    },
+    "cuad_contract_type_model.joblib": {
+      "path": "C:\\Users\\Veronica\\Desktop\\final papers\\proj\\Contract_Management_System_2z-main\\backend\\ml\\models\\cuad_contract_type_model.joblib",
+      "present": true,
+      "size_bytes": 5457394,
+      "artifact_keys": [
+        "chosen_model",
+        "dataset",
+        "labels",
+        "metrics",
+        "model",
+        "threshold",
+        "trained_at",
+        "vectorizer",
+        "version"
+      ],
+      "version": "contract-type-clf-v3-cuad",
+      "trained_at": "2026-12-08T18:21:24.572665+00:00",
+      "threshold": 0.45,
+      "labels": [
+        "consulting",
+        "customer",
+        "employment",
+        "insurance",
+        "lease",
+        "license",
+        "maintenance",
+        "msa",
+        "nda",
+        "other",
+        "partnership",
+        "procurement",
+        "purchase",
+        "service",
+        "sla",
+        "software",
+        "sow",
+        "supplier",
+        "vendor"
+      ],
+      "vectorizer": {
+        "class": "FeatureUnion",
+        "word_ngram_range": null,
+        "max_features": null,
+        "min_df": null,
+        "sublinear_tf": null,
+        "analyzer": null,
+        "n_features": null,
+        "components": {
+          "word": {
+            "class": "TfidfVectorizer",
+            "ngram_range": [
+              1,
+              2
+            ],
+            "max_features": 8000,
+            "analyzer": "word"
+          },
+          "char": {
+            "class": "TfidfVectorizer",
+            "ngram_range": [
+              3,
+              5
+            ],
+            "max_features": 30000,
+            "analyzer": "char_wb"
+          }
+        },
+        "output_dimension": 38000
+      },
+      "model": {
+        "class": "LogisticRegression",
+        "solver": "lbfgs",
+        "max_iter": 3000,
+        "C": 4.0,
+        "penalty": "l2",
+        "class_weight": "balanced",
+        "tol": 0.0001,
+        "classes": [
+          "consulting",
+          "customer",
+          "employment",
+          "insurance",
+          "lease",
+          "license",
+          "maintenance",
+          "msa",
+          "nda",
+          "other",
+          "partnership",
+          "procurement",
+          "purchase",
+          "service",
+          "sla",
+          "software",
+          "sow",
+          "supplier",
+          "vendor"
+        ],
+        "n_classes": 19,
+        "coef_shape": [
+          19,
+          38000
+        ]
+      }
+    },
+    "risk_model.joblib": {
+      "path": "C:\\Users\\Veronica\\Desktop\\final papers\\proj\\Contract_Management_System_2z-main\\backend\\ml\\models\\risk_model.joblib",
+      "present": true,
+      "size_bytes": 498134,
+      "artifact_keys": [
+        "binary_model",
+        "category_model",
+        "category_severities",
+        "chosen_model",
+        "dataset",
+        "metrics",
+        "trained_at",
+        "vectorizer",
+        "version"
+      ],
+      "version": "risk-clf-v2",
+      "trained_at": "2026-11-20T13:13:36.719414+00:00",
+      "vectorizer": {
+        "class": "FeatureUnion",
+        "word_ngram_range": null,
+        "max_features": null,
+        "min_df": null,
+        "sublinear_tf": null,
+        "analyzer": null,
+        "n_features": null,
+        "components": {
+          "word": {
+            "class": "TfidfVectorizer",
+            "ngram_range": [
+              1,
+              2
+            ],
+            "max_features": 8000,
+            "analyzer": "word"
+          },
+          "char": {
+            "class": "TfidfVectorizer",
+            "ngram_range": [
+              3,
+              5
+            ],
+            "max_features": 30000,
+            "analyzer": "char_wb"
+          }
+        },
+        "output_dimension": 9510
+      },
+      "category_model": {
+        "class": "LogisticRegression",
+        "solver": "lbfgs",
+        "max_iter": 3000,
+        "C": 1.0,
+        "penalty": "l2",
+        "class_weight": "balanced",
+        "tol": 0.0001,
+        "classes": [
+          "auto_renewal_trap",
+          "broad_indemnification",
+          "excessive_damages",
+          "ip_assignment",
+          "missing_data_protection",
+          "missing_warranty",
+          "non_compete_restriction",
+          "onerous_payment_terms",
+          "safe_clause",
+          "unfavorable_jurisdiction",
+          "unilateral_termination",
+          "unlimited_audit",
+          "unlimited_liability"
+        ],
+        "n_classes": 13,
+        "coef_shape": [
+          13,
+          9510
+        ]
+      }
+    }
+  },
+  "retrieval": {
+    "embedding_dimension": 384,
+    "embedding_model_setting": "local-tfidf",
+    "embedding_implementation": "md5-hashed TF-IDF vector projected to a fixed dimension, L2 normalised",
+    "bm25": {
+      "k1": 1.5,
+      "b": 0.75,
+      "idf": "log(1 + (N - df + 0.5)/(df + 0.5))",
+      "heading_boost": "heading terms counted twice"
+    },
+    "fusion": "reciprocal rank fusion, k = 60",
+    "rrf_k": 60,
+    "answer_question_default_top_k": 6,
+    "api_default_top_k": 5,
+    "clause_fusion": {
+      "weight_rule": 0.6,
+      "weight_prototype": 0.4,
+      "accept_threshold": 0.65
+    },
+    "query_decomposition": {
+      "enabled": true,
+      "split": "' and ', ';', 'as well as', 'versus', 'vs.'",
+      "guard": "only questions that open with an interrogative word"
+    },
+    "served_clause_model": {
+      "available": true,
+      "threshold": 0.45,
+      "labels": [
+        "amendment",
+        "assignment",
+        "audit_rights",
+        "boilerplate",
+        "compliance",
+        "confidentiality",
+        "counterparts",
+        "definitions",
+        "dispute_resolution",
+        "entire_agreement",
+        "exclusivity",
+        "expenses",
+        "governing_law",
+        "indemnification",
+        "insurance",
+        "intellectual_property",
+        "jurisdiction",
+        "limitation_of_liability",
+        "non_compete",
+        "non_solicitation",
+        "notices",
+        "other",
+        "payment_terms",
+        "pricing",
+        "taxes",
+        "term",
+        "termination",
+        "waiver",
+        "warranty"
+      ]
+    }
+  },
+  "splits": {
+    "cuad_meta.json": {
+      "generated_at": "2026-12-08T13:28:31.069058+00:00",
+      "source": {
+        "dataset": "CUAD v1",
+        "citation": "Hendrycks, Burns, Chen, Ball. CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review. NeurIPS 2021 Datasets & Benchmarks. DOI 10.5281/zenodo.4595826",
+        "license": "CC BY 4.0",
+        "folder": "C:\\Users\\Veronica\\Desktop\\final papers\\proj\\CUAD_v1"
+      },
+      "seed": 42,
+      "negatives_per_contract": 4,
+      "counts": {
+        "contracts": 510,
+        "contracts_by_split": {
+          "train": 360,
+          "dev": 75,
+          "test": 75
+        },
+        "clause_units": 7183,
+        "units_by_split": {
+          "train": 5066,
+          "test": 1000,
+          "dev": 1117
+        },
+        "gold_spans_available": 13823,
+        "dropped": {
+          "unmapped_spans": 7175,
+          "too_short": 67,
+          "too_long": 56,
+          "duplicate": 515,
+          "ambiguous_overlap": 674
+        }
+      }
+    },
+    "combined_meta.json": {
+      "total": 50462,
+      "splits": {
+        "train": 36670,
+        "test": 7175,
+        "dev": 6617
+      },
+      "sources": {
+        "gold_span": 5134,
+        "negative": 1975,
+        "ledgar": 43353
+      },
+      "num_labels": 29,
+      "duplicates_removed": 855,
+      "ledgar_train_rows": 37743,
+      "ledgar_test_rows": 6391,
+      "ledgar_dev_rows": 5663
+    },
+    "cuad_clauses.jsonl": {
+      "rows_per_split": {
+        "train": 5066,
+        "test": 1000,
+        "dev": 1117
+      },
+      "contracts_per_split": {
+        "train": 355,
+        "test": 74,
+        "dev": 75
+      }
+    },
+    "combined_clauses.jsonl": {
+      "rows_per_split": {
+        "train": 36670,
+        "test": 7175,
+        "dev": 6617
+      },
+      "contracts_per_split": {
+        "train": 32014,
+        "test": 6255,
+        "dev": 5588
+      }
+    }
+  },
+  "database": {
+    "database_url_masked": "postgresql://***:***@localhost:5432/contracts",
+    "server_version": "PostgreSQL 16.15 (Debian 16.15-1.pgdg12+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit",
+    "alembic_revision": "0013_audit_hardening",
+    "triggers": [
+      "trg_audit_anchor_append_only",
+      "trg_audit_anchor_no_truncate",
+      "trg_audit_append_only",
+      "trg_audit_no_truncate",
+      "trg_enforce_approval_transition",
+      "trg_tracking_events_append_only"
+    ],
+    "trigger_functions": {
+      "deny_audit_mutation": "CREATE OR REPLACE FUNCTION public.deny_audit_mutation()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nBEGIN\n    RAISE EXCEPTION 'audit records are append-only (% on %)', TG_OP, TG_TABLE_NAME\n        USING ERRCODE = 'insufficient_privilege';\nEND;\n$function$\n",
+      "enforce_approval_transition": "CREATE OR REPLACE FUNCTION public.enforce_approval_transition()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nDECLARE\n    prev_unapproved integer;\nBEGIN\n    IF TG_OP = 'INSERT' THEN\n        -- Only the first step may be created active.\n        IF NEW.decision = 'pending' AND NEW.step_index > 0 THEN\n            RAISE EXCEPTION 'approval step % cannot be created active', NEW.step_index\n                USING ERRCODE = 'check_violation';\n        END IF;\n        RETURN NEW;\n    END IF;\n\n    IF NEW.decision IS DISTINCT FROM OLD.decision THEN\n        -- Final decisions are immutable; corrections require a new workflow.\n        IF OLD.decision IN ('approved', 'rejected', 'changes_requested') THEN\n            RAISE EXCEPTION 'approval % is already final (%)', OLD.id, OLD.decision\n                USING ERRCODE = 'check_violation';\n        END IF;\n\n        -- A decision can only be recorded for the currently active step.\n        IF NEW.decision IN ('approved', 'rejected', 'changes_requested')\n           AND OLD.decision <> 'pending' THEN\n            RAISE EXCEPTION 'approval % cannot move from % to %',\n                OLD.id, OLD.decision, NEW.decision\n                USING ERRCODE = 'check_violation';\n        END IF;\n\n        -- Activating a step requires every earlier step to be approved/skipped.\n        IF NEW.decision = 'pending' AND OLD.decision = 'not_started' THEN\n            SELECT count(*) INTO prev_unapproved\n              FROM approvals a\n             WHERE a.contract_id = NEW.contract_id\n               AND a.step_index < NEW.step_index\n               AND a.decision NOT IN ('approved', 'skipped');\n            IF prev_unapproved > 0 THEN\n                RAISE EXCEPTION 'approval step % cannot activate: % earlier step(s) not approved',\n                    NEW.step_index, prev_unapproved\n                    USING ERRCODE = 'check_violation';\n            END IF;\n        END IF;\n    END IF;\n\n    RETURN NEW;\nEND;\n$function$\n"
+    },
+    "rows_contracts": 88,
+    "rows_users": 22,
+    "rows_clauses": 4438,
+    "rows_audit_log": 773,
+    "rows_approvals": 32,
+    "rows_risk_findings": 329,
+    "clauses_with_embedding": 4438,
+    "contracts": 88
+  }
+}

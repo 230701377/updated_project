@@ -1,0 +1,936 @@
+{
+  "generated_at": "2026-12-08T18:21:24.567825+00:00",
+  "task": "Contract-type classification on CUAD contracts mapped to the internal label space.",
+  "label_mapping_note": "Labels come from a keyword mapping of CUAD's free-text 'Document Name-Answer' field to the 19 internal slugs. They are this project's annotation, not CUAD ground truth, and mapping errors reduce the measured accuracy.",
+  "dataset": {
+    "contracts_total": 510,
+    "mapped": 343,
+    "unmapped_excluded": 167,
+    "splits": {
+      "train": 243,
+      "dev": 50,
+      "test": 50
+    },
+    "test_label_counts": {
+      "vendor": 6,
+      "consulting": 2,
+      "service": 8,
+      "license": 5,
+      "supplier": 6,
+      "maintenance": 4,
+      "software": 4,
+      "partnership": 15
+    },
+    "split_unit": "contract"
+  },
+  "existing_model": {
+    "version": "contract-type-clf-v2",
+    "trained_at": "2026-11-21T08:05:25.280597+00:00",
+    "threshold": 0.45,
+    "samples": 50,
+    "correct": 26,
+    "accuracy": 0.52,
+    "accuracy_ci95": [
+      0.3851,
+      0.652
+    ],
+    "macro_f1": 0.3324,
+    "weighted_f1": 0.5371,
+    "per_class": {
+      "consulting": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "employment": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "license": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      "maintenance": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "support": 4
+      },
+      "nda": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "other": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "partnership": {
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5,
+        "support": 15
+      },
+      "procurement": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "service": {
+        "precision": 0.5,
+        "recall": 0.75,
+        "f1": 0.6,
+        "support": 8
+      },
+      "software": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4
+      },
+      "supplier": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 6
+      },
+      "vendor": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "consulting",
+        "employment",
+        "license",
+        "maintenance",
+        "nda",
+        "other",
+        "partnership",
+        "procurement",
+        "service",
+        "software",
+        "supplier",
+        "vendor"
+      ],
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          6,
+          0,
+          5,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "accepted": 8,
+    "coverage": 0.16,
+    "accepted_correct": 0
+  },
+  "improved_model": {
+    "chosen": "logreg_c4_balanced",
+    "candidate_dev_metrics": {
+      "logreg_c1_balanced": {
+        "dev_accuracy": 0.62,
+        "dev_macro_f1": 0.5372
+      },
+      "logreg_c4_balanced": {
+        "dev_accuracy": 0.66,
+        "dev_macro_f1": 0.5812
+      },
+      "logreg_c10": {
+        "dev_accuracy": 0.66,
+        "dev_macro_f1": 0.5661
+      },
+      "complement_nb": {
+        "dev_accuracy": 0.34,
+        "dev_macro_f1": 0.123
+      },
+      "multinomial_nb": {
+        "dev_accuracy": 0.34,
+        "dev_macro_f1": 0.129
+      }
+    },
+    "train_documents": 1450,
+    "cuad_train_documents": 243,
+    "samples": 50,
+    "correct": 44,
+    "accuracy": 0.88,
+    "accuracy_ci95": [
+      0.7619,
+      0.9438
+    ],
+    "macro_f1": 0.8387,
+    "weighted_f1": 0.8723,
+    "per_class": {
+      "consulting": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "support": 2
+      },
+      "license": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8889,
+        "support": 5
+      },
+      "maintenance": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6667,
+        "support": 4
+      },
+      "partnership": {
+        "precision": 0.8333,
+        "recall": 1.0,
+        "f1": 0.9091,
+        "support": 15
+      },
+      "service": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "support": 8
+      },
+      "software": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571,
+        "support": 4
+      },
+      "supplier": {
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "support": 6
+      },
+      "vendor": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231,
+        "support": 6
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "consulting",
+        "employment",
+        "license",
+        "maintenance",
+        "nda",
+        "other",
+        "partnership",
+        "procurement",
+        "service",
+        "software",
+        "supplier",
+        "vendor"
+      ],
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "probability": "available"
+  },
+  "title_stripped": {
+    "note": "Same test contracts with the CUAD document title removed from the body. This removes the shortcut where a model reads the title instead of the operative language; it is the conservative estimate.",
+    "existing": {
+      "samples": 50,
+      "correct": 7,
+      "accuracy": 0.14,
+      "accuracy_ci95": [
+        0.0695,
+        0.2619
+      ],
+      "macro_f1": 0.1349,
+      "weighted_f1": 0.2066,
+      "per_class": {
+        "consulting": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "employment": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "lease": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "license": {
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1": 0.5714,
+          "support": 5
+        },
+        "maintenance": {
+          "precision": 0.6667,
+          "recall": 0.5,
+          "f1": 0.5714,
+          "support": 4
+        },
+        "msa": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "nda": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "other": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "partnership": {
+          "precision": 1.0,
+          "recall": 0.0667,
+          "f1": 0.125,
+          "support": 15
+        },
+        "service": {
+          "precision": 0.5,
+          "recall": 0.125,
+          "f1": 0.2,
+          "support": 8
+        },
+        "software": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        "supplier": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        },
+        "vendor": {
+          "precision": 1.0,
+          "recall": 0.1667,
+          "f1": 0.2857,
+          "support": 6
+        }
+      }
+    },
+    "improved": {
+      "samples": 50,
+      "correct": 44,
+      "accuracy": 0.88,
+      "accuracy_ci95": [
+        0.7619,
+        0.9438
+      ],
+      "macro_f1": 0.8387,
+      "weighted_f1": 0.8723,
+      "per_class": {
+        "consulting": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 2
+        },
+        "license": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889,
+          "support": 5
+        },
+        "maintenance": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 4
+        },
+        "partnership": {
+          "precision": 0.8333,
+          "recall": 1.0,
+          "f1": 0.9091,
+          "support": 15
+        },
+        "service": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8889,
+          "support": 8
+        },
+        "software": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571,
+          "support": 4
+        },
+        "supplier": {
+          "precision": 1.0,
+          "recall": 0.8333,
+          "f1": 0.9091,
+          "support": 6
+        },
+        "vendor": {
+          "precision": 0.8571,
+          "recall": 1.0,
+          "f1": 0.9231,
+          "support": 6
+        }
+      }
+    }
+  },
+  "significance": {
+    "baseline_only_correct": 3,
+    "improved_only_correct": 21,
+    "statistic": 12.0417,
+    "p_value": 0.00052024
+  },
+  "realworld_regression_check": {
+    "documents": 13,
+    "existing_accuracy": 0.6923,
+    "improved_accuracy": 0.6923,
+    "existing_correct": 9,
+    "improved_correct": 9,
+    "note": "Hand-written realistic contracts held out from training in train_contract_type_model.py; included to check the CUAD-augmented model did not regress on the existing domain."
+  },
+  "mislabels": [
+    {
+      "contract": "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT(1)",
+      "cuad_type": "CONSULTING AGREEMENT",
+      "expected": "consulting",
+      "existing": "service",
+      "improved": "consulting"
+    },
+    {
+      "contract": "AFSALABANCORPINC_08_01_1996-EX-1.1-AGENCY AGREEMENT",
+      "cuad_type": "AGENCY AGREEMENT",
+      "expected": "service",
+      "existing": "nda",
+      "improved": "service"
+    },
+    {
+      "contract": "Apollo Endosurgery - Manufacturing and Supply Agreement",
+      "cuad_type": "Manufacturing and Supply Agreement",
+      "expected": "supplier",
+      "existing": "procurement",
+      "improved": "supplier"
+    },
+    {
+      "contract": "BANGIINC_05_25_2005-EX-10-Premium Managed Hosting Agreement",
+      "cuad_type": "Premium Managed Hosting Agreement",
+      "expected": "software",
+      "existing": "service",
+      "improved": "software"
+    },
+    {
+      "contract": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT",
+      "cuad_type": "Co-Hosting Agreement",
+      "expected": "software",
+      "existing": "service",
+      "improved": "vendor"
+    },
+    {
+      "contract": "BIOFRONTERAAG_04_29_2019-EX-4.17-SUPPLY AGREEMENT",
+      "cuad_type": "Supply Agreement",
+      "expected": "supplier",
+      "existing": "procurement",
+      "improved": "supplier"
+    },
+    {
+      "contract": "CHANGEPOINTCORP_03_08_2000-EX-10.6-LICENSE AND HOSTING AGREEMENT",
+      "cuad_type": "License and Hosting Agreement",
+      "expected": "software",
+      "existing": "service",
+      "improved": "software"
+    },
+    {
+      "contract": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement2",
+      "cuad_type": "Customization Schedule\n\nSoftware License, Customization and Maintenance Agreement",
+      "expected": "software",
+      "existing": "maintenance",
+      "improved": "software"
+    },
+    {
+      "contract": "CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement",
+      "cuad_type": "COMMERCIALIZATION AND LICENSE AGREEMENT",
+      "expected": "license",
+      "existing": "license",
+      "improved": "partnership"
+    },
+    {
+      "contract": "DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement",
+      "cuad_type": "CO-BRANDING AND SERVICES AGREEMENT",
+      "expected": "partnership",
+      "existing": "service",
+      "improved": "partnership"
+    },
+    {
+      "contract": "ELFBEAUTY,INC_07_02_2020-EX-10.1-COOPERATION AGREEMENT",
+      "cuad_type": "Cooperation Agreement (",
+      "expected": "partnership",
+      "existing": "nda",
+      "improved": "partnership"
+    },
+    {
+      "contract": "EmbarkComInc_19991008_S-1A_EX-10.10_6487661_EX-10.10_Co-Branding Agreement",
+      "cuad_type": "CO-BRANDING AGREEMENT",
+      "expected": "partnership",
+      "existing": "nda",
+      "improved": "partnership"
+    },
+    {
+      "contract": "GRIDIRONBIONUTRIENTS,INC_02_05_2020-EX-10.3-SUPPLY AGREEMENT",
+      "cuad_type": "SUPPLY AGREEMENT",
+      "expected": "supplier",
+      "existing": "procurement",
+      "improved": "partnership"
+    },
+    {
+      "contract": "HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT",
+      "cuad_type": "COOPERATION AGREEMENT",
+      "expected": "partnership",
+      "existing": "employment",
+      "improved": "partnership"
+    },
+    {
+      "contract": "IntegrityMediaInc_20010329_10-K405_EX-10.17_2373875_EX-10.17_Co-Branding Agreement",
+      "cuad_type": "PRODUCT DEVELOPMENT AND CO-BRANDING AGREEMENT",
+      "expected": "partnership",
+      "existing": "nda",
+      "improved": "partnership"
+    },
+    {
+      "contract": "MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT",
+      "cuad_type": "Supply Agreement",
+      "expected": "supplier",
+      "existing": "procurement",
+      "improved": "supplier"
+    },
+    {
+      "contract": "PROFOUNDMEDICALCORP_08_29_2019-EX-4.5-SUPPLY AGREEMENT",
+      "cuad_type": "SUPPLY AGREEMENT",
+      "expected": "supplier",
+      "existing": "procurement",
+      "improved": "supplier"
+    },
+    {
+      "contract": "PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement2",
+      "cuad_type": "AMENDMENT TO SECTION 2, PART B OF THE CO-BRANDING AGREEMENT",
+      "expected": "partnership",
+      "existing": "software",
+      "improved": "partnership"
+    },
+    {
+      "contract": "SLINGERBAGINC_05_27_2020-EX-10.7-CONSULTING AGREEMENT",
+      "cuad_type": "CONSULTING AGREEMENT",
+      "expected": "consulting",
+      "existing": "service",
+      "improved": "service"
+    },
+    {
+      "contract": "STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT",
+      "cuad_type": "COOPERATION AGREEMENT",
+      "expected": "partnership",
+      "existing": "nda",
+      "improved": "partnership"
+    },
+    {
+      "contract": "TALLGRASSENERGY,LP_02_20_2020-EX-99.26-JOINT FILING AGREEMENT",
+      "cuad_type": "JOINT FILING AGREEMENT",
+      "expected": "partnership",
+      "existing": "nda",
+      "improved": "partnership"
+    },
+    {
+      "contract": "THERAVANCEBIOPHARMA,INC_05_08_2020-EX-10.2-SERVICE AGREEMENT",
+      "cuad_type": "SERVICE AGREEMENT",
+      "expected": "service",
+      "existing": "nda",
+      "improved": "service"
+    },
+    {
+      "contract": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT",
+      "cuad_type": "Cooperation Agreement (2014 Amendment)",
+      "expected": "partnership",
+      "existing": "employment",
+      "improved": "partnership"
+    },
+    {
+      "contract": "TheglobeComInc_19990503_S-1A_EX-10.20_5416126_EX-10.20_Co-Branding Agreement",
+      "cuad_type": "CO-BRANDING Agreement",
+      "expected": "partnership",
+      "existing": "nda",
+      "improved": "partnership"
+    },
+    {
+      "contract": "WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement",
+      "cuad_type": "Yield Maintenance Agreement",
+      "expected": "maintenance",
+      "existing": "maintenance",
+      "improved": "service"
+    },
+    {
+      "contract": "ZONDWINDSYSTEMPARTNERSLTDSERIES85-B_04_03_2006-EX-10-MANAGEMENT AND MAINTENANCE AGREEMENT",
+      "cuad_type": "FIRST AMENDMENT TO SAGEBRUSH MANAGEMENT AND MAINTENANCE AGREEMENT",
+      "expected": "maintenance",
+      "existing": "maintenance",
+      "improved": "partnership"
+    },
+    {
+      "contract": "Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",
+      "cuad_type": "MANUFACTURING, DESIGN AND MARKETING AGREEMENT (t",
+      "expected": "supplier",
+      "existing": "other",
+      "improved": "supplier"
+    }
+  ]
+}

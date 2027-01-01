@@ -1,0 +1,285 @@
+{
+  "version": "1.0",
+  "note": "Supplementary finding-to-mitigation map. It adds mappings and extra policies (P9-P17) for finding types that the eight core policies P1-P8 in risk_playbook_v1.json do not cover. It does not change P1-P8.",
+  "finding_type_map": {
+    "broad_indemnification": "P3",
+    "conflict:indemnification": "P3",
+    "missing_clause:indemnification": "P3",
+    "unlimited_liability": "P1",
+    "excessive_damages": "P1",
+    "missing_clause:limitation_of_liability": "P2",
+    "missing_data_protection": "P7",
+    "missing_clause:data_protection": "P7",
+    "onerous_payment_terms": "P4",
+    "missing_clause:payment_terms": "P4",
+    "auto_renewal_trap": "P5",
+    "auto_renewal_short_notice": "P5",
+    "conflict:termination_notice": "P6",
+    "missing_clause:termination": "P6",
+    "unilateral_termination": "P6",
+    "ip_assignment": "P8",
+    "ip_assignment_employee": "P8",
+    "missing_clause:intellectual_property": "P8",
+    "perpetual_license": "P8",
+    "unfavorable_jurisdiction": "P9",
+    "missing_clause:governing_law": "P9",
+    "waiver_of_jury_trial": "P9",
+    "missing_warranty": "P10",
+    "missing_clause:term": "P11",
+    "missing_clause:confidentiality": "P12",
+    "assignment_without_consent": "P13",
+    "audit_rights_unlimited": "P14",
+    "missing_clause:insurance": "P15",
+    "playbook:no_unilateral_termination_for_convenience": "P6",
+    "playbook:no_exclusive_licence_grant": "P8",
+    "non_compete_restriction": "P16",
+    "force_majeure_overbroad": "P17",
+    "conflict:liability_cap_vs_unlimited": "P1",
+    "high_risk_language_density:without limitation": "P1",
+    "high_risk_language_density:unlimited": "P1",
+    "high_risk_language_density:uncapped": "P1",
+    "high_risk_language_density:punitive": "P1",
+    "high_risk_language_density:liquidated damages": "P1",
+    "high_risk_language_density:forfeiture": "P1",
+    "high_risk_language_density:penalty": "P1",
+    "high_risk_language_density:penalties": "P1",
+    "high_risk_language_density:sole discretion": "P6",
+    "high_risk_language_density:unilaterally": "P6",
+    "high_risk_language_density:immediately terminate": "P6",
+    "high_risk_language_density:as is": "P10",
+    "high_risk_language_density:no warranty": "P10",
+    "high_risk_language_density:irrevocable": "P8",
+    "high_risk_language_density:assigns all": "P8",
+    "high_risk_language_density:exclusively": "P8",
+    "high_risk_language_density:perpetual": "P8",
+    "high_risk_language_density:worldwide": "P16",
+    "high_risk_language_density:non-compete": "P16"
+  },
+  "policies": [
+    {
+      "key": "P9",
+      "name": "Governing law and jury trial",
+      "clause_category": "governing_law",
+      "requirement": "recommended",
+      "applies_to_types": [],
+      "prohibited_patterns": [],
+      "severity": "medium",
+      "guidance": "Prefer a neutral governing law and keep jury-trial waivers visible to both sides.",
+      "finding_types": ["unfavorable_jurisdiction", "missing_clause:governing_law", "waiver_of_jury_trial"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "A foreign or unfamiliar forum raises the cost and uncertainty of any dispute. A jury-trial waiver also changes the options if a claim goes to court.",
+      "mitigation_steps": [
+        "Name a governing law and forum that both sides can enforce.",
+        "Check that the chosen courts can hear the dispute and enforce a judgment.",
+        "Confirm that a jury-trial waiver is enforceable in that forum.",
+        "Ask Legal to review any cross-border enforcement risk."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "This Agreement is governed by the laws of the State of Delaware, without regard to its conflict of laws rules. The parties submit to the exclusive jurisdiction of the state and federal courts located in New Castle County, Delaware.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    },
+    {
+      "key": "P10",
+      "name": "Warranty terms",
+      "clause_category": "warranty",
+      "requirement": "required",
+      "applies_to_types": ["service", "license", "software", "supply", "vendor"],
+      "prohibited_patterns": [],
+      "severity": "medium",
+      "guidance": "Require a clear warranty that the goods or services meet the agreed description and a remedy if they do not.",
+      "finding_types": ["missing_warranty"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "Without a warranty, the supplier promises no standard of quality. A defective deliverable may leave our company with no clear remedy.",
+      "mitigation_steps": [
+        "Add a warranty that the services or goods meet the agreed specification.",
+        "State the warranty period and the remedy for a breach.",
+        "Tie the warranty to the acceptance criteria.",
+        "Keep the warranty subject to the liability cap."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "The Supplier warrants that the Services will be performed with reasonable skill and care and will conform in all material respects to the agreed specification. If the Supplier breaches this warranty, the Supplier shall correct the Services within thirty (30) days at no extra cost.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    },
+    {
+      "key": "P11",
+      "name": "Term and renewal",
+      "clause_category": "term",
+      "requirement": "required",
+      "applies_to_types": [],
+      "prohibited_patterns": [],
+      "severity": "medium",
+      "guidance": "Every contract needs a stated term, a start date and a clear end or renewal rule.",
+      "finding_types": ["missing_clause:term"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "An open-ended term can keep obligations alive longer than planned. It also makes budgeting and exit planning hard.",
+      "mitigation_steps": [
+        "State the start date and the initial term.",
+        "State what happens at the end of the term.",
+        "For renewal, add at least sixty (60) days written notice to opt out.",
+        "Record the end date in the obligation tracker."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "This Agreement begins on the Effective Date and continues for an initial term of twelve (12) months. It renews for successive twelve (12) month terms unless either party gives written notice of non-renewal at least sixty (60) days before the end of the current term.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    },
+    {
+      "key": "P12",
+      "name": "Confidentiality terms",
+      "clause_category": "confidentiality",
+      "requirement": "required",
+      "applies_to_types": [],
+      "prohibited_patterns": [],
+      "severity": "medium",
+      "guidance": "Add a confidentiality clause with a defined scope, standard exclusions and a survival period.",
+      "finding_types": ["missing_clause:confidentiality"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "Without agreed confidentiality terms, shared business information may not be protected after disclosure. That can expose pricing, customer data and trade secrets.",
+      "mitigation_steps": [
+        "Define what counts as confidential information.",
+        "List the standard exclusions such as public or independently developed information.",
+        "Limit use to the purpose of the agreement.",
+        "Set a survival period and a return or deletion duty."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "Each party shall keep the other party's Confidential Information in strict confidence, use it only for the purposes of this Agreement, and protect it with at least reasonable care. These duties survive for five (5) years after termination, and indefinitely for trade secrets.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    },
+    {
+      "key": "P13",
+      "name": "Assignment and change of control",
+      "clause_category": "assignment",
+      "requirement": "recommended",
+      "applies_to_types": [],
+      "prohibited_patterns": [],
+      "severity": "medium",
+      "guidance": "Assignment should need the other party's prior written consent, with narrow carve-outs.",
+      "finding_types": ["assignment_without_consent"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "If the other party can assign the contract freely, our company may have to work with an unknown party or lose the benefit of the bargain.",
+      "mitigation_steps": [
+        "Require prior written consent for assignment.",
+        "Allow a narrow carve-out for affiliates or a merger if the assignee assumes the contract.",
+        "Keep the same rule for a change of control.",
+        "Ask Legal to review any cross-border assignment."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "Neither party may assign or transfer this Agreement without the prior written consent of the other party, except to an affiliate or in connection with a merger or sale of substantially all of its assets if the assignee assumes all obligations under this Agreement.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    },
+    {
+      "key": "P14",
+      "name": "Audit rights",
+      "clause_category": "audit_rights",
+      "requirement": "recommended",
+      "applies_to_types": ["service", "license", "software", "vendor"],
+      "prohibited_patterns": [],
+      "severity": "medium",
+      "guidance": "Audit rights should be reasonable: prior notice, business hours and a limit on frequency.",
+      "finding_types": ["audit_rights_unlimited"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "An unlimited audit right lets the other party disrupt our operations at any time without notice. The cost and effort fall on our company.",
+      "mitigation_steps": [
+        "Limit audits to once per year.",
+        "Require at least ten (10) business days prior written notice.",
+        "Hold audits during normal business hours and protect our confidential information.",
+        "Make the audited party bear its own costs unless a material breach is found."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "The Customer may audit the Supplier's records related to this Agreement once per year, during normal business hours and on at least ten (10) business days prior written notice. The audit shall not unreasonably interfere with the Supplier's operations.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    },
+    {
+      "key": "P15",
+      "name": "Insurance cover",
+      "clause_category": "insurance",
+      "requirement": "recommended",
+      "applies_to_types": ["service", "vendor", "lease"],
+      "prohibited_patterns": [],
+      "severity": "medium",
+      "guidance": "For service and vendor contracts, require insurance cover that matches the risk and the contract value.",
+      "finding_types": ["missing_clause:insurance"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "Without an insurance duty, a serious incident may leave the other party unable to pay. Our company could carry the loss directly.",
+      "mitigation_steps": [
+        "Require general liability and professional indemnity cover.",
+        "Set limits that match the contract value and the risk.",
+        "Ask for a certificate of insurance each year.",
+        "Require notice before the policy is cancelled."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "The Supplier shall maintain commercial general liability and professional indemnity insurance with reputable insurers at cover levels appropriate to the Services and not less than the fees payable under this Agreement. The Supplier shall provide a certificate of insurance on request.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    },
+    {
+      "key": "P16",
+      "name": "Non-compete and restrictive covenants",
+      "clause_category": "non_compete",
+      "requirement": "recommended",
+      "applies_to_types": [],
+      "prohibited_patterns": [],
+      "severity": "medium",
+      "guidance": "Keep non-compete and no-solicit duties narrow in scope, area, customers and time.",
+      "finding_types": ["non_compete_restriction"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "A broad non-compete can block our company from serving other customers or hiring skilled staff. It may also be hard to enforce in some jurisdictions.",
+      "mitigation_steps": [
+        "Limit the restriction to the services or products that the other party actually provides.",
+        "Set a short term and a defined geographic area or customer list.",
+        "Add a carve-out for affiliates and for work not related to the contract.",
+        "Ask Legal to check enforceability in the governing law."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "During the term and for six (6) months after it ends, the Supplier shall not provide the same services to a named list of direct competitors of the Customer within the Territory, provided that this restriction does not limit the Supplier's work for any other customer or any affiliate.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    },
+    {
+      "key": "P17",
+      "name": "Force majeure",
+      "clause_category": "force_majeure",
+      "requirement": "recommended",
+      "applies_to_types": [],
+      "prohibited_patterns": [],
+      "severity": "medium",
+      "guidance": "Force majeure should list objective events, require notice and exclude events within the failing party's control.",
+      "finding_types": ["force_majeure_overbroad"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "A force majeure clause that one party can define in its sole discretion can excuse nearly any delay or non-payment. Our company could lose its remedy without a clear event list.",
+      "mitigation_steps": [
+        "List the qualifying events instead of a broad open-ended phrase.",
+        "Remove wording that lets one party decide what counts as force majeure.",
+        "Require prompt written notice and reasonable efforts to resume performance.",
+        "Add a termination right if the event lasts beyond a set period."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "Neither party is liable for delay caused by an event beyond its reasonable control, limited to acts of God, war, terrorism, epidemic, strike or government order, and only if the affected party gives written notice within ten (10) business days and uses reasonable efforts to resume performance. If the event continues for more than sixty (60) days, either party may terminate this Agreement on written notice.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    }
+  ]
+}

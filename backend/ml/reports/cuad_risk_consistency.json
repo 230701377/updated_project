@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-08T14:50:49.465736+00:00",
+  "disclaimer": "CUAD provides clause-presence labels only. No risk severity, no per-clause risk label and no ground truth for the risk engine exist in the dataset, so no precision, recall or accuracy is computed here. This is a directional consistency check across two clause families.",
+  "risk_model": {
+    "version": "risk-clf-v2",
+    "trained_at": "2026-11-20T13:13:36.719414+00:00",
+    "trained_on": "backend/ml/datasets/risk_clauses.jsonl"
+  },
+  "test_contracts": 75,
+  "groups": {
+    "uncapped_liability": {
+      "cuad_category": "Uncapped Liability",
+      "clauses": 15,
+      "flagged_risky": 0,
+      "flag_rate": 0.0,
+      "predicted_finding_types": {
+        "(not flagged)": 15
+      },
+      "predicted_severities": {}
+    },
+    "cap_on_liability": {
+      "cuad_category": "Cap On Liability",
+      "clauses": 93,
+      "flagged_risky": 1,
+      "flag_rate": 0.0108,
+      "predicted_finding_types": {
+        "(not flagged)": 92,
+        "broad_indemnification": 1
+      },
+      "predicted_severities": {
+        "high": 1
+      }
+    }
+  },
+  "flag_rate_difference_uncapped_minus_capped": -0.0108,
+  "interpretation": "A positive difference means unlimited-liability clauses are flagged more often than explicitly capped ones. That is consistent with the model responding to the distinction, but it is not evidence of per-clause accuracy, which CUAD cannot supply."
+}

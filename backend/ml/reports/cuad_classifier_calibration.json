@@ -1,0 +1,1083 @@
+{
+  "generated_at": "2026-12-08T14:05:38.693719+00:00",
+  "task": "Calibration and ablation of the rule + prototype clause classifier on CUAD, contract-held-out splits.",
+  "splits": {
+    "dev_clauses": 1117,
+    "test_clauses": 1000
+  },
+  "paper_constants": {
+    "weight_rule": 0.6,
+    "weight_prototype": 0.4,
+    "threshold": 0.65
+  },
+  "grid_search": {
+    "objective": "max selective accuracy on dev subject to coverage >= 0.6",
+    "candidates_evaluated": 80,
+    "top5": [
+      {
+        "weight_rule": 0.5,
+        "weight_prototype": 0.5,
+        "threshold": 0.4,
+        "coverage": 0.6115,
+        "accuracy_on_accepted": 0.7086,
+        "macro_f1_forced": 0.5124
+      },
+      {
+        "weight_rule": 0.4,
+        "weight_prototype": 0.6,
+        "threshold": 0.5,
+        "coverage": 0.6034,
+        "accuracy_on_accepted": 0.7077,
+        "macro_f1_forced": 0.5124
+      },
+      {
+        "weight_rule": 0.7,
+        "weight_prototype": 0.3,
+        "threshold": 0.25,
+        "coverage": 0.6034,
+        "accuracy_on_accepted": 0.7077,
+        "macro_f1_forced": 0.5124
+      },
+      {
+        "weight_rule": 0.4,
+        "weight_prototype": 0.6,
+        "threshold": 0.45,
+        "coverage": 0.6759,
+        "accuracy_on_accepted": 0.6781,
+        "macro_f1_forced": 0.5124
+      },
+      {
+        "weight_rule": 0.6,
+        "weight_prototype": 0.4,
+        "threshold": 0.3,
+        "coverage": 0.6759,
+        "accuracy_on_accepted": 0.6781,
+        "macro_f1_forced": 0.5124
+      }
+    ],
+    "chosen": {
+      "weight_rule": 0.5,
+      "weight_prototype": 0.5,
+      "threshold": 0.4,
+      "coverage": 0.6115,
+      "accuracy_on_accepted": 0.7086,
+      "macro_f1_forced": 0.5124
+    }
+  },
+  "dev": {
+    "rules_only": {
+      "samples": 1117,
+      "correct": 482,
+      "accuracy": 0.4315,
+      "accuracy_ci95": [
+        0.4028,
+        0.4607
+      ],
+      "macro_f1": 0.49,
+      "weighted_f1": 0.4991,
+      "coverage": 0.5944,
+      "accepted": 664,
+      "accuracy_on_accepted": 0.6973,
+      "accuracy_on_accepted_ci95": [
+        0.6613,
+        0.731
+      ],
+      "accuracy_on_flagged": 0.0419,
+      "strict_unfolded": {
+        "correct": 352,
+        "accuracy": 0.3151,
+        "macro_f1": 0.1418,
+        "note": "Predictions outside the 12 CUAD-backed labels are counted as wrong rather than folded to other."
+      }
+    },
+    "prototype_only": {
+      "samples": 1117,
+      "correct": 408,
+      "accuracy": 0.3653,
+      "accuracy_ci95": [
+        0.3375,
+        0.3939
+      ],
+      "macro_f1": 0.2897,
+      "weighted_f1": 0.3378,
+      "coverage": 1.0,
+      "accepted": 1117,
+      "accuracy_on_accepted": 0.3653,
+      "accuracy_on_accepted_ci95": [
+        0.3375,
+        0.3939
+      ],
+      "accuracy_on_flagged": null,
+      "strict_unfolded": {
+        "correct": 231,
+        "accuracy": 0.2068,
+        "macro_f1": 0.0751,
+        "note": "Predictions outside the 12 CUAD-backed labels are counted as wrong rather than folded to other."
+      }
+    },
+    "fused_paper_constants": {
+      "samples": 1117,
+      "correct": 601,
+      "accuracy": 0.538,
+      "accuracy_ci95": [
+        0.5087,
+        0.5671
+      ],
+      "macro_f1": 0.5124,
+      "weighted_f1": 0.5389,
+      "coverage": 0.1119,
+      "accepted": 125,
+      "accuracy_on_accepted": 0.944,
+      "accuracy_on_accepted_ci95": [
+        0.8889,
+        0.9726
+      ],
+      "accuracy_on_flagged": 0.4869,
+      "strict_unfolded": {
+        "correct": 396,
+        "accuracy": 0.3545,
+        "macro_f1": 0.1364,
+        "note": "Predictions outside the 12 CUAD-backed labels are counted as wrong rather than folded to other."
+      }
+    },
+    "fused_calibrated": {
+      "samples": 1117,
+      "correct": 601,
+      "accuracy": 0.538,
+      "accuracy_ci95": [
+        0.5087,
+        0.5671
+      ],
+      "macro_f1": 0.5124,
+      "weighted_f1": 0.5389,
+      "coverage": 0.6115,
+      "accepted": 683,
+      "accuracy_on_accepted": 0.7086,
+      "accuracy_on_accepted_ci95": [
+        0.6735,
+        0.7415
+      ],
+      "accuracy_on_flagged": 0.2696,
+      "strict_unfolded": {
+        "correct": 396,
+        "accuracy": 0.3545,
+        "macro_f1": 0.1364,
+        "note": "Predictions outside the 12 CUAD-backed labels are counted as wrong rather than folded to other."
+      }
+    },
+    "ml_model": {
+      "samples": 1117,
+      "correct": 1098,
+      "accuracy": 0.983,
+      "accuracy_ci95": [
+        0.9736,
+        0.9891
+      ],
+      "macro_f1": 0.9866,
+      "weighted_f1": 0.9829,
+      "coverage": 0.7457,
+      "accepted": 833,
+      "accuracy_on_accepted": 0.9832,
+      "accuracy_on_accepted_ci95": [
+        0.972,
+        0.99
+      ],
+      "accuracy_on_flagged": 0.9824
+    }
+  },
+  "test": {
+    "rules_only": {
+      "samples": 1000,
+      "correct": 392,
+      "accuracy": 0.392,
+      "accuracy_ci95": [
+        0.3622,
+        0.4226
+      ],
+      "macro_f1": 0.4728,
+      "weighted_f1": 0.4631,
+      "coverage": 0.552,
+      "accepted": 552,
+      "accuracy_on_accepted": 0.6757,
+      "accuracy_on_accepted_ci95": [
+        0.6356,
+        0.7134
+      ],
+      "accuracy_on_flagged": 0.0424,
+      "strict_unfolded": {
+        "correct": 281,
+        "accuracy": 0.281,
+        "macro_f1": 0.1492,
+        "note": "Predictions outside the 12 CUAD-backed labels are counted as wrong rather than folded to other."
+      }
+    },
+    "prototype_only": {
+      "samples": 1000,
+      "correct": 382,
+      "accuracy": 0.382,
+      "accuracy_ci95": [
+        0.3524,
+        0.4125
+      ],
+      "macro_f1": 0.2956,
+      "weighted_f1": 0.3603,
+      "coverage": 1.0,
+      "accepted": 1000,
+      "accuracy_on_accepted": 0.382,
+      "accuracy_on_accepted_ci95": [
+        0.3524,
+        0.4125
+      ],
+      "accuracy_on_flagged": null,
+      "strict_unfolded": {
+        "correct": 217,
+        "accuracy": 0.217,
+        "macro_f1": 0.0747,
+        "note": "Predictions outside the 12 CUAD-backed labels are counted as wrong rather than folded to other."
+      }
+    },
+    "fused_paper_constants": {
+      "samples": 1000,
+      "correct": 523,
+      "accuracy": 0.523,
+      "accuracy_ci95": [
+        0.492,
+        0.5538
+      ],
+      "macro_f1": 0.4906,
+      "weighted_f1": 0.5216,
+      "coverage": 0.102,
+      "accepted": 102,
+      "accuracy_on_accepted": 0.9118,
+      "accuracy_on_accepted_ci95": [
+        0.8408,
+        0.9529
+      ],
+      "accuracy_on_flagged": 0.4788,
+      "strict_unfolded": {
+        "correct": 323,
+        "accuracy": 0.323,
+        "macro_f1": 0.1291,
+        "note": "Predictions outside the 12 CUAD-backed labels are counted as wrong rather than folded to other."
+      }
+    },
+    "fused_calibrated": {
+      "samples": 1000,
+      "correct": 523,
+      "accuracy": 0.523,
+      "accuracy_ci95": [
+        0.492,
+        0.5538
+      ],
+      "macro_f1": 0.4906,
+      "weighted_f1": 0.5216,
+      "coverage": 0.565,
+      "accepted": 565,
+      "accuracy_on_accepted": 0.6867,
+      "accuracy_on_accepted_ci95": [
+        0.6473,
+        0.7236
+      ],
+      "accuracy_on_flagged": 0.3103,
+      "strict_unfolded": {
+        "correct": 323,
+        "accuracy": 0.323,
+        "macro_f1": 0.1291,
+        "note": "Predictions outside the 12 CUAD-backed labels are counted as wrong rather than folded to other."
+      }
+    },
+    "ml_model": {
+      "samples": 1000,
+      "correct": 891,
+      "accuracy": 0.891,
+      "accuracy_ci95": [
+        0.8702,
+        0.9088
+      ],
+      "macro_f1": 0.8643,
+      "weighted_f1": 0.8905,
+      "coverage": 0.633,
+      "accepted": 633,
+      "accuracy_on_accepted": 0.9447,
+      "accuracy_on_accepted_ci95": [
+        0.9241,
+        0.96
+      ],
+      "accuracy_on_flagged": 0.7984
+    }
+  },
+  "significance_vs_prototype": {
+    "rules_only": {
+      "baseline_only_correct": 178,
+      "improved_only_correct": 188,
+      "statistic": 0.221,
+      "p_value": 0.6380424517344214
+    },
+    "fused_paper_constants": {
+      "baseline_only_correct": 26,
+      "improved_only_correct": 167,
+      "statistic": 101.554,
+      "p_value": 6.952740727950545e-24
+    },
+    "fused_calibrated": {
+      "baseline_only_correct": 26,
+      "improved_only_correct": 167,
+      "statistic": 101.554,
+      "p_value": 6.952740727950545e-24
+    },
+    "ml_model": {
+      "baseline_only_correct": 17,
+      "improved_only_correct": 526,
+      "statistic": 475.256,
+      "p_value": 2.3016604945297834e-105
+    }
+  },
+  "per_class": {
+    "rules_only": {
+      "assignment": {
+        "precision": 0.9583,
+        "recall": 0.25,
+        "f1": 0.3966,
+        "support": 92
+      },
+      "audit_rights": {
+        "precision": 1.0,
+        "recall": 0.3676,
+        "f1": 0.5376,
+        "support": 68
+      },
+      "exclusivity": {
+        "precision": 0.3188,
+        "recall": 0.4314,
+        "f1": 0.3667,
+        "support": 51
+      },
+      "governing_law": {
+        "precision": 1.0,
+        "recall": 0.7534,
+        "f1": 0.8594,
+        "support": 73
+      },
+      "insurance": {
+        "precision": 0.9348,
+        "recall": 0.7414,
+        "f1": 0.8269,
+        "support": 58
+      },
+      "intellectual_property": {
+        "precision": 0.6667,
+        "recall": 0.1905,
+        "f1": 0.2963,
+        "support": 168
+      },
+      "limitation_of_liability": {
+        "precision": 0.9231,
+        "recall": 0.2637,
+        "f1": 0.4103,
+        "support": 91
+      },
+      "non_compete": {
+        "precision": 0.7,
+        "recall": 0.28,
+        "f1": 0.4,
+        "support": 25
+      },
+      "non_solicitation": {
+        "precision": 0.8571,
+        "recall": 0.2727,
+        "f1": 0.4138,
+        "support": 22
+      },
+      "other": {
+        "precision": 0.5522,
+        "recall": 0.3801,
+        "f1": 0.4503,
+        "support": 292
+      },
+      "termination": {
+        "precision": 0.6552,
+        "recall": 0.5758,
+        "f1": 0.6129,
+        "support": 33
+      },
+      "warranty": {
+        "precision": 0.0543,
+        "recall": 0.9259,
+        "f1": 0.1027,
+        "support": 27
+      }
+    },
+    "prototype_only": {
+      "assignment": {
+        "precision": 0.5625,
+        "recall": 0.4891,
+        "f1": 0.5233,
+        "support": 92
+      },
+      "audit_rights": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 68
+      },
+      "exclusivity": {
+        "precision": 0.2097,
+        "recall": 0.2549,
+        "f1": 0.2301,
+        "support": 51
+      },
+      "governing_law": {
+        "precision": 0.3865,
+        "recall": 0.863,
+        "f1": 0.5339,
+        "support": 73
+      },
+      "insurance": {
+        "precision": 1.0,
+        "recall": 0.1207,
+        "f1": 0.2154,
+        "support": 58
+      },
+      "intellectual_property": {
+        "precision": 0.6042,
+        "recall": 0.1726,
+        "f1": 0.2685,
+        "support": 168
+      },
+      "limitation_of_liability": {
+        "precision": 0.8387,
+        "recall": 0.2857,
+        "f1": 0.4262,
+        "support": 91
+      },
+      "non_compete": {
+        "precision": 0.1404,
+        "recall": 0.32,
+        "f1": 0.1951,
+        "support": 25
+      },
+      "non_solicitation": {
+        "precision": 0.1221,
+        "recall": 0.7273,
+        "f1": 0.2092,
+        "support": 22
+      },
+      "other": {
+        "precision": 0.4231,
+        "recall": 0.5651,
+        "f1": 0.4839,
+        "support": 292
+      },
+      "termination": {
+        "precision": 1.0,
+        "recall": 0.1818,
+        "f1": 0.3077,
+        "support": 33
+      },
+      "warranty": {
+        "precision": 0.16,
+        "recall": 0.1481,
+        "f1": 0.1538,
+        "support": 27
+      }
+    },
+    "fused_paper_constants": {
+      "assignment": {
+        "precision": 0.7424,
+        "recall": 0.5326,
+        "f1": 0.6203,
+        "support": 92
+      },
+      "audit_rights": {
+        "precision": 1.0,
+        "recall": 0.4118,
+        "f1": 0.5833,
+        "support": 68
+      },
+      "exclusivity": {
+        "precision": 0.2232,
+        "recall": 0.4902,
+        "f1": 0.3067,
+        "support": 51
+      },
+      "governing_law": {
+        "precision": 0.5856,
+        "recall": 0.8904,
+        "f1": 0.7065,
+        "support": 73
+      },
+      "insurance": {
+        "precision": 0.9375,
+        "recall": 0.7759,
+        "f1": 0.8491,
+        "support": 58
+      },
+      "intellectual_property": {
+        "precision": 0.6,
+        "recall": 0.1964,
+        "f1": 0.296,
+        "support": 168
+      },
+      "limitation_of_liability": {
+        "precision": 0.8857,
+        "recall": 0.3407,
+        "f1": 0.4921,
+        "support": 91
+      },
+      "non_compete": {
+        "precision": 0.2381,
+        "recall": 0.4,
+        "f1": 0.2985,
+        "support": 25
+      },
+      "non_solicitation": {
+        "precision": 0.169,
+        "recall": 0.5455,
+        "f1": 0.2581,
+        "support": 22
+      },
+      "other": {
+        "precision": 0.5222,
+        "recall": 0.6849,
+        "f1": 0.5926,
+        "support": 292
+      },
+      "termination": {
+        "precision": 0.7308,
+        "recall": 0.5758,
+        "f1": 0.6441,
+        "support": 33
+      },
+      "warranty": {
+        "precision": 0.2609,
+        "recall": 0.2222,
+        "f1": 0.24,
+        "support": 27
+      }
+    },
+    "fused_calibrated": {
+      "assignment": {
+        "precision": 0.7424,
+        "recall": 0.5326,
+        "f1": 0.6203,
+        "support": 92
+      },
+      "audit_rights": {
+        "precision": 1.0,
+        "recall": 0.4118,
+        "f1": 0.5833,
+        "support": 68
+      },
+      "exclusivity": {
+        "precision": 0.2232,
+        "recall": 0.4902,
+        "f1": 0.3067,
+        "support": 51
+      },
+      "governing_law": {
+        "precision": 0.5856,
+        "recall": 0.8904,
+        "f1": 0.7065,
+        "support": 73
+      },
+      "insurance": {
+        "precision": 0.9375,
+        "recall": 0.7759,
+        "f1": 0.8491,
+        "support": 58
+      },
+      "intellectual_property": {
+        "precision": 0.6,
+        "recall": 0.1964,
+        "f1": 0.296,
+        "support": 168
+      },
+      "limitation_of_liability": {
+        "precision": 0.8857,
+        "recall": 0.3407,
+        "f1": 0.4921,
+        "support": 91
+      },
+      "non_compete": {
+        "precision": 0.2381,
+        "recall": 0.4,
+        "f1": 0.2985,
+        "support": 25
+      },
+      "non_solicitation": {
+        "precision": 0.169,
+        "recall": 0.5455,
+        "f1": 0.2581,
+        "support": 22
+      },
+      "other": {
+        "precision": 0.5222,
+        "recall": 0.6849,
+        "f1": 0.5926,
+        "support": 292
+      },
+      "termination": {
+        "precision": 0.7308,
+        "recall": 0.5758,
+        "f1": 0.6441,
+        "support": 33
+      },
+      "warranty": {
+        "precision": 0.2609,
+        "recall": 0.2222,
+        "f1": 0.24,
+        "support": 27
+      }
+    },
+    "ml_model": {
+      "assignment": {
+        "precision": 0.954,
+        "recall": 0.9022,
+        "f1": 0.9274,
+        "support": 92
+      },
+      "audit_rights": {
+        "precision": 0.9571,
+        "recall": 0.9853,
+        "f1": 0.971,
+        "support": 68
+      },
+      "exclusivity": {
+        "precision": 0.7907,
+        "recall": 0.6667,
+        "f1": 0.7234,
+        "support": 51
+      },
+      "governing_law": {
+        "precision": 1.0,
+        "recall": 0.9452,
+        "f1": 0.9718,
+        "support": 73
+      },
+      "insurance": {
+        "precision": 1.0,
+        "recall": 0.9655,
+        "f1": 0.9825,
+        "support": 58
+      },
+      "intellectual_property": {
+        "precision": 0.903,
+        "recall": 0.8869,
+        "f1": 0.8949,
+        "support": 168
+      },
+      "limitation_of_liability": {
+        "precision": 0.95,
+        "recall": 0.8352,
+        "f1": 0.8889,
+        "support": 91
+      },
+      "non_compete": {
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6,
+        "support": 25
+      },
+      "non_solicitation": {
+        "precision": 0.9048,
+        "recall": 0.8636,
+        "f1": 0.8837,
+        "support": 22
+      },
+      "other": {
+        "precision": 0.841,
+        "recall": 0.9418,
+        "f1": 0.8885,
+        "support": 292
+      },
+      "termination": {
+        "precision": 0.8,
+        "recall": 0.8485,
+        "f1": 0.8235,
+        "support": 33
+      },
+      "warranty": {
+        "precision": 0.9091,
+        "recall": 0.7407,
+        "f1": 0.8163,
+        "support": 27
+      }
+    }
+  },
+  "confusion_matrix_fused_calibrated": {
+    "labels": [
+      "assignment",
+      "audit_rights",
+      "exclusivity",
+      "governing_law",
+      "insurance",
+      "intellectual_property",
+      "limitation_of_liability",
+      "non_compete",
+      "non_solicitation",
+      "other",
+      "termination",
+      "warranty"
+    ],
+    "matrix": [
+      [
+        49,
+        0,
+        1,
+        6,
+        0,
+        2,
+        0,
+        0,
+        3,
+        31,
+        0,
+        0
+      ],
+      [
+        1,
+        28,
+        2,
+        5,
+        0,
+        1,
+        0,
+        2,
+        8,
+        21,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        25,
+        0,
+        0,
+        2,
+        0,
+        4,
+        8,
+        8,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        65,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        45,
+        0,
+        0,
+        0,
+        1,
+        10,
+        0,
+        1
+      ],
+      [
+        5,
+        0,
+        57,
+        8,
+        0,
+        33,
+        1,
+        8,
+        6,
+        43,
+        0,
+        7
+      ],
+      [
+        3,
+        0,
+        12,
+        0,
+        1,
+        5,
+        31,
+        1,
+        5,
+        30,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        10,
+        1,
+        10,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        12,
+        5,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        11,
+        20,
+        2,
+        12,
+        2,
+        7,
+        25,
+        200,
+        2,
+        7
+      ],
+      [
+        1,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0,
+        9,
+        19,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        3,
+        0,
+        0,
+        0,
+        4,
+        2,
+        8,
+        0,
+        6
+      ]
+    ]
+  },
+  "notes": [
+    "Ground truth uses the 12 CUAD-mapped labels; the rule and prototype classifiers can only answer with the 40 project categories, so any prediction outside the 12 counts as wrong. Only the trained model can emit 'other'.",
+    "The paper's tau = 0.65 was measured, not assumed: at that threshold the rule+prototype score distribution leaves almost nothing accepted, because the 384-dim hashed TF-IDF cosine lives in a narrow band."
+  ],
+  "confusion_matrix_ml_model": {
+    "labels": [
+      "assignment",
+      "audit_rights",
+      "exclusivity",
+      "governing_law",
+      "insurance",
+      "intellectual_property",
+      "limitation_of_liability",
+      "non_compete",
+      "non_solicitation",
+      "other",
+      "termination",
+      "warranty"
+    ],
+    "matrix": [
+      [
+        83,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        7,
+        1,
+        0
+      ],
+      [
+        0,
+        67,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        34,
+        0,
+        0,
+        3,
+        0,
+        4,
+        2,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        69,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        56,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        3,
+        0,
+        0,
+        149,
+        0,
+        3,
+        0,
+        9,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        76,
+        0,
+        0,
+        11,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        3,
+        0,
+        15,
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        19,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        4,
+        0,
+        0,
+        7,
+        2,
+        1,
+        0,
+        275,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        28,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        5,
+        0,
+        20
+      ]
+    ]
+  }
+}

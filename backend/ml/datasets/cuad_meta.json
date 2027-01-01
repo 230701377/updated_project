@@ -1,0 +1,232 @@
+{
+  "generated_at": "2026-12-08T13:28:31.069058+00:00",
+  "source": {
+    "dataset": "CUAD v1",
+    "citation": "Hendrycks, Burns, Chen, Ball. CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review. NeurIPS 2021 Datasets & Benchmarks. DOI 10.5281/zenodo.4595826",
+    "license": "CC BY 4.0",
+    "folder": "C:\\Users\\Veronica\\Desktop\\final papers\\proj\\CUAD_v1"
+  },
+  "seed": 42,
+  "negatives_per_contract": 4,
+  "counts": {
+    "contracts": 510,
+    "contracts_by_split": {
+      "train": 360,
+      "dev": 75,
+      "test": 75
+    },
+    "clause_units": 7183,
+    "units_by_split": {
+      "train": 5066,
+      "test": 1000,
+      "dev": 1117
+    },
+    "gold_spans_available": 13823,
+    "dropped": {
+      "unmapped_spans": 7175,
+      "too_short": 67,
+      "too_long": 56,
+      "duplicate": 515,
+      "ambiguous_overlap": 674
+    }
+  },
+  "mapping": {
+    "cuad_to_clm": {
+      "Governing Law": "governing_law",
+      "Non-Compete": "non_compete",
+      "Exclusivity": "exclusivity",
+      "No-Solicit Of Employees": "non_solicitation",
+      "No-Solicit Of Customers": "non_solicitation",
+      "Termination For Convenience": "termination",
+      "Anti-Assignment": "assignment",
+      "Audit Rights": "audit_rights",
+      "Cap On Liability": "limitation_of_liability",
+      "Uncapped Liability": "limitation_of_liability",
+      "Warranty Duration": "warranty",
+      "Insurance": "insurance",
+      "Renewal Term": "renewal",
+      "Notice Period To Terminate Renewal": "auto_renewal",
+      "Price Restrictions": "pricing",
+      "License Grant": "intellectual_property",
+      "Ip Ownership Assignment": "intellectual_property",
+      "Joint Ip Ownership": "intellectual_property",
+      "Non-Transferable License": "intellectual_property",
+      "Irrevocable Or Perpetual License": "intellectual_property",
+      "Affiliate License-Licensor": "intellectual_property",
+      "Affiliate License-Licensee": "intellectual_property",
+      "Unlimited/All-You-Can-Eat-License": "intellectual_property",
+      "Document Name": null,
+      "Parties": null,
+      "Agreement Date": null,
+      "Effective Date": null,
+      "Expiration Date": null,
+      "Most Favored Nation": null,
+      "Competitive Restriction Exception": null,
+      "Non-Disparagement": null,
+      "Rofr/Rofo/Rofn": null,
+      "Change Of Control": null,
+      "Revenue/Profit Sharing": null,
+      "Minimum Commitment": null,
+      "Volume Restriction": null,
+      "Source Code Escrow": null,
+      "Post-Termination Services": null,
+      "Liquidated Damages": null,
+      "Covenant Not To Sue": null,
+      "Third Party Beneficiary": null
+    },
+    "unmapped_reasons": {
+      "Document Name": "Metadata field (contract title), not a clause class.",
+      "Parties": "Entity extraction field, not a clause class.",
+      "Agreement Date": "Date extraction field, not a clause class.",
+      "Effective Date": "Date extraction field, not a clause class.",
+      "Expiration Date": "Date extraction field, not a clause class.",
+      "Most Favored Nation": "No matching category in the project taxonomy.",
+      "Competitive Restriction Exception": "Exception to a mapped clause; would contradict non_compete.",
+      "Non-Disparagement": "No matching category in the project taxonomy.",
+      "Rofr/Rofo/Rofn": "No matching category in the project taxonomy.",
+      "Change Of Control": "No matching category in the project taxonomy.",
+      "Revenue/Profit Sharing": "No matching category in the project taxonomy.",
+      "Minimum Commitment": "Purchase commitment; no matching clause category.",
+      "Volume Restriction": "No matching category in the project taxonomy.",
+      "Source Code Escrow": "No matching category in the project taxonomy.",
+      "Post-Termination Services": "No matching category in the project taxonomy.",
+      "Liquidated Damages": "No matching category in the project taxonomy.",
+      "Covenant Not To Sue": "No matching category in the project taxonomy.",
+      "Third Party Beneficiary": "No matching category in the project taxonomy."
+    },
+    "labels_used": [
+      "assignment",
+      "audit_rights",
+      "exclusivity",
+      "governing_law",
+      "insurance",
+      "intellectual_property",
+      "limitation_of_liability",
+      "non_compete",
+      "non_solicitation",
+      "termination",
+      "warranty",
+      "other"
+    ],
+    "excluded_low_support": {
+      "auto_renewal": {
+        "train": 12,
+        "dev": 1
+      },
+      "pricing": {
+        "test": 5,
+        "train": 14,
+        "dev": 5
+      },
+      "renewal": {
+        "test": 7,
+        "train": 71,
+        "dev": 19
+      }
+    },
+    "min_train_per_class": 40,
+    "min_test_per_class": 15
+  },
+  "contract_types": {
+    "label_space": [
+      "vendor",
+      "supplier",
+      "sow",
+      "software",
+      "sla",
+      "service",
+      "purchase",
+      "procurement",
+      "partnership",
+      "other",
+      "nda",
+      "msa",
+      "maintenance",
+      "license",
+      "lease",
+      "insurance",
+      "employment",
+      "customer",
+      "consulting"
+    ],
+    "distribution_in_cuad": {
+      "partnership": 100,
+      "service": 54,
+      "vendor": 41,
+      "unmapped": 167,
+      "supplier": 38,
+      "consulting": 12,
+      "software": 29,
+      "license": 35,
+      "maintenance": 26,
+      "lease": 1,
+      "msa": 3,
+      "sow": 1,
+      "nda": 2,
+      "purchase": 1
+    },
+    "note": "Contract types are a keyword mapping this project applies to CUAD's free-text 'Document Name-Answer' field. They are not a CUAD ground-truth label, and mapping errors bound the measured accuracy."
+  },
+  "support_by_class": {
+    "assignment": {
+      "train": 428,
+      "test": 92,
+      "dev": 101
+    },
+    "audit_rights": {
+      "train": 468,
+      "test": 68,
+      "dev": 99
+    },
+    "exclusivity": {
+      "train": 195,
+      "test": 51,
+      "dev": 31
+    },
+    "governing_law": {
+      "train": 319,
+      "test": 73,
+      "dev": 68
+    },
+    "insurance": {
+      "train": 405,
+      "test": 58,
+      "dev": 81
+    },
+    "intellectual_property": {
+      "train": 871,
+      "test": 168,
+      "dev": 214
+    },
+    "limitation_of_liability": {
+      "train": 485,
+      "test": 91,
+      "dev": 117
+    },
+    "non_compete": {
+      "train": 166,
+      "dev": 26,
+      "test": 25
+    },
+    "non_solicitation": {
+      "dev": 20,
+      "test": 22,
+      "train": 72
+    },
+    "termination": {
+      "train": 161,
+      "test": 33,
+      "dev": 35
+    },
+    "warranty": {
+      "train": 101,
+      "test": 27,
+      "dev": 31
+    },
+    "other": {
+      "train": 1395,
+      "test": 292,
+      "dev": 294
+    }
+  }
+}

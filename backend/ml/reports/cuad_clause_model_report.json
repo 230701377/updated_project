@@ -1,0 +1,230 @@
+{
+  "version": "cuad-clause-clf-v1",
+  "generated_at": "2026-12-08T13:44:28.612550+00:00",
+  "dataset": {
+    "path": "C:\\Users\\Veronica\\Desktop\\final papers\\proj\\Contract_Management_System_2z-main\\backend\\ml\\datasets\\cuad_clauses.jsonl",
+    "sha256": "a4412f9fe6e1f34668fdb528b247259e70b062930036dbd5e5b6ce809e5562b4",
+    "rows": 7183,
+    "train": 5066,
+    "dev": 1117,
+    "test": 1000,
+    "split_unit": "contract",
+    "labels": [
+      "assignment",
+      "audit_rights",
+      "exclusivity",
+      "governing_law",
+      "insurance",
+      "intellectual_property",
+      "limitation_of_liability",
+      "non_compete",
+      "non_solicitation",
+      "other",
+      "termination",
+      "warranty"
+    ],
+    "negatives_per_contract": 4
+  },
+  "chosen_model": "logreg_c4_balanced",
+  "threshold": {
+    "threshold": 0.45,
+    "coverage": 0.9893,
+    "accuracy": 0.9873,
+    "accepted": 1105,
+    "target_accuracy": 0.9,
+    "curve": [
+      {
+        "threshold": 0.45,
+        "coverage": 0.9893,
+        "accuracy": 0.9873,
+        "accepted": 1105
+      },
+      {
+        "threshold": 0.5,
+        "coverage": 0.9812,
+        "accuracy": 0.99,
+        "accepted": 1096
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.9669,
+        "accuracy": 0.9926,
+        "accepted": 1080
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.9472,
+        "accuracy": 0.9953,
+        "accepted": 1058
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.9266,
+        "accuracy": 0.9961,
+        "accepted": 1035
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.8926,
+        "accuracy": 0.997,
+        "accepted": 997
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.8451,
+        "accuracy": 0.9968,
+        "accepted": 944
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.7941,
+        "accuracy": 0.9989,
+        "accepted": 887
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.7287,
+        "accuracy": 0.9988,
+        "accepted": 814
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.6249,
+        "accuracy": 1.0,
+        "accepted": 698
+      },
+      {
+        "threshold": 0.95,
+        "coverage": 0.4512,
+        "accuracy": 1.0,
+        "accepted": 504
+      }
+    ]
+  },
+  "candidate_dev_metrics": {
+    "logreg_c4_balanced": {
+      "samples": 1117,
+      "accuracy": 0.8944,
+      "macro_f1": 0.8812,
+      "weighted_f1": 0.8945
+    },
+    "logreg_c1_balanced": {
+      "samples": 1117,
+      "accuracy": 0.8854,
+      "macro_f1": 0.8789,
+      "weighted_f1": 0.8859
+    },
+    "complement_nb": {
+      "samples": 1117,
+      "accuracy": 0.8371,
+      "macro_f1": 0.7724,
+      "weighted_f1": 0.8268
+    }
+  },
+  "test_metrics": {
+    "samples": 1000,
+    "accuracy": 0.891,
+    "macro_f1": 0.8643,
+    "weighted_f1": 0.8905,
+    "per_class": {
+      "assignment": {
+        "precision": 0.954,
+        "recall": 0.9022,
+        "f1-score": 0.9274,
+        "support": 92.0
+      },
+      "audit_rights": {
+        "precision": 0.9571,
+        "recall": 0.9853,
+        "f1-score": 0.971,
+        "support": 68.0
+      },
+      "exclusivity": {
+        "precision": 0.7907,
+        "recall": 0.6667,
+        "f1-score": 0.7234,
+        "support": 51.0
+      },
+      "governing_law": {
+        "precision": 1.0,
+        "recall": 0.9452,
+        "f1-score": 0.9718,
+        "support": 73.0
+      },
+      "insurance": {
+        "precision": 1.0,
+        "recall": 0.9655,
+        "f1-score": 0.9825,
+        "support": 58.0
+      },
+      "intellectual_property": {
+        "precision": 0.903,
+        "recall": 0.8869,
+        "f1-score": 0.8949,
+        "support": 168.0
+      },
+      "limitation_of_liability": {
+        "precision": 0.95,
+        "recall": 0.8352,
+        "f1-score": 0.8889,
+        "support": 91.0
+      },
+      "non_compete": {
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1-score": 0.6,
+        "support": 25.0
+      },
+      "non_solicitation": {
+        "precision": 0.9048,
+        "recall": 0.8636,
+        "f1-score": 0.8837,
+        "support": 22.0
+      },
+      "other": {
+        "precision": 0.841,
+        "recall": 0.9418,
+        "f1-score": 0.8885,
+        "support": 292.0
+      },
+      "termination": {
+        "precision": 0.8,
+        "recall": 0.8485,
+        "f1-score": 0.8235,
+        "support": 33.0
+      },
+      "warranty": {
+        "precision": 0.9091,
+        "recall": 0.7407,
+        "f1-score": 0.8163,
+        "support": 27.0
+      },
+      "macro avg": {
+        "precision": 0.8841,
+        "recall": 0.8485,
+        "f1-score": 0.8643,
+        "support": 1000.0
+      },
+      "weighted avg": {
+        "precision": 0.8938,
+        "recall": 0.891,
+        "f1-score": 0.8905,
+        "support": 1000.0
+      }
+    }
+  },
+  "test_label_support": {
+    "governing_law": 73,
+    "termination": 33,
+    "assignment": 92,
+    "intellectual_property": 168,
+    "audit_rights": 68,
+    "limitation_of_liability": 91,
+    "warranty": 27,
+    "other": 292,
+    "exclusivity": 51,
+    "non_solicitation": 22,
+    "insurance": 58,
+    "non_compete": 25
+  }
+}

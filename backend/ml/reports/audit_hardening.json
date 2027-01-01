@@ -1,0 +1,45 @@
+{
+  "task": "Audit hardening verification",
+  "append_only": [
+    {
+      "operation": "UPDATE",
+      "blocked": true,
+      "error": "(psycopg2.errors.InsufficientPrivilege) audit records are append-only (UPDATE on audit_log)"
+    },
+    {
+      "operation": "DELETE",
+      "blocked": true,
+      "error": "(psycopg2.errors.InsufficientPrivilege) audit records are append-only (DELETE on audit_log)"
+    },
+    {
+      "operation": "TRUNCATE",
+      "blocked": true,
+      "error": "(psycopg2.errors.InsufficientPrivilege) audit records are append-only (TRUNCATE on audit_log)"
+    }
+  ],
+  "all_mutations_blocked": true,
+  "chain_after_attempts": {
+    "valid": true,
+    "total_entries": 786,
+    "message": "Audit log hash chain is intact."
+  },
+  "anchor_status": 200,
+  "anchor": {
+    "anchored": true,
+    "id": 2,
+    "sequence": 787,
+    "entry_hash": "818abaa7978ac59801497884c705555bc05ae35843309dc98dafa36e80baad0b",
+    "created_at": "2026-12-09T19:15:20.380984+00:00"
+  },
+  "verify": {
+    "valid": true,
+    "anchored": true,
+    "anchor_matches": true,
+    "anchored_sequence": 787,
+    "total_entries": 787
+  },
+  "hmac": {
+    "unkeyed_is_sha256": true,
+    "keyed_differs": true
+  }
+}

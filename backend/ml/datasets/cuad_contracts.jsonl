@@ -1,0 +1,510 @@
+{"id": "2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "CO-BRANDING AND ADVERTISING AGREEMENT", "chars": 29454, "n_spans": 30}
+{"id": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "Services Agreement", "chars": 26346, "n_spans": 16}
+{"id": "ACCELERATEDTECHNOLOGIESHOLDINGCORP_04_24_2003-EX-10.13-JOINT VENTURE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT VENTURE AGREEMENT", "chars": 13038, "n_spans": 13}
+{"id": "ACCURAYINC_09_01_2010-EX-10.31-DISTRIBUTOR AGREEMENT", "split": "train", "clm_type": "vendor", "cuad_type": "Multiple LINAC and Multi-Modality Distributor Agreement", "chars": 89484, "n_spans": 30}
+{"id": "ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "ENDORSEMENT AGREEMENT", "chars": 24632, "n_spans": 23}
+{"id": "ADAPTIMMUNETHERAPEUTICSPLC_04_06_2017-EX-10.11-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "STRATEGIC ALLIANCE AGREEMENT", "chars": 101167, "n_spans": 56}
+{"id": "ADIANUTRITION,INC_04_01_2005-EX-10.D2-RESELLER AGREEMENT", "split": "test", "clm_type": "vendor", "cuad_type": "Reseller Agreement", "chars": 26347, "n_spans": 22}
+{"id": "ADMA BioManufacturing, LLC -  Amendment #3 to Manufacturing Agreement ", "split": "train", "clm_type": "supplier", "cuad_type": "Amendment #3 to the Manufacturing Agreemen", "chars": 15312, "n_spans": 16}
+{"id": "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT", "split": "dev", "clm_type": "consulting", "cuad_type": "CONSULTING AGREEMENT", "chars": 12020, "n_spans": 14}
+{"id": "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT(1)", "split": "test", "clm_type": "consulting", "cuad_type": "CONSULTING AGREEMENT", "chars": 12020, "n_spans": 16}
+{"id": "AFSALABANCORPINC_08_01_1996-EX-1.1-AGENCY AGREEMENT", "split": "test", "clm_type": "service", "cuad_type": "AGENCY AGREEMENT", "chars": 121559, "n_spans": 22}
+{"id": "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement", "split": "train", "clm_type": "vendor", "cuad_type": "Distributor Agreement\n\nDistributor Agreement", "chars": 70444, "n_spans": 43}
+{"id": "AIRTECHINTERNATIONALGROUPINC_05_08_2000-EX-10.4-FRANCHISE AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "FRANCHISE AGREEMENT", "chars": 73869, "n_spans": 42}
+{"id": "ALAMOGORDOFINANCIALCORP_12_16_1999-EX-1-AGENCY AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "AGENCY AGREEMENT", "chars": 143307, "n_spans": 22}
+{"id": "ALCOSTORESINC_12_14_2005-EX-10.26-AGENCY AGREEMENT", "split": "test", "clm_type": "service", "cuad_type": "AGENCY AGREEMENT", "chars": 11355, "n_spans": 11}
+{"id": "ALLIANCEBANCORPINCOFPENNSYLVANIA_10_18_2006-EX-1.2-AGENCY AGREEMENT", "split": "dev", "clm_type": "service", "cuad_type": "AGENCY AGREEMENT", "chars": 130256, "n_spans": 24}
+{"id": "ALLISONTRANSMISSIONHOLDINGSINC_12_15_2014-EX-99.1-COOPERATION AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "Cooperation Agreement", "chars": 32826, "n_spans": 18}
+{"id": "AMBASSADOREYEWEARGROUPINC_11_17_1997-EX-10.28-ENDORSEMENT AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "Endorsement Agreement", "chars": 39727, "n_spans": 40}
+{"id": "AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT", "split": "dev", "clm_type": "service", "cuad_type": "AGENCY AGREEMENT", "chars": 23999, "n_spans": 25}
+{"id": "AMERICASSHOPPINGMALLINC_12_10_1999-EX-10.2-SITE DEVELOPMENT AND HOSTING AGREEMENT", "split": "train", "clm_type": "software", "cuad_type": "SITE DEVELOPMENT AND HOSTING AGREEMENT (", "chars": 19351, "n_spans": 22}
+{"id": "ANIXABIOSCIENCESINC_06_09_2020-EX-10.1-COLLABORATION AGREEMENT", "split": "dev", "clm_type": "partnership", "cuad_type": "Collaboration Agreement", "chars": 40519, "n_spans": 31}
+{"id": "ARMSTRONGFLOORING,INC_01_07_2019-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "INTELLECTUAL PROPERTY AGREEMENT", "chars": 69759, "n_spans": 49}
+{"id": "ASHWORTHINC_01_29_1999-EX-10.(D)-PROMOTION AGREEMENT AND NANTZ COMMUNICATIONS, INC.", "split": "train", "clm_type": null, "cuad_type": "PROMOTION AGREEMENT", "chars": 24999, "n_spans": 27}
+{"id": "ASIANDRAGONGROUPINC_08_11_2005-EX-10.5-Reseller Agreement", "split": "train", "clm_type": "vendor", "cuad_type": "Reseller Agreement", "chars": 45002, "n_spans": 20}
+{"id": "ASPIRITYHOLDINGSLLC_05_07_2012-EX-10.6-OUTSOURCING AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "OUTSOURCING AGREEMENT", "chars": 67111, "n_spans": 28}
+{"id": "ATENTOSA_07_06_2020-EX-99.1-JOINT FILING AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT FILING AGREEMENT", "chars": 2298, "n_spans": 12}
+{"id": "ATHENSBANCSHARESCORP_11_02_2009-EX-1.2-AGENCY AGREEMENT , 2009", "split": "test", "clm_type": "service", "cuad_type": "AGENCY AGREEMENT", "chars": 145307, "n_spans": 16}
+{"id": "ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT", "split": "dev", "clm_type": "service", "cuad_type": "TRANSPORTATION SERVICE AGREEMENT", "chars": 24151, "n_spans": 18}
+{"id": "AULAMERICANUNITTRUST_04_24_2020-EX-99.8.77-SERVICING AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SERVICING AGREEMENT", "chars": 36019, "n_spans": 16}
+{"id": "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "STRATEGIC ALLIANCE AGREEMENT", "chars": 45033, "n_spans": 44}
+{"id": "AgapeAtpCorp_20191202_10-KA_EX-10.1_11911128_EX-10.1_Supply Agreement", "split": "train", "clm_type": "supplier", "cuad_type": "ODM SUPPLY AGREEMENT", "chars": 20693, "n_spans": 31}
+{"id": "AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement", "split": "dev", "clm_type": "license", "cuad_type": "LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT", "chars": 167973, "n_spans": 56}
+{"id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement", "split": "test", "clm_type": "license", "cuad_type": "JOINT CONTENT LICENSE AGREEMENT", "chars": 35504, "n_spans": 30}
+{"id": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.34_11788308_EX-10.34_Sponsorship Agreement", "split": "train", "clm_type": null, "cuad_type": "EVENT SPONSORSHIP AGREEMENT", "chars": 37796, "n_spans": 25}
+{"id": "Antares Pharma, Inc. - Manufacturing Agreement", "split": "train", "clm_type": "supplier", "cuad_type": "Manufacturing Agreement", "chars": 106786, "n_spans": 20}
+{"id": "Apollo Endosurgery - Manufacturing and Supply Agreement", "split": "test", "clm_type": "supplier", "cuad_type": "Manufacturing and Supply Agreement", "chars": 48253, "n_spans": 24}
+{"id": "ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement", "split": "train", "clm_type": null, "cuad_type": "JACKSONVILLE JAGUARS SPONSORSHIP AGREEMENT", "chars": 16773, "n_spans": 9}
+{"id": "ArcaUsTreasuryFund_20200207_N-2_EX-99.K5_11971930_EX-99.K5_Development Agreement", "split": "train", "clm_type": null, "cuad_type": "BLOCKCHAIN ADMINISTRATION AND DEVELOPMENT AGREEMENT", "chars": 15318, "n_spans": 12}
+{"id": "ArconicRolledProductsCorp_20191217_10-12B_EX-2.7_11923804_EX-2.7_Trademark License Agreement", "split": "test", "clm_type": "license", "cuad_type": "FORM OF TRADEMARK LICENSE AGREEMENT", "chars": 18069, "n_spans": 20}
+{"id": "ArmstrongFlooringInc_20190107_8-K_EX-10.2_11471795_EX-10.2_Intellectual Property Agreement", "split": "train", "clm_type": null, "cuad_type": "INTELLECTUAL PROPERTY AGREEMENT", "chars": 56858, "n_spans": 51}
+{"id": "Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT", "split": "train", "clm_type": "license", "cuad_type": "LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT", "chars": 272018, "n_spans": 65}
+{"id": "ArtaraTherapeuticsInc_20200110_8-K_EX-10.5_11943350_EX-10.5_License Agreement", "split": "train", "clm_type": "license", "cuad_type": "SPONSORED RESEARCH AND LICENSE AGREEMENT", "chars": 38330, "n_spans": 28}
+{"id": "AtnInternationalInc_20191108_10-Q_EX-10.1_11878541_EX-10.1_Maintenance Agreement", "split": "train", "clm_type": "maintenance", "cuad_type": "Network Build and Maintenance Agreement", "chars": 228943, "n_spans": 70}
+{"id": "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement", "split": "dev", "clm_type": "partnership", "cuad_type": "CO-BRANDING, MARKETING AND DISTRIBUTION AGREEMENT", "chars": 77102, "n_spans": 47}
+{"id": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement1", "split": "test", "clm_type": "maintenance", "cuad_type": "GLOBAL MAINTENANCE AGREEMENT (", "chars": 233248, "n_spans": 41}
+{"id": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement2", "split": "dev", "clm_type": "maintenance", "cuad_type": "Amendment n° 01   to the Global Maintenance Agreement ref. DS/C-3957/14 Issue 7", "chars": 16870, "n_spans": 13}
+{"id": "BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC.", "split": "dev", "clm_type": null, "cuad_type": "INTELLECTUAL PROPERTY AGREEMENT", "chars": 112447, "n_spans": 55}
+{"id": "BANGIINC_05_25_2005-EX-10-Premium Managed Hosting Agreement", "split": "test", "clm_type": "software", "cuad_type": "Premium Managed Hosting Agreement", "chars": 2010, "n_spans": 6}
+{"id": "BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "AGENCY AGREEMENT", "chars": 45214, "n_spans": 12}
+{"id": "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement", "split": "dev", "clm_type": "supplier", "cuad_type": "Supply Agreement", "chars": 188674, "n_spans": 69}
+{"id": "BELLRINGBRANDS,INC_02_07_2020-EX-10.18-MASTER SUPPLY AGREEMENT", "split": "train", "clm_type": "supplier", "cuad_type": "MASTER SUPPLY AGREEMENT", "chars": 37876, "n_spans": 28}
+{"id": "BERKELEYLIGHTS,INC_06_26_2020-EX-10.12-COLLABORATION AGREEMENT", "split": "dev", "clm_type": "partnership", "cuad_type": "COLLABORATION AGREEMENT", "chars": 209067, "n_spans": 89}
+{"id": "BEYONDCOMCORP_08_03_2000-EX-10.2-CO-HOSTING AGREEMENT", "split": "test", "clm_type": "software", "cuad_type": "Co-Hosting Agreement", "chars": 58300, "n_spans": 33}
+{"id": "BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "SERVICE AGREEMENT", "chars": 57041, "n_spans": 27}
+{"id": "BIOAMBERINC_04_10_2013-EX-10.34-DEVELOPMENT AGREEMENT (1)", "split": "train", "clm_type": null, "cuad_type": "DEVELOPMENT AGREEMENT", "chars": 38733, "n_spans": 30}
+{"id": "BIOAMBERINC_04_10_2013-EX-10.34-DEVELOPMENT AGREEMENT - First Amendment", "split": "test", "clm_type": null, "cuad_type": "First Amendment", "chars": 6390, "n_spans": 7}
+{"id": "BIOCEPTINC_08_19_2013-EX-10-COLLABORATION AGREEMENT", "split": "test", "clm_type": "partnership", "cuad_type": "COLLABORATION AGREEMENT", "chars": 79052, "n_spans": 40}
+{"id": "BIOFRONTERAAG_04_29_2019-EX-4.17-SUPPLY AGREEMENT", "split": "test", "clm_type": "supplier", "cuad_type": "Supply Agreement", "chars": 63723, "n_spans": 27}
+{"id": "BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "AGENCY AGREEMENT", "chars": 40590, "n_spans": 28}
+{"id": "BLACKBOXSTOCKSINC_08_05_2014-EX-10.1-DISTRIBUTOR AGREEMENT", "split": "dev", "clm_type": "vendor", "cuad_type": "DISTRIBUTOR AGREEMENT", "chars": 17234, "n_spans": 21}
+{"id": "BLACKROCKMUNIHOLDINGSINVESTMENTQUALITYFUND_04_07_2020-EX-99.01-JOINT FILING AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT FILING AGREEMENT", "chars": 1283, "n_spans": 6}
+{"id": "BLACKSTONEGSOLONG-SHORTCREDITINCOMEFUND_05_11_2020-EX-99.(K)(1)-SERVICE AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "SERVICE AGREEMENT FOR TRANSFER AGENT SERVICES", "chars": 52334, "n_spans": 17}
+{"id": "BLUEFLYINC_03_27_2002-EX-10.27-e-business Hosting Agreement", "split": "train", "clm_type": "software", "cuad_type": "e-business Hosting Agreement", "chars": 37351, "n_spans": 31}
+{"id": "BLUEHILLSBANCORP,INC_05_20_2014-EX-1.1-AGENCY AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "AGENCY AGREEMENT", "chars": 130742, "n_spans": 22}
+{"id": "BLUEROCKRESIDENTIALGROWTHREIT,INC_06_01_2016-EX-1.1-AGENCY AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "AGENCY AGREEMENT", "chars": 134179, "n_spans": 17}
+{"id": "BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT", "split": "train", "clm_type": "software", "cuad_type": "LICENSING AND WEB SITE HOSTING AGREEMENT", "chars": 32680, "n_spans": 17}
+{"id": "BNLFINANCIALCORP_03_30_2007-EX-10.8-OUTSOURCING AGREEMENT", "split": "test", "clm_type": "service", "cuad_type": "Outsourcing Agreement", "chars": 39863, "n_spans": 27}
+{"id": "BOLIVARMININGCORP_05_23_2003-EX-2.1-VISP WEB SITE BUILDING AND HOSTING AGREEMENT", "split": "train", "clm_type": "software", "cuad_type": "VISP WEB SITE BUILDING AND HOSTING AGREEMENT", "chars": 11539, "n_spans": 14}
+{"id": "BONTONSTORESINC_04_20_2018-EX-99.3-AGENCY AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "AGENCY AGREEMENT", "chars": 161626, "n_spans": 43}
+{"id": "BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT VENTURE AGREEMENT", "chars": 21450, "n_spans": 11}
+{"id": "BUFFALOWILDWINGSINC_06_05_1998-EX-10.3-FRANCHISE AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "Franchise Agreement", "chars": 154495, "n_spans": 86}
+{"id": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement1", "split": "train", "clm_type": "supplier", "cuad_type": "MANUFACTURING AGREEMENT", "chars": 42473, "n_spans": 23}
+{"id": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement2", "split": "train", "clm_type": "supplier", "cuad_type": "AMENDMENT NO. 1\n\nMANUFACTURING AGREEMENT", "chars": 2274, "n_spans": 9}
+{"id": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement3", "split": "train", "clm_type": "supplier", "cuad_type": "AMENDMENT NO. 2 \n\nMANUFACTURING AGREEMENT", "chars": 8024, "n_spans": 10}
+{"id": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement4", "split": "train", "clm_type": "supplier", "cuad_type": "AMENDMENT NO. 3\n\n MANUFACTURING AGREEMENT", "chars": 1742, "n_spans": 8}
+{"id": "BerkshireHillsBancorpInc_20120809_10-Q_EX-10.16_7708169_EX-10.16_Endorsement Agreement", "split": "test", "clm_type": null, "cuad_type": "ENDORSEMENT AGREEMENT", "chars": 29629, "n_spans": 23}
+{"id": "BizzingoInc_20120322_8-K_EX-10.17_7504499_EX-10.17_Endorsement Agreement", "split": "test", "clm_type": null, "cuad_type": "CELEBRITY ENDORSEMENT AGREEMENT", "chars": 24223, "n_spans": 23}
+{"id": "BloomEnergyCorp_20180321_DRSA (on S-1)_EX-10_11240356_EX-10_Maintenance Agreement", "split": "dev", "clm_type": "maintenance", "cuad_type": "MASTER OPERATION AND MAINTENANCE AGREEMENT", "chars": 104732, "n_spans": 36}
+{"id": "BravatekSolutionsInc_20170418_8-K_EX-10.1_10205739_EX-10.1_Reseller Agreement", "split": "train", "clm_type": "vendor", "cuad_type": "RESELLER AGREEMENT", "chars": 15871, "n_spans": 17}
+{"id": "CANOPETROLEUM,INC_12_13_2007-EX-10.1-Sponsorship Agreement", "split": "dev", "clm_type": null, "cuad_type": "Sponsorship Agreement", "chars": 8852, "n_spans": 14}
+{"id": "CARDAX,INC_08_19_2014-EX-10.1-COLLABORATION AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "COLLABORATION AGREEMENT", "chars": 56539, "n_spans": 23}
+{"id": "CCAINDUSTRIESINC_04_14_2014-EX-10.1-OUTSOURCING AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "Services Outsourcing Agreement", "chars": 31914, "n_spans": 27}
+{"id": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT", "split": "train", "clm_type": "software", "cuad_type": "WEB SITE HOSTING AGREEMENT", "chars": 15176, "n_spans": 17}
+{"id": "CERES,INC_01_25_2012-EX-10.20-Collaboration Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "COLLABORATION AGREEMENT", "chars": 335282, "n_spans": 66}
+{"id": "CHANGEPOINTCORP_03_08_2000-EX-10.6-LICENSE AND HOSTING AGREEMENT", "split": "test", "clm_type": "software", "cuad_type": "License and Hosting Agreement", "chars": 161066, "n_spans": 82}
+{"id": "CHAPARRALRESOURCESINC_03_30_2000-EX-10.66-TRANSPORTATION CONTRACT", "split": "dev", "clm_type": null, "cuad_type": "TRANSPORTATION CONTRACT", "chars": 26830, "n_spans": 17}
+{"id": "CHEETAHMOBILEINC_04_22_2014-EX-10.43-Cooperation Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "Cooperation Agreement", "chars": 39177, "n_spans": 23}
+{"id": "CHERRYHILLMORTGAGEINVESTMENTCORP_09_26_2013-EX-10.1-Strategic Alliance Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "Strategic Alliance Agreement", "chars": 27741, "n_spans": 9}
+{"id": "CHINARECYCLINGENERGYCORP_11_14_2013-EX-10.6-Cooperation Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "Cooperation Agreement", "chars": 16509, "n_spans": 13}
+{"id": "CHIPMOSTECHNOLOGIESBERMUDALTD_04_18_2016-EX-4.72-Strategic Alliance Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "Strategic Alliance Agreement", "chars": 13506, "n_spans": 11}
+{"id": "COOLTECHNOLOGIES,INC_10_25_2017-EX-10.71-Strategic Alliance Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "Strategic Alliance Agreement", "chars": 13548, "n_spans": 14}
+{"id": "CORALGOLDRESOURCES,LTD_05_28_2020-EX-4.1-CONSULTING AGREEMENT", "split": "train", "clm_type": "consulting", "cuad_type": "CONSULTING AGREEMENT", "chars": 29749, "n_spans": 20}
+{"id": "CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT", "split": "dev", "clm_type": "software", "cuad_type": "License and Hosting Agreement", "chars": 62324, "n_spans": 53}
+{"id": "CURAEGISTECHNOLOGIES,INC_05_26_2010-EX-1-CORPORATE SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "CORPORATE SPONSORSHIP AGREEMENT", "chars": 12624, "n_spans": 19}
+{"id": "CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SERVICING AGREEMENT", "chars": 36602, "n_spans": 12}
+{"id": "CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT", "split": "test", "clm_type": null, "cuad_type": "Promotion Agreement", "chars": 25288, "n_spans": 22}
+{"id": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1", "split": "train", "clm_type": "software", "cuad_type": "Software License, Customization and Maintenance Agreement", "chars": 165322, "n_spans": 93}
+{"id": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement2", "split": "test", "clm_type": "software", "cuad_type": "Customization Schedule\n\nSoftware License, Customization and Maintenance Agreement", "chars": 2819, "n_spans": 6}
+{"id": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement3", "split": "train", "clm_type": "software", "cuad_type": "SCHEDULE TO Software License, Customization and Maintenance Agreement", "chars": 1707, "n_spans": 7}
+{"id": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement4", "split": "train", "clm_type": "software", "cuad_type": "Product License Schedule\n\nSoftware License, Customization and Maintenance Agreement", "chars": 5327, "n_spans": 12}
+{"id": "CcRealEstateIncomeFundadv_20181205_POS 8C_EX-99.(H)(3)_11447739_EX-99.(H)(3)_Marketing Agreement", "split": "train", "clm_type": null, "cuad_type": "WHOLESALE MARKETING AGREEMENT", "chars": 30127, "n_spans": 14}
+{"id": "CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement", "split": "train", "clm_type": null, "cuad_type": "INTELLECTUAL PROPERTY AGREEMENT, d", "chars": 62170, "n_spans": 40}
+{"id": "Cerus Corporation - FIRST AMEND TO SUPPLY AND MANUFACTURING AGREEMENT", "split": "train", "clm_type": "supplier", "cuad_type": "FIRST AMENDMENT TO SUPPLY AND MANUFACTURING AGREEMENT", "chars": 11420, "n_spans": 7}
+{"id": "ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement", "split": "test", "clm_type": "license", "cuad_type": "DOMAIN NAME AND CONTENT LICENSE AGREEMENT", "chars": 49191, "n_spans": 24}
+{"id": "ClickstreamCorp_20200330_1-A_EX1A-6 MAT CTRCT_12089935_EX1A-6 MAT CTRCT_Development Agreement", "split": "train", "clm_type": null, "cuad_type": "APPLICATION DEVELOPMENT AGREEMENT", "chars": 34191, "n_spans": 24}
+{"id": "CnsPharmaceuticalsInc_20200326_8-K_EX-10.1_12079626_EX-10.1_Development Agreement", "split": "train", "clm_type": null, "cuad_type": "Development Agreement", "chars": 20791, "n_spans": 14}
+{"id": "CoherusBiosciencesInc_20200227_10-K_EX-10.29_12021376_EX-10.29_Development Agreement", "split": "dev", "clm_type": "license", "cuad_type": "LICENSE AND DEVELOPMENT AGREEMENT", "chars": 146058, "n_spans": 56}
+{"id": "Columbia Laboratories, (Bermuda) Ltd. - AMEND NO. 2 TO MANUFACTURING AND SUPPLY AGREEMENT", "split": "dev", "clm_type": "supplier", "cuad_type": "AMENDMENT NO. 2 TO MANUFACTURING AND SUPPLY AGREEMENT", "chars": 45846, "n_spans": 21}
+{"id": "ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Development Agreement", "split": "train", "clm_type": null, "cuad_type": "DEVELOPMENT AGREEMENT", "chars": 63217, "n_spans": 33}
+{"id": "CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement", "split": "train", "clm_type": null, "cuad_type": "CHASE AFFILIATE AGREEMENT", "chars": 28804, "n_spans": 13}
+{"id": "CybergyHoldingsInc_20140520_10-Q_EX-10.27_8605784_EX-10.27_Affiliate Agreement", "split": "train", "clm_type": null, "cuad_type": "MARKETING AFFILIATE AGREEMENT", "chars": 33825, "n_spans": 26}
+{"id": "CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement", "split": "test", "clm_type": "license", "cuad_type": "COMMERCIALIZATION AND LICENSE AGREEMENT", "chars": 159488, "n_spans": 52}
+{"id": "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT", "split": "train", "clm_type": "vendor", "cuad_type": "RESELLER AGREEMENT", "chars": 75389, "n_spans": 43}
+{"id": "DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 12555, "n_spans": 13}
+{"id": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "OUTSOURCING AGREEMENT", "chars": 8599, "n_spans": 13}
+{"id": "DRIVENDELIVERIES,INC_05_22_2020-EX-10.4-CONSULTING AGREEMENT", "split": "train", "clm_type": "consulting", "cuad_type": "Consulting Agreement", "chars": 27899, "n_spans": 24}
+{"id": "DRKOOPCOMINC_04_21_1999-EX-10.28-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 39177, "n_spans": 18}
+{"id": "DUOSTECHNOLOGIESGROUP,INC_04_21_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "Strategic Alliance Agreement", "chars": 46298, "n_spans": 38}
+{"id": "DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT", "split": "test", "clm_type": "service", "cuad_type": "MARKETING AND TRANSPORTATION SERVICES AGREEMENT", "chars": 49218, "n_spans": 33}
+{"id": "DYNTEKINC_07_30_1999-EX-10-ONLINE HOSTING AGREEMENT", "split": "train", "clm_type": "software", "cuad_type": "Online Hosting Agreement", "chars": 25214, "n_spans": 20}
+{"id": "DataCallTechnologies_20060918_SB-2A_EX-10.9_944510_EX-10.9_Content License Agreement", "split": "train", "clm_type": "license", "cuad_type": "CONTENT LICENSING AGREEMENT", "chars": 14171, "n_spans": 22}
+{"id": "DeltathreeInc_19991102_S-1A_EX-10.19_6227850_EX-10.19_Co-Branding Agreement_ Service Agreement", "split": "test", "clm_type": "partnership", "cuad_type": "CO-BRANDING AND SERVICES AGREEMENT", "chars": 28825, "n_spans": 17}
+{"id": "DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement", "split": "dev", "clm_type": null, "cuad_type": "NETWORK AFFILIATE AGREEMENT", "chars": 109014, "n_spans": 63}
+{"id": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement", "split": "train", "clm_type": null, "cuad_type": "CO-PROMOTION AGREEMENT", "chars": 175580, "n_spans": 51}
+{"id": "ELANDIAINTERNATIONALINC_04_25_2007-EX-10.21-Outsourcing Agreement", "split": "train", "clm_type": "service", "cuad_type": "Network Management Outsourcing Agreement", "chars": 82889, "n_spans": 25}
+{"id": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement", "split": "train", "clm_type": null, "cuad_type": "", "chars": 47889, "n_spans": 30}
+{"id": "ELFBEAUTY,INC_07_02_2020-EX-10.1-COOPERATION AGREEMENT", "split": "test", "clm_type": "partnership", "cuad_type": "Cooperation Agreement (", "chars": 45484, "n_spans": 17}
+{"id": "EMERALDHEALTHTHERAPEUTICSINC_06_10_2020-EX-4.5-CONSULTING AGREEMENT - DR. GAETANO MORELLO N.D. INC.", "split": "dev", "clm_type": "consulting", "cuad_type": "CONSULTING AGREEMENT", "chars": 20637, "n_spans": 13}
+{"id": "ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "STRATEGIC ALLIANCE AGREEMENT", "chars": 81926, "n_spans": 67}
+{"id": "ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT", "split": "dev", "clm_type": null, "cuad_type": "Transportation Agreement", "chars": 60982, "n_spans": 23}
+{"id": "ENTERPRISEPRODUCTSPARTNERSLP_07_08_1998-EX-10.3-TRANSPORTATION CONTRACT", "split": "train", "clm_type": null, "cuad_type": "TRANSPORTATION CONTRACT", "chars": 74915, "n_spans": 36}
+{"id": "ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT", "split": "train", "clm_type": "vendor", "cuad_type": "DISTRIBUTOR AGREEMENT", "chars": 44702, "n_spans": 38}
+{"id": "ENTRUSTINC_07_24_1998-EX-10.5-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "STRATEGIC ALLIANCE AGREEMENT", "chars": 45879, "n_spans": 39}
+{"id": "ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT", "split": "train", "clm_type": "vendor", "cuad_type": "DISTRIBUTOR AGREEMENT", "chars": 25647, "n_spans": 25}
+{"id": "EUROPEANMICROHOLDINGSINC_03_06_1998-EX-10.6-DISTRIBUTOR AGREEMENT", "split": "train", "clm_type": "vendor", "cuad_type": "DISTRIBUTOR AGREEMENT", "chars": 56952, "n_spans": 38}
+{"id": "EbixInc_20010515_10-Q_EX-10.3_4049767_EX-10.3_Co-Branding Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "CO-BRANDING AGREEMENT", "chars": 42972, "n_spans": 28}
+{"id": "EcoScienceSolutionsInc_20171117_8-K_EX-10.1_10956472_EX-10.1_Endorsement Agreement", "split": "train", "clm_type": null, "cuad_type": "ENDORSEMENT AGREEMENT", "chars": 18104, "n_spans": 17}
+{"id": "EcoScienceSolutionsInc_20180406_8-K_EX-10.1_11135398_EX-10.1_Sponsorship Agreement", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 8052, "n_spans": 11}
+{"id": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "CO-BRANDING AGREEMENT", "chars": 64192, "n_spans": 48}
+{"id": "EhaveInc_20190515_20-F_EX-4.44_11678816_EX-4.44_License Agreement_ Reseller Agreement", "split": "train", "clm_type": "vendor", "cuad_type": "LICENSE AND RESELLER AGREEMENT", "chars": 87070, "n_spans": 62}
+{"id": "ElPolloLocoHoldingsInc_20200306_10-K_EX-10.16_12041700_EX-10.16_Development Agreement", "split": "train", "clm_type": null, "cuad_type": "FRANCHISE DEVELOPMENT AGREEMENT (Non-exclusive/Exclusive)", "chars": 60618, "n_spans": 33}
+{"id": "EmbarkComInc_19991008_S-1A_EX-10.10_6487661_EX-10.10_Co-Branding Agreement", "split": "test", "clm_type": "partnership", "cuad_type": "CO-BRANDING AGREEMENT", "chars": 35136, "n_spans": 22}
+{"id": "EmeraldHealthBioceuticalsInc_20200218_1-A_EX1A-6 MAT CTRCT_11987205_EX1A-6 MAT CTRCT_Development Agreement", "split": "train", "clm_type": "consulting", "cuad_type": "Consulting and Product Development Agreement", "chars": 16459, "n_spans": 20}
+{"id": "EmmisCommunicationsCorp_20191125_8-K_EX-10.6_11906433_EX-10.6_Marketing Agreement", "split": "dev", "clm_type": null, "cuad_type": "LOCAL PROGRAMMING AND MARKETING AGREEMENT (WQHT HD2)", "chars": 17300, "n_spans": 11}
+{"id": "EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement", "split": "train", "clm_type": "license", "cuad_type": "EXCLUSIVE LICENSE AND PRODUCT DEVELOPMENT AGREEMENT", "chars": 65651, "n_spans": 27}
+{"id": "EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement", "split": "train", "clm_type": "license", "cuad_type": "VIDEO-ON-DEMAND CONTENT LICENSE AGREEMENT", "chars": 30050, "n_spans": 30}
+{"id": "ExactSciencesCorp_20180822_8-K_EX-10.1_11331629_EX-10.1_Promotion Agreement", "split": "test", "clm_type": null, "cuad_type": "COLOGUARD® PROMOTION AGREEMENT", "chars": 159187, "n_spans": 43}
+{"id": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "SERVICES AGREEMENT", "chars": 11043, "n_spans": 13}
+{"id": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_AMENDMENT", "split": "train", "clm_type": "service", "cuad_type": "AMENDMENT TO SERVICES AGREEMENT", "chars": 3860, "n_spans": 8}
+{"id": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_POWEROF", "split": "test", "clm_type": null, "cuad_type": "LIMITED POWER OF ATTORNEY", "chars": 14384, "n_spans": 9}
+{"id": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_SECONDAMENDMENT", "split": "test", "clm_type": "service", "cuad_type": "SECOND AMENDMENT TO SERVICES AGREEMENT", "chars": 5466, "n_spans": 8}
+{"id": "FIBROGENINC_10_01_2014-EX-10.11-COLLABORATION AGREEMENT", "split": "dev", "clm_type": "partnership", "cuad_type": "COLLABORATION AGREEMENT (“A", "chars": 155655, "n_spans": 51}
+{"id": "FIDELITYNATIONALINFORMATIONSERVICES,INC_08_05_2009-EX-10.3-INTELLECTUAL PROPERTY AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "INTELLECTUAL PROPERTY AGREEMENT", "chars": 155463, "n_spans": 70}
+{"id": "FLOTEKINDUSTRIESINCCN_05_09_2019-EX-10.1-SUPPLY AGREEMENT", "split": "dev", "clm_type": "supplier", "cuad_type": "SUPPLY AGREEMENT", "chars": 19355, "n_spans": 19}
+{"id": "FOUNDATIONMEDICINE,INC_02_02_2015-EX-10.2-Collaboration Agreement", "split": "dev", "clm_type": "partnership", "cuad_type": "Collaboration Agreement", "chars": 172142, "n_spans": 75}
+{"id": "FTENETWORKS,INC_02_18_2016-EX-99.4-STRATEGIC ALLIANCE AGREEMENT", "split": "dev", "clm_type": "partnership", "cuad_type": "STRATEGIC ALLIANCE AGREEMENT", "chars": 37829, "n_spans": 33}
+{"id": "FUSIONPHARMACEUTICALSINC_06_05_2020-EX-10.17-Supply Agreement - FUSION", "split": "dev", "clm_type": "supplier", "cuad_type": "SUPPLY AGREEMENT", "chars": 40597, "n_spans": 29}
+{"id": "FerroglobePlc_20150624_F-4A_EX-10.20_9154746_EX-10.20_Outsourcing Agreement", "split": "train", "clm_type": "service", "cuad_type": "OUTSOURCING AGREEMENT", "chars": 30309, "n_spans": 13}
+{"id": "Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement", "split": "train", "clm_type": "software", "cuad_type": "Website Design, Development and Hosting Agreement", "chars": 6341, "n_spans": 10}
+{"id": "FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement", "split": "train", "clm_type": null, "cuad_type": "Corporate Sponsorship Agreement", "chars": 26753, "n_spans": 23}
+{"id": "FuelcellEnergyInc_20191106_8-K_EX-10.1_11868007_EX-10.1_Development Agreement", "split": "train", "clm_type": null, "cuad_type": "JOINT DEVELOPMENT AGREEMENT", "chars": 105662, "n_spans": 60}
+{"id": "FulucaiProductionsLtd_20131223_10-Q_EX-10.9_8368347_EX-10.9_Content License Agreement", "split": "train", "clm_type": "license", "cuad_type": "CONTENT DISTRIBUTION AND LICENSE AGREEMENT", "chars": 18562, "n_spans": 28}
+{"id": "FuseMedicalInc_20190321_10-K_EX-10.43_11575454_EX-10.43_Distributor Agreement", "split": "train", "clm_type": "vendor", "cuad_type": "Distributorship agreement", "chars": 32502, "n_spans": 21}
+{"id": "GAINSCOINC_01_21_2010-EX-10.41-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 15696, "n_spans": 26}
+{"id": "GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT", "split": "train", "clm_type": "software", "cuad_type": "WEB HOSTING AGREEMENT", "chars": 1660, "n_spans": 5}
+{"id": "GALERATHERAPEUTICS,INC_02_14_2020-EX-99.A-JOINT FILING AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT FILING AGREEMENT", "chars": 3892, "n_spans": 14}
+{"id": "GIGGLESN_HUGS,INC_06_23_2016-EX-10.2-STRATEGIC ALLIANCE AGREEMENT", "split": "test", "clm_type": "partnership", "cuad_type": "Strategic Alliance Agreement", "chars": 22359, "n_spans": 19}
+{"id": "GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT", "split": "train", "clm_type": "consulting", "cuad_type": "CONSULTING AGREEMENT", "chars": 20805, "n_spans": 12}
+{"id": "GOCALLINC_03_30_2000-EX-10.7-Promotion Agreement", "split": "train", "clm_type": null, "cuad_type": "Promotion Agreement", "chars": 22348, "n_spans": 18}
+{"id": "GOLDRESOURCECORP_12_11_2008-EX-10.1-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "STRATEGIC ALLIANCE AGREEMENT", "chars": 55434, "n_spans": 36}
+{"id": "GOOSEHEADINSURANCE,INC_04_02_2018-EX-10.6-Franchise Agreement", "split": "train", "clm_type": null, "cuad_type": "FRANCHISE AGREEMENT", "chars": 300768, "n_spans": 97}
+{"id": "GRANTIERRAENERGYINC_05_07_2012-EX-10.6-TRANSPORTATION CONTRACT", "split": "dev", "clm_type": null, "cuad_type": "TRANSPORTATION CONTRACT  GENERAL CONDITIONS", "chars": 229670, "n_spans": 33}
+{"id": "GRIDIRONBIONUTRIENTS,INC_02_05_2020-EX-10.3-SUPPLY AGREEMENT", "split": "test", "clm_type": "supplier", "cuad_type": "SUPPLY AGREEMENT", "chars": 5713, "n_spans": 10}
+{"id": "GSITECHNOLOGYINC_11_16_2009-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT between SONY ELECTRONICS INC. and GSI TECHNOLOGY, INC.", "split": "test", "clm_type": null, "cuad_type": "Intellectual Property Agreement", "chars": 37337, "n_spans": 24}
+{"id": "GSVINC_05_15_1998-EX-10-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 50835, "n_spans": 22}
+{"id": "GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT", "split": "dev", "clm_type": null, "cuad_type": "AFFILIATE AGREEMENT", "chars": 27015, "n_spans": 9}
+{"id": "GWG HOLDINGS, INC. - ORDERLY MARKETING AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "ORDERLY MARKETING AGREEMENT", "chars": 25450, "n_spans": 12}
+{"id": "GarrettMotionInc_20181001_8-K_EX-2.4_11364532_EX-2.4_Intellectual Property Agreement", "split": "dev", "clm_type": null, "cuad_type": "INTELLECTUAL PROPERTY AGREEMENT, d", "chars": 56509, "n_spans": 33}
+{"id": "GentechHoldingsInc_20190808_1-A_EX1A-6 MAT CTRCT_11776814_EX1A-6 MAT CTRCT_Distributor Agreement", "split": "test", "clm_type": "vendor", "cuad_type": "DISTRIBUTOR AGREEMENT", "chars": 26733, "n_spans": 24}
+{"id": "GlobalTechnologiesGroupInc_20050928_10KSB_EX-10.9_4148808_EX-10.9_Content License Agreement", "split": "train", "clm_type": "license", "cuad_type": "CONTENT LICENSE AGREEMENT", "chars": 39596, "n_spans": 18}
+{"id": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement1", "split": "test", "clm_type": "license", "cuad_type": "WIRELESS CONTENT LICENSE AGREEMENT", "chars": 112794, "n_spans": 68}
+{"id": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement2", "split": "train", "clm_type": "license", "cuad_type": "AMENDMENT NO. 1\n\nWireless Content License Agreement Number 12965", "chars": 11954, "n_spans": 25}
+{"id": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement3", "split": "train", "clm_type": "license", "cuad_type": "AMENDMENT NO. 2\n\nWireless Content License Agreement Number 12965", "chars": 3422, "n_spans": 10}
+{"id": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement4", "split": "dev", "clm_type": "license", "cuad_type": "AMENDMENT NO. 3\n\nWireless Content License Agreement Number 12965", "chars": 1902, "n_spans": 8}
+{"id": "GopageCorp_20140221_10-K_EX-10.1_8432966_EX-10.1_Content License Agreement", "split": "dev", "clm_type": "license", "cuad_type": "WEBSITE CONTENT LICENSE AGREEMENT", "chars": 39622, "n_spans": 25}
+{"id": "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.6_11951677_EX-10.6_License Agreement", "split": "train", "clm_type": "license", "cuad_type": "MEDIA LICENSE AGREEMENT", "chars": 45234, "n_spans": 45}
+{"id": "GpaqAcquisitionHoldingsInc_20200123_S-4A_EX-10.8_11951679_EX-10.8_Service Agreement", "split": "train", "clm_type": "service", "cuad_type": "SPONSORSHIP AND SERVICES AGREEMENT", "chars": 55075, "n_spans": 28}
+{"id": "GridironBionutrientsInc_20171206_8-K_EX-10.1_10972555_EX-10.1_Endorsement Agreement", "split": "train", "clm_type": null, "cuad_type": "ENDORSEMENT AGREEMENT", "chars": 29208, "n_spans": 29}
+{"id": "GridironBionutrientsInc_20171206_8-K_EX-10.2_10972556_EX-10.2_Endorsement Agreement", "split": "train", "clm_type": null, "cuad_type": "ENDORSEMENT AGREEMENT ADDENDUM I", "chars": 3456, "n_spans": 12}
+{"id": "HALITRON,INC_03_01_2005-EX-10.15-SPONSORSHIP AND DEVELOPMENT AGREEMENT", "split": "test", "clm_type": null, "cuad_type": "SPONSORSHIP AND DEVELOPMENT AGREEMENT", "chars": 30102, "n_spans": 32}
+{"id": "HC2HOLDINGS,INC_05_14_2020-EX-10.1-COOPERATION AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "Cooperation Agreement", "chars": 54866, "n_spans": 16}
+{"id": "HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1)", "split": "dev", "clm_type": "software", "cuad_type": "ELECTRONIC JOURNAL SOFT WARE DEVELOPMENT,                         HOSTING AND MANAGEMENT AGREEMENT", "chars": 148691, "n_spans": 51}
+{"id": "HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT - Escrow Agreement", "split": "train", "clm_type": null, "cuad_type": "ESCROW AGREEMENT", "chars": 35612, "n_spans": 15}
+{"id": "HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement", "split": "train", "clm_type": "supplier", "cuad_type": "Sales, Marketing, Distribution, and Supply Agreement", "chars": 73685, "n_spans": 43}
+{"id": "HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "INTELLECTUAL PROPERTY AGREEMENT", "chars": 30968, "n_spans": 30}
+{"id": "HOLIDAYRVSUPERSTORESINC_04_15_2002-EX-10.13-ENDORSEMENT AGREEMENT", "split": "dev", "clm_type": null, "cuad_type": "ENDORSEMENT AGREEMENT", "chars": 14157, "n_spans": 17}
+{"id": "HOSPITALITYINVESTORSTRUST,INC_04_07_2014-EX-10.26-FRANCHISE AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "FRANCHISE AGREEMENT", "chars": 146992, "n_spans": 49}
+{"id": "HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT", "split": "test", "clm_type": "partnership", "cuad_type": "COOPERATION AGREEMENT", "chars": 20008, "n_spans": 14}
+{"id": "HUBEIMINKANGPHARMACEUTICALLTD_09_19_2006-EX-10.1-OUTSOURCING AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "PHOTO RETOUCHING OUTSOURCING AGREEMENT", "chars": 11322, "n_spans": 13}
+{"id": "HYDRONTECHNOLOGIESINC_03_31_1997-EX-10.47-SPONSORSHIP AGREEMENT", "split": "dev", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 28932, "n_spans": 14}
+{"id": "HYPERIONSOFTWARECORP_09_28_1994-EX-10.47-EXCLUSIVE DISTRIBUTOR AGREEMENT", "split": "train", "clm_type": "vendor", "cuad_type": "EXCLUSIVE DISTRIBUTOR AGREEMENT", "chars": 37682, "n_spans": 30}
+{"id": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement", "split": "dev", "clm_type": null, "cuad_type": "DEVELOPMENT AND OPTION AGREEMENT", "chars": 249551, "n_spans": 70}
+{"id": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement", "split": "test", "clm_type": "vendor", "cuad_type": "WALABOT-HOME RESELLER AGREEMENT", "chars": 22288, "n_spans": 22}
+{"id": "HealthcentralCom_19991108_S-1A_EX-10.27_6623292_EX-10.27_Co-Branding Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "CO-BRANDING CONTENT AGREEMENT", "chars": 45042, "n_spans": 34}
+{"id": "HerImports_20161018_8-KA_EX-10.14_9765707_EX-10.14_Maintenance Agreement", "split": "train", "clm_type": "software", "cuad_type": "SOFTWARE MAINTENANCE AGREEMENT", "chars": 10217, "n_spans": 8}
+{"id": "HertzGroupRealtyTrustInc_20190920_S-11A_EX-10.8_11816941_EX-10.8_Trademark License Agreement", "split": "dev", "clm_type": "license", "cuad_type": "FORM OF TRADEMARK LICENSE AGREEMENT", "chars": 14313, "n_spans": 15}
+{"id": "HfEnterprisesInc_20191223_S-1_EX-10.22_11931299_EX-10.22_Development Agreement", "split": "train", "clm_type": null, "cuad_type": "OUTSOURCE TECHNOLOGY DEVELOPMENT AGREEMENT", "chars": 19435, "n_spans": 23}
+{"id": "ICORECONNECTINC_10_13_2010-EX-7.1-Strategic Alliance Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "Strategic Alliance Agreement", "chars": 25246, "n_spans": 21}
+{"id": "IDREAMSKYTECHNOLOGYLTD_07_03_2014-EX-10.39-Cooperation Agreement on Mobile Game Business", "split": "train", "clm_type": "partnership", "cuad_type": "Cooperation Agreement", "chars": 76425, "n_spans": 26}
+{"id": "IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "Joint Venture Agreement", "chars": 70625, "n_spans": 28}
+{"id": "IMAGEWARESYSTEMSINC_12_20_1999-EX-10.22-MAINTENANCE AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "MAINTENANCE AGREEMENT", "chars": 21778, "n_spans": 16}
+{"id": "IMMUNOMEDICSINC_08_07_2019-EX-10.1-PROMOTION AGREEMENT", "split": "dev", "clm_type": null, "cuad_type": "PROMOTION AGREEMENT", "chars": 154812, "n_spans": 36}
+{"id": "IMPCOTECHNOLOGIESINC_04_15_2003-EX-10.65-JOINT VENTURE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT VENTURE AGREEMENT", "chars": 63439, "n_spans": 22}
+{"id": "INGEVITYCORP_05_16_2016-EX-10.5-INTELLECTUAL PROPERTY AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "INTELLECTUAL PROPERTY AGREEMENT", "chars": 63376, "n_spans": 41}
+{"id": "INKTOMICORP_06_08_1998-EX-10.14-SOFTWARE HOSTING AGREEMENT", "split": "train", "clm_type": "software", "cuad_type": "Software Hosting Agreement", "chars": 70664, "n_spans": 29}
+{"id": "INNOVIVA,INC_08_07_2014-EX-10.1-COLLABORATION AGREEMENT", "split": "dev", "clm_type": "partnership", "cuad_type": "COLLABORATION AGREEMENT (“", "chars": 191775, "n_spans": 52}
+{"id": "INTELLIGENTHIGHWAYSOLUTIONS,INC_01_18_2018-EX-10.1-Strategic Alliance Agreement", "split": "dev", "clm_type": "partnership", "cuad_type": "Strategic Alliance Agreement", "chars": 8288, "n_spans": 14}
+{"id": "INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "FRANCHISE AGREEMENT", "chars": 116873, "n_spans": 65}
+{"id": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT", "split": "dev", "clm_type": "supplier", "cuad_type": "SUPPLY AGREEMENT", "chars": 37970, "n_spans": 18}
+{"id": "INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "Strategic Alliance Agreement", "chars": 52967, "n_spans": 35}
+{"id": "IOVANCEBIOTHERAPEUTICS,INC_08_03_2017-EX-10.1-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "STRATEGIC ALLIANCE AGREEMENT", "chars": 69147, "n_spans": 27}
+{"id": "IPAYMENT,INC_05_14_2007-EX-10.1-SPONSORSHIP AGREEMENT", "split": "dev", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 96662, "n_spans": 34}
+{"id": "IVILLAGEINC_03_17_1999-EX-10.16-SPONSORSHIP AGREEMENT", "split": "test", "clm_type": null, "cuad_type": "Sponsorship Agreement", "chars": 23723, "n_spans": 26}
+{"id": "IbioInc_20200313_8-K_EX-10.1_12052678_EX-10.1_Development Agreement", "split": "train", "clm_type": null, "cuad_type": "MASTER JOINT DEVELOPMENT AGREEMENT", "chars": 30544, "n_spans": 18}
+{"id": "IdeanomicsInc_20151124_8-K_EX-10.2_9354744_EX-10.2_Content License Agreement", "split": "train", "clm_type": "license", "cuad_type": "FORM OF CONTENT LICENSE AGREEMENT", "chars": 35189, "n_spans": 24}
+{"id": "IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement", "split": "train", "clm_type": "license", "cuad_type": "CONTENT LICENSE AGREEMENT", "chars": 40866, "n_spans": 28}
+{"id": "ImineCorp_20180725_S-1_EX-10.5_11275970_EX-10.5_Distributor Agreement", "split": "train", "clm_type": "vendor", "cuad_type": "NON-EXCLUSIVE DISTRIBUTOR AGREEMENT", "chars": 34461, "n_spans": 23}
+{"id": "ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement", "split": "train", "clm_type": "service", "cuad_type": "Outsourcing Contract on Development of Miaoli Royal Resort Hotel", "chars": 12260, "n_spans": 7}
+{"id": "ImpresseCorp_20000322_S-1A_EX-10.11_5199234_EX-10.11_Co-Branding Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "CO-BRANDING AGREEMENT", "chars": 47639, "n_spans": 32}
+{"id": "InmodeLtd_20190729_F-1A_EX-10.9_11743243_EX-10.9_Manufacturing Agreement", "split": "train", "clm_type": "supplier", "cuad_type": "TURN - KEY MANUFACTURING AGREEMENT", "chars": 39588, "n_spans": 23}
+{"id": "InnerscopeHearingTechnologiesInc_20181109_8-K_EX-10.6_11419704_EX-10.6_Distributor Agreement", "split": "train", "clm_type": "vendor", "cuad_type": "EXCLUSIVE DISTRIBUTOR AGREEMENT", "chars": 22396, "n_spans": 27}
+{"id": "IntegrityFunds_20200121_485BPOS_EX-99.E UNDR CONTR_11948727_EX-99.E UNDR CONTR_Service Agreement", "split": "train", "clm_type": "service", "cuad_type": "DISTRIBUTION AND SERVICES AGREEMENT", "chars": 23845, "n_spans": 12}
+{"id": "IntegrityMediaInc_20010329_10-K405_EX-10.17_2373875_EX-10.17_Co-Branding Agreement", "split": "test", "clm_type": "partnership", "cuad_type": "PRODUCT DEVELOPMENT AND CO-BRANDING AGREEMENT", "chars": 29253, "n_spans": 30}
+{"id": "InvendaCorp_20000828_S-1A_EX-10.2_2588206_EX-10.2_Co-Branding Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "CO-BRANDING AGREEMENT", "chars": 114759, "n_spans": 63}
+{"id": "IpassInc_20181203_8-K_EX-99.1_11445874_EX-99.1_Reseller Agreement", "split": "dev", "clm_type": "vendor", "cuad_type": "CHANNEL PARTNER RESELLER AGREEMENT", "chars": 73860, "n_spans": 30}
+{"id": "JINGWEIINTERNATIONALLTD_10_04_2007-EX-10.7-INTELLECTUAL PROPERTY AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "Intellectual Property Agreement", "chars": 15298, "n_spans": 18}
+{"id": "JOINTCORP_09_19_2014-EX-10.15-FRANCHISE AGREEMENT", "split": "train", "clm_type": "lease", "cuad_type": "Franchise Agreement\n\nAddendum to Lease Agreement", "chars": 167259, "n_spans": 86}
+{"id": "KALLOINC_11_03_2011-EX-10.1-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "", "chars": 75458, "n_spans": 34}
+{"id": "KENTUCKYUTILITIESCO_03_25_2003-EX-10.65-TRANSPORTATION AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "GAS TRANSPORTATION AGREEMENT", "chars": 16901, "n_spans": 15}
+{"id": "KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "PROMOTION AGREEMENT", "chars": 173240, "n_spans": 64}
+{"id": "KIROMICBIOPHARMA,INC_04_08_2020-EX-10.28-JOINT VENTURE AGREEMENT", "split": "test", "clm_type": "partnership", "cuad_type": "JOINT VENTURE AGREEMENT", "chars": 36610, "n_spans": 25}
+{"id": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT", "split": "train", "clm_type": "consulting", "cuad_type": "CONSULTING AGREEMENT", "chars": 18403, "n_spans": 24}
+{"id": "KNOWLABS,INC_08_15_2005-EX-10-INTELLECTUAL PROPERTY AGREEMENT", "split": "test", "clm_type": null, "cuad_type": "INTELLECTUAL PROPERTY AGREEMENT", "chars": 14792, "n_spans": 16}
+{"id": "KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part1", "split": "train", "clm_type": "msa", "cuad_type": "Master Services Agreement", "chars": 26108, "n_spans": 20}
+{"id": "KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part2", "split": "train", "clm_type": null, "cuad_type": "EXHIBIT ‘B’", "chars": 7600, "n_spans": 13}
+{"id": "KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement", "split": "train", "clm_type": "supplier", "cuad_type": "PRODUCT MANUFACTURING AGREEMENT", "chars": 57436, "n_spans": 36}
+{"id": "LECLANCHÉ S.A. - JOINT DEVELOPMENT AND MARKETING AGREEMENT", "split": "test", "clm_type": null, "cuad_type": "JOINT DEVELOPMENT AND MARKETING AGREEMENT", "chars": 20380, "n_spans": 19}
+{"id": "LEGACYTECHNOLOGYHOLDINGS,INC_12_09_2005-EX-10.2-DISTRIBUTOR AGREEMENT", "split": "train", "clm_type": "vendor", "cuad_type": "EXCLUSIVE   DISTRIBUTOR  AGREEMENT", "chars": 15113, "n_spans": 23}
+{"id": "LEJUHOLDINGSLTD_03_12_2014-EX-10.34-INTERNET CHANNEL COOPERATION AGREEMENT", "split": "dev", "clm_type": "partnership", "cuad_type": "INTERNET CHANNEL COOPERATION AGREEMENT", "chars": 37031, "n_spans": 20}
+{"id": "LIGHTBRIDGECORP_11_23_2015-EX-10.26-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "STRATEGIC' ALLIANCE AGREEMENT (", "chars": 19386, "n_spans": 11}
+{"id": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT", "split": "test", "clm_type": "vendor", "cuad_type": "DISTRIBUTOR  AGREEMENT", "chars": 54290, "n_spans": 46}
+{"id": "LOGANSROADHOUSEINC_03_27_1998-EX-10.17-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 19171, "n_spans": 19}
+{"id": "LOOKSMARTLTD_07_20_2012-EX-99.(D)(I)-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 25922, "n_spans": 14}
+{"id": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "Distribution Agreement", "chars": 117478, "n_spans": 30}
+{"id": "LUCIDINC_04_15_2011-EX-10.9-DISTRIBUTOR AGREEMENT", "split": "train", "clm_type": "vendor", "cuad_type": "Distributor Agreement", "chars": 15540, "n_spans": 20}
+{"id": "LeadersonlineInc_20000427_S-1A_EX-10.8_4991089_EX-10.8_Co-Branding Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "CO-BRANDING AGREEMENT", "chars": 55296, "n_spans": 44}
+{"id": "LegacyEducationAllianceInc_20141110_8-K_EX-10.9_8828866_EX-10.9_Endorsement Agreement", "split": "test", "clm_type": null, "cuad_type": "TALENT ENDORSEMENT AGREEMENT", "chars": 19913, "n_spans": 19}
+{"id": "LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement", "split": "train", "clm_type": null, "cuad_type": "REAL ESTATE EDUCATION TRAINING PROGRAM DEVELOPMENT AGREEMENT", "chars": 46255, "n_spans": 49}
+{"id": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement1", "split": "train", "clm_type": "license", "cuad_type": "DOMAIN NAME AND CONTENT LICENSE AGREEMENT", "chars": 46696, "n_spans": 22}
+{"id": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement2", "split": "dev", "clm_type": null, "cuad_type": "MUTUAL TERMINATION AGREEMENT", "chars": 2180, "n_spans": 7}
+{"id": "LifewayFoodsInc_20160316_10-K_EX-10.24_9489766_EX-10.24_Endorsement Agreement", "split": "train", "clm_type": null, "cuad_type": "ENDORSEMENT AGREEMENT", "chars": 10996, "n_spans": 16}
+{"id": "LinkPlusCorp_20050802_8-K_EX-10_3240252_EX-10_Affiliate Agreement", "split": "train", "clm_type": null, "cuad_type": "AFFILIATE AGREEMENT", "chars": 25619, "n_spans": 32}
+{"id": "LiquidmetalTechnologiesInc_20200205_8-K_EX-10.1_11968198_EX-10.1_Development Agreement", "split": "dev", "clm_type": null, "cuad_type": "BUSINESS DEVELOPMENT AGREEMENT", "chars": 83972, "n_spans": 56}
+{"id": "LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Supply Agreement", "split": "train", "clm_type": "supplier", "cuad_type": "SUPPLY CONTRACT", "chars": 11475, "n_spans": 7}
+{"id": "Loop Industries, Inc. - Marketing Agreement", "split": "train", "clm_type": null, "cuad_type": "Marketing Agreement", "chars": 34740, "n_spans": 19}
+{"id": "MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "Collaboration Agreement", "chars": 163199, "n_spans": 51}
+{"id": "MACY_S,INC_05_11_2020-EX-99.4-JOINT FILING AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "", "chars": 1397, "n_spans": 5}
+{"id": "MANAKOASERVICESCORP_11_21_2007-EX-7.5-STRATEGIC ALLIANCE AGREEMENT", "split": "dev", "clm_type": "partnership", "cuad_type": "Strategic Alliance Agreement", "chars": 14879, "n_spans": 14}
+{"id": "MANUFACTURERSSERVICESLTD_06_05_2000-EX-10.14-OUTSOURCING AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "Outsourcing Base Agreement", "chars": 338211, "n_spans": 65}
+{"id": "MARSHALLHOLDINGSINTERNATIONAL,INC_04_14_2004-EX-10.15-ENDORSEMENT AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "ENDORSEMENT AGREEMENT", "chars": 12962, "n_spans": 16}
+{"id": "MARTINMIDSTREAMPARTNERSLP_01_23_2004-EX-10.3-TRANSPORTATION SERVICES AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "MARINE TRANSPORTATION AGREEMENT", "chars": 13995, "n_spans": 17}
+{"id": "MEDALISTDIVERSIFIEDREIT,INC_05_18_2020-EX-10.1-CONSULTING AGREEMENT", "split": "train", "clm_type": "consulting", "cuad_type": "CONSULTING AGREEMENT", "chars": 24315, "n_spans": 34}
+{"id": "MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT", "split": "test", "clm_type": "supplier", "cuad_type": "Supply Agreement", "chars": 49915, "n_spans": 27}
+{"id": "MEETGROUP,INC_06_29_2017-EX-10.1-COOPERATION AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "COOPERATION AGREEMENT", "chars": 59532, "n_spans": 15}
+{"id": "MERCATAINC_03_09_2000-EX-10.21-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 23672, "n_spans": 12}
+{"id": "MERITLIFEINSURANCECO_06_19_2020-EX-10.(XIV)-MASTER SERVICES AGREEMENT", "split": "train", "clm_type": "msa", "cuad_type": "MASTER SERVICES AGREEMENT (", "chars": 22090, "n_spans": 24}
+{"id": "MFAFINANCIAL,INC_07_06_2020-EX-99.D-JOINT FILING AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT FILING AGREEMENT", "chars": 3595, "n_spans": 21}
+{"id": "MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "Promotion Agreement", "chars": 57646, "n_spans": 23}
+{"id": "MJBIOTECH,INC_12_06_2018-EX-99.01-JOINT VENTURE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT VENTURE AGREEMEN", "chars": 23582, "n_spans": 22}
+{"id": "MOELIS_CO_03_24_2014-EX-10.19-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "", "chars": 122054, "n_spans": 51}
+{"id": "MOSSIMOINC_04_14_2000-EX-10.14-ENDORSEMENT AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "ENDORSEMENT AGREEMENT", "chars": 24307, "n_spans": 28}
+{"id": "MOVADOGROUPINC_04_30_2003-EX-10.28-ENDORSEMENT AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "ENDORSEMENT AGREEMENT", "chars": 17627, "n_spans": 9}
+{"id": "MPLXLP_06_17_2015-EX-10.1-TRANSPORTATION SERVICES AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "TRANSPORTATION SERVICES AGREEMENT", "chars": 57631, "n_spans": 30}
+{"id": "MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "FRANCHISE AGREEMENT", "chars": 249359, "n_spans": 78}
+{"id": "MSCIINC_02_28_2008-EX-10.10-", "split": "dev", "clm_type": null, "cuad_type": "Intellectual Property Agreement", "chars": 11770, "n_spans": 18}
+{"id": "MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum", "split": "dev", "clm_type": "vendor", "cuad_type": "RESELLER AGREEMENT", "chars": 32744, "n_spans": 18}
+{"id": "Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement", "split": "train", "clm_type": "supplier", "cuad_type": "Master Development and Manufacturing Agreement", "chars": 73598, "n_spans": 33}
+{"id": "MetLife, Inc. - Remarketing Agreement", "split": "train", "clm_type": null, "cuad_type": "Remarketing Agreement", "chars": 111249, "n_spans": 16}
+{"id": "Microgenics Corporation - Collaborative Development and Commercialization Agreement", "split": "train", "clm_type": null, "cuad_type": "Collaborative Development and Commercialization Agreement", "chars": 190261, "n_spans": 54}
+{"id": "MidwestEnergyEmissionsCorp_20080604_8-K_EX-10.2_3093976_EX-10.2_Content License Agreement", "split": "train", "clm_type": "license", "cuad_type": "CONTENT LICENSE AGREEMENT", "chars": 33917, "n_spans": 31}
+{"id": "Monsanto Company - SECOND A_R EXCLUSIVE AGENCY AND MARKETING AGREEMENT ", "split": "test", "clm_type": null, "cuad_type": "", "chars": 221382, "n_spans": 95}
+{"id": "MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement", "split": "train", "clm_type": "license", "cuad_type": "TRADEMARK LICENSE AGREEMENT", "chars": 16153, "n_spans": 27}
+{"id": "MphaseTechnologiesInc_20030911_10-K_EX-10.15_1560667_EX-10.15_Co-Branding Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "CO-BRANDING AGREEMENT", "chars": 8321, "n_spans": 14}
+{"id": "MusclepharmCorp_20170208_10-KA_EX-10.38_9893581_EX-10.38_Co-Branding Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "ENDORSEMENT LICENSING AND CO-BRANDING AGREEMENT", "chars": 87795, "n_spans": 72}
+{"id": "N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 49518, "n_spans": 40}
+{"id": "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT", "split": "test", "clm_type": "vendor", "cuad_type": "DISTRIBUTOR AGREEMENT", "chars": 48612, "n_spans": 37}
+{"id": "NATIONALPROCESSINGINC_07_18_1996-EX-10.4-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "Sponsorship Agreement", "chars": 32860, "n_spans": 14}
+{"id": "NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT FILING AGREEMENT", "chars": 1081, "n_spans": 4}
+{"id": "NEOMEDIATECHNOLOGIESINC_12_15_2005-EX-16.1-DISTRIBUTOR AGREEMENT", "split": "train", "clm_type": "vendor", "cuad_type": "DISTRIBUTOR AGREEMENT", "chars": 36275, "n_spans": 29}
+{"id": "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_Amendment", "split": "dev", "clm_type": "vendor", "cuad_type": "FIRST AMENDMENT TO                                                                           DISTRIBUTOR AGREEMENT", "chars": 21994, "n_spans": 32}
+{"id": "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_New", "split": "dev", "clm_type": "vendor", "cuad_type": "DISTRIBUTOR AGREEMENT", "chars": 61463, "n_spans": 40}
+{"id": "NETGEAR,INC_04_21_2003-EX-10.16- AMENDMENT #2 TO THE DISTRIBUTION AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "AMENDMENT #2 TO THE                              DISTRIBUTION AGREEMENT", "chars": 4567, "n_spans": 6}
+{"id": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR", "split": "dev", "clm_type": null, "cuad_type": "", "chars": 8113, "n_spans": 8}
+{"id": "NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT", "split": "train", "clm_type": "vendor", "cuad_type": "DISTRIBUTOR AGREEMENT", "chars": 41501, "n_spans": 45}
+{"id": "NETGROCERINC_07_31_1998-EX-10.15-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 45040, "n_spans": 26}
+{"id": "NETZEEINC_11_14_2002-EX-10.3-MAINTENANCE AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "MAINTENANCE AGREEMENT", "chars": 3474, "n_spans": 9}
+{"id": "NEXSTARFINANCEHOLDINGSINC_03_27_2002-EX-10.26-OUTSOURCING AGREEMENT", "split": "test", "clm_type": "service", "cuad_type": "OUTSOURCING AGREEMENT", "chars": 120459, "n_spans": 25}
+{"id": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT", "split": "train", "clm_type": "supplier", "cuad_type": "MANUFACTURING OUTSOURCING AGREEMENT", "chars": 148163, "n_spans": 29}
+{"id": "NOVOINTEGRATEDSCIENCES,INC_12_23_2019-EX-10.1-JOINT VENTURE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT VENTURE AGREEMENT", "chars": 21955, "n_spans": 19}
+{"id": "NUVEEN - REMARKETING AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "REMARKETING AGREEMENT", "chars": 70631, "n_spans": 17}
+{"id": "NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII_04_10_2020-EX-99.8.KK-SERVICE AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "SERVICE AGREEMENT", "chars": 6840, "n_spans": 12}
+{"id": "NakedBrandGroupInc_20150731_POS AM (on S-1)_EX-10.75_9196027_EX-10.75_Endorsement Agreement", "split": "dev", "clm_type": "partnership", "cuad_type": "COLLABORATION & ENDORSEMENT AGREEMENT", "chars": 48410, "n_spans": 35}
+{"id": "NeoformaInc_19991202_S-1A_EX-10.26_5224521_EX-10.26_Co-Branding Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "CO-BRANDING AGREEMENT", "chars": 98907, "n_spans": 70}
+{"id": "NeuroboPharmaceuticalsInc_20190903_S-4_EX-10.36_11802165_EX-10.36_Manufacturing Agreement_ Supply Agreement", "split": "train", "clm_type": "supplier", "cuad_type": "MANUFACTURING AND SUPPLY AGREEMENT (DA-9801 Licensed Products)", "chars": 20000, "n_spans": 11}
+{"id": "NlsPharmaceuticsLtd_20200228_F-1_EX-10.14_12029046_EX-10.14_Development Agreement", "split": "train", "clm_type": "license", "cuad_type": "License and Development Agreement", "chars": 67932, "n_spans": 29}
+{"id": "NmfSlfIInc_20200115_10-12GA_EX-10.5_11946987_EX-10.5_Trademark License Agreement", "split": "train", "clm_type": "license", "cuad_type": "TRADEMARK LICENSE AGREEMENT", "chars": 17064, "n_spans": 25}
+{"id": "OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement", "split": "train", "clm_type": "service", "cuad_type": "SERVICES AGREEMENT", "chars": 20133, "n_spans": 14}
+{"id": "OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT", "split": "dev", "clm_type": "service", "cuad_type": "ASP and Outsourcing Agreement\n\nOrder Form", "chars": 58860, "n_spans": 47}
+{"id": "OFGBANCORP_03_28_2007-EX-10.23-OUTSOURCING AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "TECHNOLOGY OUTSOURCING AGREEMENT", "chars": 159336, "n_spans": 44}
+{"id": "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT1", "split": "dev", "clm_type": "service", "cuad_type": "AGENCY AGREEMENT", "chars": 98009, "n_spans": 16}
+{"id": "OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT2", "split": "train", "clm_type": null, "cuad_type": "AGENTS’ CERTIFICATE", "chars": 3886, "n_spans": 8}
+{"id": "OMINTO,INC_03_29_2004-EX-10-RESELLER AGREEMENT", "split": "train", "clm_type": "vendor", "cuad_type": "RESELLER AGREEMENT", "chars": 28463, "n_spans": 22}
+{"id": "ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "SUPPORT AND MAINTENANCE AGREEMENT", "chars": 61392, "n_spans": 17}
+{"id": "ON4COMMUNICATIONSINC_07_02_2009-EX-10.1-PROMOTION AGREEMENT", "split": "dev", "clm_type": null, "cuad_type": "PROMOTION AGREEMENT", "chars": 15103, "n_spans": 13}
+{"id": "ONEMAINHOLDINGS,INC_02_20_2020-EX-99.D-JOINT FILING AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT FILING AGREEMENT", "chars": 5879, "n_spans": 15}
+{"id": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "Service Agreement", "chars": 20983, "n_spans": 21}
+{"id": "OPTIMIZEDTRANSPORTATIONMANAGEMENT,INC_07_26_2000-EX-6.6-DISTRIBUTOR AGREEMENT", "split": "train", "clm_type": "vendor", "cuad_type": "DISTRIBUTOR AGREEMENT", "chars": 10801, "n_spans": 18}
+{"id": "ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "Strategic Alliance Agreement", "chars": 18445, "n_spans": 19}
+{"id": "OTISWORLDWIDECORP_04_03_2020-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT by and among UNITED TECHNOLOGIES CORPORATION, OTIS WORLDWIDE CORPORATION and CARRIER ~1", "split": "test", "clm_type": null, "cuad_type": "INTELLECTUAL PROPERTY AGREEMENT", "chars": 62196, "n_spans": 32}
+{"id": "PACIFICSYSTEMSCONTROLTECHNOLOGYINC_08_24_2000-EX-10.53-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 4066, "n_spans": 9}
+{"id": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT ", "split": "train", "clm_type": null, "cuad_type": "", "chars": 145168, "n_spans": 83}
+{"id": "PANDIONTHERAPEUTICSHOLDCOLLC_05_22_2020-EX-10.17-CONSULTING AGREEMENT", "split": "train", "clm_type": "consulting", "cuad_type": "CONSULTING AGREEMENT", "chars": 22730, "n_spans": 23}
+{"id": "PAXMEDICA,INC_07_02_2020-EX-10.12-Master Service Agreement", "split": "train", "clm_type": "msa", "cuad_type": "Master Service Agreement", "chars": 16792, "n_spans": 21}
+{"id": "PFSFUNDS_06_26_2020-EX-99.H OTH MAT CONT-SERVICES AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "SERVICES AGREEMENT", "chars": 15052, "n_spans": 14}
+{"id": "PHLVARIABLEINSURANCECOCT_08_17_2009-EX-10.1-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "STRATEGIC ALLIANCE AGREEMENT", "chars": 100746, "n_spans": 26}
+{"id": "PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "STRATEGIC ALLIANCE AGREEMENT", "chars": 120178, "n_spans": 51}
+{"id": "PLAYAHOTELS_RESORTSNV_03_14_2017-EX-10.22-STRATEGIC ALLIANCE AGREEMENT (Hyatt Ziva Cancun)", "split": "train", "clm_type": null, "cuad_type": "", "chars": 22259, "n_spans": 17}
+{"id": "PRECIGEN,INC_01_22_2020-EX-99.1-JOINT FILING AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT FILING AGREEMENT", "chars": 972, "n_spans": 4}
+{"id": "PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "Intellectual Property Agreement", "chars": 23282, "n_spans": 22}
+{"id": "PRIMEENERGYRESOURCESCORP_04_02_2007-EX-10.28-COMPLETION AND LIQUIDITY MAINTENANCE AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "COMPLEHON AGREEMENT AND UQITDITV MAINTENANCE AGREEMENT", "chars": 5030, "n_spans": 10}
+{"id": "PROFOUNDMEDICALCORP_08_29_2019-EX-4.5-SUPPLY AGREEMENT", "split": "test", "clm_type": "supplier", "cuad_type": "SUPPLY AGREEMENT", "chars": 66442, "n_spans": 32}
+{"id": "PROLONGINTERNATIONALCORP_03_23_1998-EX-10.16-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 14969, "n_spans": 11}
+{"id": "PacificapEntertainmentHoldingsInc_20051115_8-KA_EX-1.01_4300894_EX-1.01_Content License Agreement", "split": "train", "clm_type": "license", "cuad_type": "CONTENT LICENSE AGREEMENT", "chars": 18138, "n_spans": 15}
+{"id": "PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement", "split": "train", "clm_type": "license", "cuad_type": "TRADEMARK LICENSE AGREEMENT", "chars": 14764, "n_spans": 19}
+{"id": "PapaJohnsInternationalInc_20190617_8-K_EX-10.1_11707365_EX-10.1_Endorsement Agreement", "split": "train", "clm_type": null, "cuad_type": "ENDORSEMENT AGREEMENT", "chars": 68204, "n_spans": 35}
+{"id": "PaperexchangeComInc_20000322_S-1A_EX-10.4_5202103_EX-10.4_Co-Branding Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "CO-BRANDING AGREEMENT", "chars": 92875, "n_spans": 62}
+{"id": "ParatekPharmaceuticalsInc_20170505_10-KA_EX-10.29_10323872_EX-10.29_Outsourcing Agreement", "split": "dev", "clm_type": "service", "cuad_type": "Outsourcing Agreement", "chars": 114893, "n_spans": 46}
+{"id": "PareteumCorp_20081001_8-K_EX-99.1_2654808_EX-99.1_Hosting Agreement", "split": "train", "clm_type": "software", "cuad_type": "MOBILE VIRTUALNETWORK ENABLER HOSTING AGREEMENT", "chars": 66253, "n_spans": 23}
+{"id": "PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement1", "split": "train", "clm_type": "partnership", "cuad_type": "CO-BRANDING AGREEMENT", "chars": 19851, "n_spans": 15}
+{"id": "PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement2", "split": "test", "clm_type": "partnership", "cuad_type": "AMENDMENT TO SECTION 2, PART B OF THE CO-BRANDING AGREEMENT", "chars": 857, "n_spans": 7}
+{"id": "PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement3", "split": "train", "clm_type": "partnership", "cuad_type": "SECOND AMENDMENT TO CO-BRANDING AGREEMENT", "chars": 2558, "n_spans": 7}
+{"id": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement1", "split": "train", "clm_type": "sow", "cuad_type": "STATEMENT OF WORK - APPENDIX A\n\nSoftware Development Agreement", "chars": 16590, "n_spans": 6}
+{"id": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2", "split": "train", "clm_type": "software", "cuad_type": "SOFTWARE DEVELOPMENT AGREEMENT", "chars": 32093, "n_spans": 21}
+{"id": "PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement", "split": "train", "clm_type": null, "cuad_type": "GAS TRANSPORTATION AGREEMENT", "chars": 52008, "n_spans": 20}
+{"id": "PerformanceSportsBrandsInc_20110909_S-1_EX-10.10_7220214_EX-10.10_Endorsement Agreement", "split": "test", "clm_type": null, "cuad_type": "ENDORSEMENT AGREEMENT", "chars": 27166, "n_spans": 24}
+{"id": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement1", "split": "train", "clm_type": null, "cuad_type": "FORM OF FRANCHISE AGREEMENT", "chars": 152649, "n_spans": 84}
+{"id": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3", "split": "train", "clm_type": "nda", "cuad_type": "SAMPLE OF NON-DISCLOSURE AND NON-COMPETITION AGREEMENT", "chars": 6772, "n_spans": 12}
+{"id": "PharmagenInc_20120803_8-KA_EX-10.1_7693204_EX-10.1_Endorsement Agreement", "split": "dev", "clm_type": null, "cuad_type": "ENDORSEMENT AGREEMENT", "chars": 17886, "n_spans": 19}
+{"id": "PhasebioPharmaceuticalsInc_20200330_10-K_EX-10.21_12086810_EX-10.21_Development Agreement", "split": "train", "clm_type": null, "cuad_type": "CO-DEVELOPMENT AGREEMENT", "chars": 291873, "n_spans": 88}
+{"id": "PhoenixNewMediaLtd_20110421_F-1_EX-10.17_6958322_EX-10.17_Content License Agreement", "split": "train", "clm_type": "license", "cuad_type": "Program Content License Agreement", "chars": 25060, "n_spans": 20}
+{"id": "PhotronicsInc_20171219_10-QA_EX-10.28_10982650_EX-10.28_Outsourcing Agreement", "split": "train", "clm_type": "service", "cuad_type": "OUTSOURCING AGREEMENT", "chars": 25392, "n_spans": 19}
+{"id": "PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement1", "split": "train", "clm_type": "purchase", "cuad_type": "CONTENT LICENSE, MARKETING AND SALES AGREEMENT", "chars": 117118, "n_spans": 70}
+{"id": "PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement2", "split": "train", "clm_type": "supplier", "cuad_type": "SUPPLIER/SUBCONTRACTOR CONTRACT", "chars": 3558, "n_spans": 6}
+{"id": "PrecheckHealthServicesInc_20200320_8-K_EX-99.2_12070169_EX-99.2_Distributor Agreement", "split": "train", "clm_type": "vendor", "cuad_type": "DISTRIBUTOR AGREEMENT", "chars": 6320, "n_spans": 13}
+{"id": "Principal Life Insurance Company - Broker Dealer Marketing and Servicing Agreement", "split": "train", "clm_type": null, "cuad_type": "", "chars": 29599, "n_spans": 15}
+{"id": "PrudentialBancorpInc_20170606_8-K_EX-10.4_10474434_EX-10.4_Endorsement Agreement", "split": "train", "clm_type": null, "cuad_type": "Split-Dollar Endorsement Agreement", "chars": 14155, "n_spans": 12}
+{"id": "QBIOMEDINC_04_08_2020-EX-99.1-JOINT FILING AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT FILING AGREEMENT", "chars": 2732, "n_spans": 13}
+{"id": "QIWI_06_16_2017-EX-99.(D)(2)-COOPERATION AGREEMENT", "split": "dev", "clm_type": "partnership", "cuad_type": "Cooperation Agreement", "chars": 26192, "n_spans": 16}
+{"id": "Quaker Chemical Corporation - NON COMPETITION AND NON SOLICITATION AGREEMENT", "split": "test", "clm_type": null, "cuad_type": "NON-COMPETITION AND NON-SOLICITATION AGREEMENT", "chars": 22700, "n_spans": 21}
+{"id": "QuantumGroupIncFl_20090120_8-K_EX-99.2_3672910_EX-99.2_Hosting Agreement", "split": "train", "clm_type": "software", "cuad_type": "e-business Hosting Agreement", "chars": 116298, "n_spans": 32}
+{"id": "REGANHOLDINGCORP_03_31_2008-EX-10-LICENSE AND HOSTING AGREEMENT", "split": "train", "clm_type": "software", "cuad_type": "LICENSE AND HOSTING AGREEMENT", "chars": 55889, "n_spans": 22}
+{"id": "REWALKROBOTICSLTD_07_10_2014-EX-10.2-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "Strategic Alliance Agreement", "chars": 14979, "n_spans": 15}
+{"id": "RISEEDUCATIONCAYMANLTD_04_17_2020-EX-4.23-SERVICE AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "SERVICE AGREEMENT", "chars": 16372, "n_spans": 13}
+{"id": "RMRGROUPINC_01_22_2020-EX-99.1-JOINT FILING AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT FILING AGREEMENT", "chars": 645, "n_spans": 4}
+{"id": "ROCKYMOUNTAINCHOCOLATEFACTORY,INC_12_23_2019-EX-10.2-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "STRATEGIC ALLIANCE AGREEMENT, d", "chars": 121115, "n_spans": 34}
+{"id": "RUBIOSRESTAURANTSINC_03_31_2008-EX-10.75-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 37103, "n_spans": 20}
+{"id": "RaeSystemsInc_20001114_10-Q_EX-10.57_2631790_EX-10.57_Co-Branding Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "CO-BRANDING AGREEMENT                                      (FORM)", "chars": 43179, "n_spans": 29}
+{"id": "RandWorldwideInc_20010402_8-KA_EX-10.2_2102464_EX-10.2_Co-Branding Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "CO-BRANDING AGREEMENT", "chars": 48159, "n_spans": 34}
+{"id": "RangeResourcesLouisianaInc_20150417_8-K_EX-10.5_9045501_EX-10.5_Transportation Agreement", "split": "train", "clm_type": "service", "cuad_type": "TRANSPORTATION SERVICES AGREEMENT", "chars": 100284, "n_spans": 21}
+{"id": "RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement", "split": "test", "clm_type": null, "cuad_type": "INTELLECTUAL PROPERTY RIGHTS AGREEMENT", "chars": 34461, "n_spans": 33}
+{"id": "ReedsInc_20191113_10-Q_EX-10.4_11888303_EX-10.4_Development Agreement", "split": "train", "clm_type": null, "cuad_type": "RECIPE DEVELOPMENT AGREEMENT", "chars": 28331, "n_spans": 19}
+{"id": "Reinsurance Group of America, Incorporated - A_R REMARKETING  AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "", "chars": 102071, "n_spans": 21}
+{"id": "RemarkHoldingsInc_20081114_10-Q_EX-10.24_2895649_EX-10.24_Content License Agreement", "split": "train", "clm_type": "license", "cuad_type": "CONTENT LICENSE AGREEMENT", "chars": 59089, "n_spans": 54}
+{"id": "RevolutionMedicinesInc_20200117_S-1_EX-10.1_11948417_EX-10.1_Development Agreement", "split": "train", "clm_type": null, "cuad_type": "COLLABORATIVE RESEARCH, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT", "chars": 266213, "n_spans": 90}
+{"id": "ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_EX-10.18_Supply Agreement", "split": "train", "clm_type": "supplier", "cuad_type": "MASTER SUPPLY AGREEMENT", "chars": 61710, "n_spans": 26}
+{"id": "ReynoldsConsumerProductsInc_20200121_S-1A_EX-10.22_11948918_EX-10.22_Service Agreement", "split": "train", "clm_type": "service", "cuad_type": "TRANSITION SERVICES AGREEMENT", "chars": 112910, "n_spans": 26}
+{"id": "RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement", "split": "test", "clm_type": null, "cuad_type": "GAS FRANCHISE AGREEMENT", "chars": 5171, "n_spans": 10}
+{"id": "RitterPharmaceuticalsInc_20200313_S-4A_EX-10.54_12055220_EX-10.54_Development Agreement", "split": "train", "clm_type": null, "cuad_type": "DISTRIBUTION AND DEVELOPMENT AGREEMENT", "chars": 122688, "n_spans": 49}
+{"id": "SANDRIDGEENERGYINC_08_06_2009-EX-10.6-OPERATIONS AND MAINTENANCE AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "OPERATIONS AND MAINTENANCE AGREEMENT", "chars": 73119, "n_spans": 34}
+{"id": "SCOUTCAMINC_05_12_2020-EX-10.22-SERVICES AGREEMENT", "split": "dev", "clm_type": "service", "cuad_type": "SERVICES AGREEMENT", "chars": 8315, "n_spans": 18}
+{"id": "SEASPINEHOLDINGSCORP_10_10_2018-EX-10.1-SUPPLY AGREEMENT", "split": "train", "clm_type": "supplier", "cuad_type": "SUPPLY AGREEMENT", "chars": 70898, "n_spans": 37}
+{"id": "SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "RESTATED NET INVESTMENT INCOME MAINTENANCE AGREEMENT,", "chars": 9700, "n_spans": 13}
+{"id": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement", "split": "test", "clm_type": "partnership", "cuad_type": "Collaboration Agreement", "chars": 73890, "n_spans": 33}
+{"id": "SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "Unconditional Capital Maintenance Agreement", "chars": 20121, "n_spans": 13}
+{"id": "SFGFINANCIALCORP_05_12_2009-EX-10.1-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT", "split": "train", "clm_type": "software", "cuad_type": "SOFTWARE LICENSE AND MAINTENANCE AGREEMENT", "chars": 51043, "n_spans": 32}
+{"id": "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "Strategic Alliance Agreement", "chars": 8380, "n_spans": 14}
+{"id": "SLINGERBAGINC_05_27_2020-EX-10.7-CONSULTING AGREEMENT", "split": "test", "clm_type": "consulting", "cuad_type": "CONSULTING AGREEMENT", "chars": 33425, "n_spans": 15}
+{"id": "SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules", "split": "train", "clm_type": "maintenance", "cuad_type": "Maintenance and support contract", "chars": 33577, "n_spans": 9}
+{"id": "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT", "split": "dev", "clm_type": "maintenance", "cuad_type": "FLEET MAINTENANCE AGREEMENT", "chars": 85963, "n_spans": 29}
+{"id": "SOLUTIONSVENDINGINTERNATIONAL,INC_03_31_2020-EX1A-1 UNDR AGMT-SERVICES AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "Services Agreement", "chars": 7124, "n_spans": 9}
+{"id": "SONUSCORP_03_12_1997-EX-10.11-SPONSORSHIP AGREEMENT", "split": "test", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 34903, "n_spans": 10}
+{"id": "SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT", "split": "train", "clm_type": "software", "cuad_type": "SOFTWARE LICENSE AND MAINTENANCE AGREEMENT", "chars": 27714, "n_spans": 28}
+{"id": "SPHERE3DCORP_06_24_2020-EX-10.12-CONSULTING AGREEMENT", "split": "train", "clm_type": "consulting", "cuad_type": "CONSULTING AGREEMENT", "chars": 12394, "n_spans": 12}
+{"id": "SPIENERGYCO,LTD_03_09_2011-EX-99.5-OPERATIONS AND MAINTENANCE AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "OPERATIONS AND MAINTENANCE AGREEMENT", "chars": 54160, "n_spans": 21}
+{"id": "SPIENERGYCO,LTD_07_10_2014-EX-10-Cooperation Agreement of 50MWp Photovoltaic Grid-connected Power Generation Project in Yangqiao of~1", "split": "train", "clm_type": "partnership", "cuad_type": "Cooperation Agreement", "chars": 2811, "n_spans": 6}
+{"id": "SPOKHOLDINGS,INC_06_19_2020-EX-10.1-COOPERATION AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "Cooperation Agreement", "chars": 17710, "n_spans": 13}
+{"id": "SPORTHALEYINC_09_29_1997-EX-10.2-10-ENDORSEMENT AGREEMENT", "split": "dev", "clm_type": null, "cuad_type": "ENDORSEMENT AGREEMENT", "chars": 11930, "n_spans": 21}
+{"id": "SPRINGBANKPHARMACEUTICALS,INC_04_08_2020-EX-99.A-JOINT FILING AGREEMENT", "split": "test", "clm_type": "partnership", "cuad_type": "JOINT FILING AGREEMENT", "chars": 1556, "n_spans": 6}
+{"id": "STAMPSCOMINC_06_24_1999-EX-10.18-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "Sponsorship Agreement", "chars": 40856, "n_spans": 32}
+{"id": "STARTECGLOBALCOMMUNICATIONSCORP_11_16_1998-EX-10.30-CONSTRUCTION AND MAINTENANCE AGREEMENT", "split": "test", "clm_type": "maintenance", "cuad_type": "CONSTRUCTION AND MAINTENANCE AGREEMENT", "chars": 116260, "n_spans": 74}
+{"id": "STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT", "split": "test", "clm_type": "partnership", "cuad_type": "COOPERATION AGREEMENT", "chars": 27721, "n_spans": 25}
+{"id": "SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "STRATEGIC ALLIANCE AGREEMENT is", "chars": 62272, "n_spans": 14}
+{"id": "SUMMAFOURINC_06_19_1998-EX-10.3-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT", "split": "train", "clm_type": "software", "cuad_type": "Software license and maintenance agreement", "chars": 117803, "n_spans": 34}
+{"id": "SUNTRONCORP_05_17_2006-EX-10.22-MAINTENANCE AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "MAINTENANCE AGREEMENT", "chars": 32263, "n_spans": 27}
+{"id": "SYKESHEALTHPLANSERVICESINC_04_24_1998-EX-10.14-OUTSOURCING AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "OUTSOURCING AGREEMENT", "chars": 12852, "n_spans": 18}
+{"id": "SalesforcecomInc_20171122_10-Q_EX-10.1_10961535_EX-10.1_Reseller Agreement", "split": "dev", "clm_type": "vendor", "cuad_type": "FORM OF SUB-RESELLER AGREEMENT", "chars": 2935, "n_spans": 6}
+{"id": "ScansourceInc_20190509_10-Q_EX-10.2_11661422_EX-10.2_Distributor Agreement", "split": "train", "clm_type": "vendor", "cuad_type": "ADDENDUM TO \n\nZEBRA® PARTNERCONNECT DISTRIBUTOR AGREEMENT", "chars": 14149, "n_spans": 21}
+{"id": "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1", "split": "train", "clm_type": "vendor", "cuad_type": "NONEXCLUSIVE VALUE ADDED DISTRIBUTOR AGREEMENT", "chars": 84384, "n_spans": 42}
+{"id": "ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2", "split": "train", "clm_type": "software", "cuad_type": "Software License Agreement [v.08.05.03]", "chars": 13330, "n_spans": 18}
+{"id": "ScansourceInc_20190822_10-K_EX-10.39_11793959_EX-10.39_Distributor Agreement", "split": "train", "clm_type": "vendor", "cuad_type": "AMENDMENT NO. 3 TO THE NONEXCLUSIVE VALUE ADDED DISTRIBUTOR AGREEMENT", "chars": 10891, "n_spans": 7}
+{"id": "SigaTechnologiesInc_20190603_8-K_EX-10.1_11695818_EX-10.1_Promotion Agreement", "split": "train", "clm_type": null, "cuad_type": "PROMOTION AGREEMENT", "chars": 144443, "n_spans": 42}
+{"id": "SightLife Surgical, Inc. - STRATEGIC SALES _ MARKETING AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "", "chars": 23895, "n_spans": 23}
+{"id": "SimplicityEsportsGamingCompany_20181130_8-K_EX-10.1_11444071_EX-10.1_Franchise Agreement", "split": "test", "clm_type": null, "cuad_type": "MASTER FRANCHISE AGREEMENT", "chars": 28529, "n_spans": 27}
+{"id": "SmartRxSystemsInc_20180914_1-A_EX1A-6 MAT CTRCT_11351705_EX1A-6 MAT CTRCT_Distributor Agreement", "split": "train", "clm_type": "vendor", "cuad_type": "EXCLUSIVE DISTRIBUTOR AGREEMENT", "chars": 39984, "n_spans": 25}
+{"id": "Sonos, Inc. - Manufacturing Agreement ", "split": "train", "clm_type": "supplier", "cuad_type": "Manufacturing Agreement", "chars": 109219, "n_spans": 53}
+{"id": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement1", "split": "train", "clm_type": null, "cuad_type": "MASTER FRANCHISE AGREEMENT", "chars": 144235, "n_spans": 81}
+{"id": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement2", "split": "train", "clm_type": null, "cuad_type": "GUARANTEES OF MASTER FRANCHISE AGREEMENT", "chars": 5504, "n_spans": 5}
+{"id": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement3", "split": "test", "clm_type": null, "cuad_type": "Attachment C to Master Franchise Agreement   MULTI-STATE ADDENDUM   CALIFORNIA APPENDIX", "chars": 2974, "n_spans": 2}
+{"id": "SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement4", "split": "train", "clm_type": null, "cuad_type": "ADDENDUM REQUIRED BY THE DEPARTMENT OF LAW OF THE STATE OF NEW YORK", "chars": 3314, "n_spans": 4}
+{"id": "SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement", "split": "dev", "clm_type": null, "cuad_type": "Affiliate Program / Premium Affiliate Management General Terms and Conditions", "chars": 22721, "n_spans": 17}
+{"id": "StaarSurgicalCompany_20180801_10-Q_EX-10.37_11289449_EX-10.37_Distributor Agreement", "split": "train", "clm_type": "vendor", "cuad_type": "DISTRIBUTORSHIP AGREEMENT", "chars": 49760, "n_spans": 38}
+{"id": "StampscomInc_20001114_10-Q_EX-10.47_2631630_EX-10.47_Co-Branding Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "MANIFEST SYSTEM SERVICES AND CO-BRANDING AGREEMENT", "chars": 87014, "n_spans": 46}
+{"id": "SteelVaultCorp_20081224_10-K_EX-10.16_3074935_EX-10.16_Affiliate Agreement", "split": "train", "clm_type": null, "cuad_type": "MARKETING AFFILIATE AGREEMENT", "chars": 18157, "n_spans": 16}
+{"id": "TALCOTTRESOLUTIONLIFEINSURANCECO-SEPARATEACCOUNTTWELVE_04_30_2020-EX-99.8(L)-SERVICE AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "SERVICE AGREEMENT", "chars": 29797, "n_spans": 12}
+{"id": "TALLGRASSENERGY,LP_02_20_2020-EX-99.26-JOINT FILING AGREEMENT", "split": "test", "clm_type": "partnership", "cuad_type": "JOINT FILING AGREEMENT", "chars": 3971, "n_spans": 12}
+{"id": "TEARDROPGOLFCO_10_23_1996-EX-10.12-ENDORSEMENT AGREEMENT", "split": "test", "clm_type": null, "cuad_type": "Endorsement Agreement", "chars": 26215, "n_spans": 24}
+{"id": "TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "ASIA PACIFIC CABLE NETWORK 2 CONSTRUCTION & MAINTENANCE AGREEMENT", "chars": 94266, "n_spans": 62}
+{"id": "TELKOMSALTD_01_30_2003-EX-10-LICENCE AND MAINTENANCE AGREEMENT", "split": "dev", "clm_type": "maintenance", "cuad_type": "LICENCE AND MAINTENANCE AGREEMENT", "chars": 105748, "n_spans": 49}
+{"id": "THERAVANCEBIOPHARMA,INC_05_08_2020-EX-10.2-SERVICE AGREEMENT", "split": "test", "clm_type": "service", "cuad_type": "SERVICE AGREEMENT", "chars": 32861, "n_spans": 16}
+{"id": "TICKETSCOMINC_06_22_1999-EX-10.22-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 8080, "n_spans": 16}
+{"id": "TRANSMONTAIGNEPARTNERSLLC_03_13_2020-EX-10.9-SERVICES AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "SERVICES AGREEMENT", "chars": 5886, "n_spans": 12}
+{"id": "TRANSPHORM,INC_02_14_2020-EX-10.12(1)-JOINT VENTURE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT VENTURE AGREEMENT", "chars": 95181, "n_spans": 35}
+{"id": "TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT", "split": "train", "clm_type": "service", "cuad_type": "Outsourcing Agreement", "chars": 101639, "n_spans": 38}
+{"id": "TRIZETTOGROUPINC_08_18_1999-EX-10.17-TECHNICAL INFRASTRUCTURE MAINTENANCE AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "TECHNICAL INFRASTRUCTURE MAINTENANCE AGREEMENT", "chars": 17786, "n_spans": 18}
+{"id": "TRUENORTHENERGYCORP_02_08_2007-EX-10.1-DEVELOPMENT AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "DEVELOPMENT AGREEMENT (“", "chars": 43803, "n_spans": 19}
+{"id": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT", "split": "test", "clm_type": "partnership", "cuad_type": "Cooperation Agreement (2014 Amendment)", "chars": 17917, "n_spans": 21}
+{"id": "TURNKEYCAPITAL,INC_07_20_2017-EX-1.1-Strategic Alliance Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "Strategic Alliance Agreement", "chars": 12648, "n_spans": 12}
+{"id": "TcPipelinesLp_20160226_10-K_EX-99.12_9454048_EX-99.12_Transportation Agreement", "split": "train", "clm_type": "service", "cuad_type": "TRANSPORTATION SERVICE AGREEMENT Contract Identification FT18150", "chars": 6088, "n_spans": 11}
+{"id": "TheglobeComInc_19990503_S-1A_EX-10.20_5416126_EX-10.20_Co-Branding Agreement", "split": "test", "clm_type": "partnership", "cuad_type": "CO-BRANDING Agreement", "chars": 48004, "n_spans": 35}
+{"id": "ThriventVariableInsuranceAccountB_20190701_N-6_EX-99.D(IV)_11720968_EX-99.D(IV)_Endorsement Agreement", "split": "dev", "clm_type": null, "cuad_type": "ENDORSEMENT", "chars": 4871, "n_spans": 5}
+{"id": "TodosMedicalLtd_20190328_20-F_EX-4.10_11587157_EX-4.10_Marketing Agreement_ Reseller Agreement", "split": "train", "clm_type": "vendor", "cuad_type": "MARKETING AND RESELLER AGREEMENT", "chars": 32321, "n_spans": 31}
+{"id": "TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement", "split": "train", "clm_type": "partnership", "cuad_type": "CO-BRANDING AGREEMENT", "chars": 112361, "n_spans": 56}
+{"id": "TubeMediaCorp_20060310_8-K_EX-10.1_513921_EX-10.1_Affiliate Agreement", "split": "train", "clm_type": null, "cuad_type": "CHARTER AFFILIATE AFFILIATION AGREEMENT", "chars": 69973, "n_spans": 49}
+{"id": "UAGHINC_04_14_2004-EX-10.18-MAINTENANCE AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "MAINTENANCE AGREEMENT", "chars": 16823, "n_spans": 19}
+{"id": "ULTRAGENYXPHARMACEUTICALINC_12_23_2013-EX-10.9-SUPPLY AGREEMENT", "split": "train", "clm_type": "supplier", "cuad_type": "SUPPLY AGREEMENT", "chars": 14592, "n_spans": 16}
+{"id": "UNITEDNATIONALBANCORP_03_03_1999-EX-99-Outsourcing Agreement with the BISYS Group, Inc.", "split": "train", "clm_type": "service", "cuad_type": "United National Bancorp Enters Into Outsourcing Agreement with the BISYS Group, Inc.", "chars": 1952, "n_spans": 7}
+{"id": "URSCORPNEW_03_17_2014-EX-99-COOPERATION AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "COOPERATION AGREEMENT", "chars": 37211, "n_spans": 9}
+{"id": "USASYNTHETICFUELCORP_10_21_2010-EX-10.10-STRATEGIC ALLIANCE AGREEMENT", "split": "dev", "clm_type": "partnership", "cuad_type": "STRATEGIC ALLIANCE AGREEMENT", "chars": 52252, "n_spans": 19}
+{"id": "UnionDentalHoldingsInc_20050204_8-KA_EX-10_3345577_EX-10_Affiliate Agreement", "split": "train", "clm_type": null, "cuad_type": "BUSINESS AFFILIATE AGREEMENT", "chars": 14083, "n_spans": 11}
+{"id": "UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement", "split": "train", "clm_type": "supplier", "cuad_type": "MANUFACTURING AND SUPPLY AGREEMENT", "chars": 225094, "n_spans": 95}
+{"id": "UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2", "split": "test", "clm_type": null, "cuad_type": "AFFILIATE OFFICE AGREEMENT", "chars": 26115, "n_spans": 28}
+{"id": "VALENCETECHNOLOGYINC_02_14_2003-EX-10-JOINT VENTURE CONTRACT", "split": "train", "clm_type": "partnership", "cuad_type": "JOINT VENTURE CONTRACT", "chars": 73698, "n_spans": 24}
+{"id": "VAPOTHERM, INC. - Manufacturing and Supply Agreement", "split": "train", "clm_type": "supplier", "cuad_type": "Manufacturing and Supply Agreement", "chars": 75632, "n_spans": 24}
+{"id": "VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "Amended and Restated Unconditional Capital Maintenance Agreement", "chars": 15202, "n_spans": 14}
+{"id": "VAXCYTE,INC_05_22_2020-EX-10.19-SUPPLY AGREEMENT", "split": "dev", "clm_type": "supplier", "cuad_type": "SUPPLY AGREEMENT", "chars": 99696, "n_spans": 29}
+{"id": "VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT", "split": "dev", "clm_type": "partnership", "cuad_type": "AMENDMENT AND TERMINATION \n\nOF \n\nJOINT VENTURE AGREEMENT", "chars": 8257, "n_spans": 16}
+{"id": "VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT", "split": "train", "clm_type": "supplier", "cuad_type": "SUPPLY AGREEMENT", "chars": 102006, "n_spans": 39}
+{"id": "VERSOTECHNOLOGIESINC_12_28_2007-EX-99.3-INTELLECTUAL PROPERTY AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "INTELLECTUAL PROPERTY AGREEMENT", "chars": 5046, "n_spans": 8}
+{"id": "VERTEXENERGYINC_08_14_2014-EX-10.24-OPERATION AND MAINTENANCE AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "OPERATIONS AND MAINTENANCE AGREEMENT", "chars": 57254, "n_spans": 29}
+{"id": "VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "Maintenance and Support Agreement", "chars": 78033, "n_spans": 31}
+{"id": "VIOLINMEMORYINC_12_12_2012-EX-10.14-SPONSORSHIP AGREEMENT", "split": "test", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 53764, "n_spans": 30}
+{"id": "VIRGINGALACTICHOLDINGS,INC_04_08_2020-EX-99.1-JOINT FILING STATEMENT", "split": "dev", "clm_type": "partnership", "cuad_type": "JOINT FILING STATEMENT", "chars": 1194, "n_spans": 6}
+{"id": "VIRTUALSCOPICS,INC_11_12_2010-EX-10.1-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "STRATEGIC ALLIANCE AGREEMENT", "chars": 46057, "n_spans": 31}
+{"id": "VISIUMTECHNOLOGIES,INC_10_20_2004-EX-10.20-DISTRIBUTOR AGREEMENT", "split": "train", "clm_type": "vendor", "cuad_type": "DISTRIBUTOR AGREEMENT", "chars": 49784, "n_spans": 42}
+{"id": "VITAMINSHOPPECOMINC_09_13_1999-EX-10.26-SPONSORSHIP AGREEMENT", "split": "dev", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 88105, "n_spans": 16}
+{"id": "VIVINT SOLAR, INC. - NON-COMPETITION AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "NON-COMPETITION AGREEMENT AMENDMENT NO. 1", "chars": 3493, "n_spans": 8}
+{"id": "VNUE,INC_07_10_2015-EX-10.1-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP AGREEMENT", "chars": 20487, "n_spans": 18}
+{"id": "VerizonAbsLlc_20200123_8-K_EX-10.4_11952335_EX-10.4_Service Agreement", "split": "train", "clm_type": null, "cuad_type": "TRANSFER AND SERVICING AGREEMENT, d", "chars": 289615, "n_spans": 26}
+{"id": "VertexEnergyInc_20200113_8-K_EX-10.1_11943624_EX-10.1_Marketing Agreement", "split": "train", "clm_type": "supplier", "cuad_type": "JOINT SUPPLY AND MARKETING AGREEMENT", "chars": 45072, "n_spans": 26}
+{"id": "VgrabCommunicationsInc_20200129_10-K_EX-10.33_11958828_EX-10.33_Development Agreement", "split": "test", "clm_type": null, "cuad_type": "Mobile Application Development Agreement", "chars": 14822, "n_spans": 13}
+{"id": "VirtuosoSurgicalInc_20191227_1-A_EX1A-6 MAT CTRCT_11933379_EX1A-6 MAT CTRCT_License Agreement", "split": "train", "clm_type": "license", "cuad_type": "NON-EXCLUSIVE LICENSE AGREEMENT- FOR SALES", "chars": 35902, "n_spans": 37}
+{"id": "VitalibisInc_20180316_8-K_EX-10.2_11100168_EX-10.2_Hosting Agreement", "split": "dev", "clm_type": "software", "cuad_type": "SERVICES AND HOSTING AGREEMENT", "chars": 46187, "n_spans": 29}
+{"id": "VnueInc_20150914_8-K_EX-10.1_9259571_EX-10.1_Promotion Agreement", "split": "train", "clm_type": null, "cuad_type": "PROMOTION AGREEMENT", "chars": 10553, "n_spans": 12}
+{"id": "WARNERCHILCOTTPLC_12_31_2003-EX-4.36-DEVELOPMENT AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "DEVELOPMENT AGREEMENT", "chars": 29683, "n_spans": 13}
+{"id": "WARNINGMANAGEMENTSERVICESINC_12_10_1999-EX-10-ENDORSEMENT AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "ENDORSEMENT AGREEMENT", "chars": 29724, "n_spans": 32}
+{"id": "WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "STRATEGIC ALLIANCE AGREEMENT", "chars": 40442, "n_spans": 16}
+{"id": "WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT", "split": "dev", "clm_type": "software", "cuad_type": "HOSTING AGREEMENT", "chars": 19257, "n_spans": 20}
+{"id": "WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement", "split": "test", "clm_type": "maintenance", "cuad_type": "Yield Maintenance Agreement", "chars": 37683, "n_spans": 12}
+{"id": "WESTERN COPPER - NON-COMPETITION AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "NON COMPETITION AGREEMENT AND RIGHT OF FIRST OFFER", "chars": 16402, "n_spans": 17}
+{"id": "WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "Promotion and Distribution Agreement", "chars": 70383, "n_spans": 27}
+{"id": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT", "split": "dev", "clm_type": null, "cuad_type": "Endorsement Agreement", "chars": 32371, "n_spans": 48}
+{"id": "WOMENSGOLFUNLIMITEDINC_03_29_2000-EX-10.13-ENDORSEMENT AGREEMENT - Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement", "split": "train", "clm_type": "nda", "cuad_type": "Intellectual Property Rights                 Confidentiality and Non-Use Obligations Agreement", "chars": 7042, "n_spans": 7}
+{"id": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT", "split": "test", "clm_type": "vendor", "cuad_type": "Reseller Agreement", "chars": 84618, "n_spans": 43}
+{"id": "WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT", "split": "dev", "clm_type": "service", "cuad_type": "SERVICE AGREEMENT", "chars": 65547, "n_spans": 26}
+{"id": "WatchitMediaInc_20061201_8-K_EX-10.1_4148672_EX-10.1_Content License Agreement", "split": "train", "clm_type": "license", "cuad_type": "Media Content and License Agreement", "chars": 2106, "n_spans": 8}
+{"id": "WaterNowInc_20191120_10-Q_EX-10.12_11900227_EX-10.12_Distributor Agreement", "split": "train", "clm_type": "vendor", "cuad_type": "EXCLUSIVE DISTRIBUTOR AGREEMENT", "chars": 48412, "n_spans": 41}
+{"id": "WebmdHealthCorp_20050908_S-1A_EX-10.7_1027007_EX-10.7_Content License Agreement", "split": "train", "clm_type": "license", "cuad_type": "CONTENT LICENSE AGREEMENT", "chars": 14993, "n_spans": 20}
+{"id": "WestPharmaceuticalServicesInc_20200116_8-K_EX-10.1_11947529_EX-10.1_Supply Agreement", "split": "train", "clm_type": "supplier", "cuad_type": "GLOBAL MASTER SUPPLY AGREEMENT", "chars": 82898, "n_spans": 43}
+{"id": "XACCT Technologies, Inc.SUPPORT AND MAINTENANCE AGREEMENT", "split": "train", "clm_type": "maintenance", "cuad_type": "Support and Maintenance Agreement", "chars": 14193, "n_spans": 14}
+{"id": "XENCORINC_10_25_2013-EX-10.24-COLLABORATION AGREEMENT (3)", "split": "train", "clm_type": "partnership", "cuad_type": "COLLABORATION AGREEMENT", "chars": 140106, "n_spans": 66}
+{"id": "XLITECHNOLOGIES,INC_12_02_2015-EX-10.02-STRATEGIC ALLIANCE AGREEMENT", "split": "train", "clm_type": "partnership", "cuad_type": "STRATEGIC ALLIANCE AGREEMENT", "chars": 5712, "n_spans": 9}
+{"id": "XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement", "split": "train", "clm_type": null, "cuad_type": "Sponsorship Agreement", "chars": 18240, "n_spans": 16}
+{"id": "XYBERNAUTCORP_07_12_2002-EX-4-SPONSORSHIP AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "SPONSORSHIP  AGREEMENT", "chars": 48489, "n_spans": 17}
+{"id": "XinhuaSportsEntertainmentLtd_20070221_F-1_EX-99.4_645553_EX-99.4_Content License Agreement", "split": "train", "clm_type": "license", "cuad_type": "CONTENT LICENSE AGREEMENT", "chars": 19128, "n_spans": 26}
+{"id": "XpresspaGroupInc_20190401_10-K_EX-10.28_11599457_EX-10.28_Marketing Agreement", "split": "train", "clm_type": null, "cuad_type": "PRODUCT SALE AND MARKETING AGREEMENT", "chars": 52106, "n_spans": 49}
+{"id": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT", "split": "train", "clm_type": null, "cuad_type": "INTELLECTUAL PROPERTY AGREEMENT", "chars": 127205, "n_spans": 45}
+{"id": "ZONDWINDSYSTEMPARTNERSLTDSERIES85-B_04_03_2006-EX-10-MANAGEMENT AND MAINTENANCE AGREEMENT", "split": "test", "clm_type": "maintenance", "cuad_type": "FIRST AMENDMENT TO SAGEBRUSH MANAGEMENT AND MAINTENANCE AGREEMENT", "chars": 17712, "n_spans": 8}
+{"id": "ZogenixInc_20190509_10-Q_EX-10.2_11663313_EX-10.2_Distributor Agreement", "split": "train", "clm_type": "vendor", "cuad_type": "DISTRIBUTORSHIP AGREEMENT", "chars": 175770, "n_spans": 70}
+{"id": "Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT", "split": "test", "clm_type": "supplier", "cuad_type": "MANUFACTURING, DESIGN AND MARKETING AGREEMENT (t", "chars": 47001, "n_spans": 31}
+{"id": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement", "split": "train", "clm_type": null, "cuad_type": "Road Transportation Agreement", "chars": 9174, "n_spans": 12}

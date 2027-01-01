@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-12-08T18:26:10.437754+00:00",
+  "environment": {
+    "python": "3.12.0",
+    "platform": "win32",
+    "note": "Single process, CPU only, local hashed TF-IDF; no network calls."
+  },
+  "corpus": {
+    "clauses": 1000,
+    "max_clause_chars": 4000,
+    "documents": 25,
+    "median_clauses_per_document": 29,
+    "median_document_chars": 39863
+  },
+  "per_clause_ms": {
+    "rules": {
+      "n": 5,
+      "mean_ms": 1.02,
+      "p50_ms": 1.019,
+      "p90_ms": 1.042,
+      "p95_ms": 1.042,
+      "p99_ms": 1.042,
+      "max_ms": 1.042,
+      "throughput_per_s": 980.4
+    },
+    "prototype": {
+      "n": 5,
+      "mean_ms": 0.166,
+      "p50_ms": 0.166,
+      "p90_ms": 0.181,
+      "p95_ms": 0.181,
+      "p99_ms": 0.181,
+      "max_ms": 0.181,
+      "throughput_per_s": 6007.2
+    },
+    "fused": {
+      "n": 5,
+      "mean_ms": 1.227,
+      "p50_ms": 1.222,
+      "p90_ms": 1.246,
+      "p95_ms": 1.246,
+      "p99_ms": 1.246,
+      "max_ms": 1.246,
+      "throughput_per_s": 814.9
+    },
+    "ml": {
+      "n": 5,
+      "mean_ms": 5.727,
+      "p50_ms": 6.032,
+      "p90_ms": 6.051,
+      "p95_ms": 6.051,
+      "p99_ms": 6.051,
+      "max_ms": 6.051,
+      "throughput_per_s": 174.6
+    }
+  },
+  "batch": {
+    "ml_batch_32_total_ms": {
+      "n": 5,
+      "mean_ms": 18.863,
+      "p50_ms": 18.387,
+      "p90_ms": 21.656,
+      "p95_ms": 21.656,
+      "p99_ms": 21.656,
+      "max_ms": 21.656,
+      "throughput_per_s": 53.0
+    },
+    "ml_batch_32_per_clause_ms": {
+      "n": 5,
+      "mean_ms": 0.589,
+      "p50_ms": 0.575,
+      "p90_ms": 0.677,
+      "p95_ms": 0.677,
+      "p99_ms": 0.677,
+      "max_ms": 0.677,
+      "throughput_per_s": 1696.4
+    }
+  },
+  "document_ms": {
+    "n": 25,
+    "mean_ms": 175.592,
+    "p50_ms": 113.33,
+    "p90_ms": 457.169,
+    "p95_ms": 497.149,
+    "p99_ms": 732.774,
+    "max_ms": 732.774,
+    "throughput_per_s": 5.7
+  },
+  "document_clauses_extracted": 1200,
+  "notes": [
+    "A document pass is extract_clauses + fused classification of every clause; it is the path a contract upload takes before risk scoring.",
+    "Percentiles are computed over per-clause totals (all clauses in one repetition) divided by clause count, so they describe steady-state throughput rather than individual outliers."
+  ]
+}

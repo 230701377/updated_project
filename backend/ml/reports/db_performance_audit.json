@@ -1,0 +1,598 @@
+{
+  "generated_at": "2026-12-10T11:02:59.843846+00:00",
+  "mode": "read-only; no index or setting was changed",
+  "sequential_scans": [
+    {
+      "relname": "users",
+      "seq_scan": 5093,
+      "idx_scan": 2588,
+      "n_live_tup": 12,
+      "total_size": "112 kB"
+    },
+    {
+      "relname": "approvals",
+      "seq_scan": 656,
+      "idx_scan": 0,
+      "n_live_tup": 4,
+      "total_size": "64 kB"
+    },
+    {
+      "relname": "contracts",
+      "seq_scan": 613,
+      "idx_scan": 3936,
+      "n_live_tup": 89,
+      "total_size": "328 kB"
+    },
+    {
+      "relname": "clauses",
+      "seq_scan": 499,
+      "idx_scan": 2615,
+      "n_live_tup": 4,
+      "total_size": "10 MB"
+    },
+    {
+      "relname": "contract_versions",
+      "seq_scan": 44,
+      "idx_scan": 363,
+      "n_live_tup": 1,
+      "total_size": "1672 kB"
+    },
+    {
+      "relname": "ai_review_findings",
+      "seq_scan": 30,
+      "idx_scan": 63,
+      "n_live_tup": 27,
+      "total_size": "2120 kB"
+    },
+    {
+      "relname": "ai_review_reports",
+      "seq_scan": 30,
+      "idx_scan": 136,
+      "n_live_tup": 4,
+      "total_size": "424 kB"
+    },
+    {
+      "relname": "risk_findings",
+      "seq_scan": 21,
+      "idx_scan": 361,
+      "n_live_tup": 2,
+      "total_size": "464 kB"
+    },
+    {
+      "relname": "notifications",
+      "seq_scan": 14,
+      "idx_scan": 71,
+      "n_live_tup": 10,
+      "total_size": "280 kB"
+    },
+    {
+      "relname": "audit_log",
+      "seq_scan": 13,
+      "idx_scan": 175,
+      "n_live_tup": 102,
+      "total_size": "912 kB"
+    },
+    {
+      "relname": "obligations",
+      "seq_scan": 9,
+      "idx_scan": 134,
+      "n_live_tup": 1,
+      "total_size": "464 kB"
+    },
+    {
+      "relname": "contract_tracking_events",
+      "seq_scan": 8,
+      "idx_scan": 249,
+      "n_live_tup": 16,
+      "total_size": "440 kB"
+    },
+    {
+      "relname": "contract_status_history",
+      "seq_scan": 8,
+      "idx_scan": 43,
+      "n_live_tup": 5,
+      "total_size": "160 kB"
+    },
+    {
+      "relname": "audit_anchors",
+      "seq_scan": 3,
+      "idx_scan": 5,
+      "n_live_tup": 1,
+      "total_size": "48 kB"
+    }
+  ],
+  "foreign_keys_without_index": [
+    {
+      "child_table": "ai_review_findings",
+      "parent_table": "users",
+      "constraint_name": "ai_review_findings_reviewed_by_fkey",
+      "child_column": "reviewed_by"
+    },
+    {
+      "child_table": "ai_review_findings",
+      "parent_table": "clauses",
+      "constraint_name": "ai_review_findings_source_clause_id_fkey",
+      "child_column": "source_clause_id"
+    },
+    {
+      "child_table": "ai_review_reports",
+      "parent_table": "contract_versions",
+      "constraint_name": "ai_review_reports_version_id_fkey",
+      "child_column": "version_id"
+    },
+    {
+      "child_table": "ai_review_reports",
+      "parent_table": "users",
+      "constraint_name": "ai_review_reports_reviewed_by_fkey",
+      "child_column": "reviewed_by"
+    },
+    {
+      "child_table": "analysis_feedback",
+      "parent_table": "contract_versions",
+      "constraint_name": "analysis_feedback_version_id_fkey",
+      "child_column": "version_id"
+    },
+    {
+      "child_table": "analysis_feedback",
+      "parent_table": "risk_findings",
+      "constraint_name": "analysis_feedback_finding_id_fkey",
+      "child_column": "finding_id"
+    },
+    {
+      "child_table": "analysis_feedback",
+      "parent_table": "users",
+      "constraint_name": "analysis_feedback_created_by_fkey",
+      "child_column": "created_by"
+    },
+    {
+      "child_table": "analysis_feedback",
+      "parent_table": "clauses",
+      "constraint_name": "analysis_feedback_clause_id_fkey",
+      "child_column": "clause_id"
+    },
+    {
+      "child_table": "approvals",
+      "parent_table": "approval_workflows",
+      "constraint_name": "approvals_workflow_id_fkey",
+      "child_column": "workflow_id"
+    },
+    {
+      "child_table": "approvals",
+      "parent_table": "users",
+      "constraint_name": "approvals_assignee_id_fkey",
+      "child_column": "assignee_id"
+    },
+    {
+      "child_table": "contracts",
+      "parent_table": "contracts",
+      "constraint_name": "contracts_parent_contract_id_fkey",
+      "child_column": "parent_contract_id"
+    },
+    {
+      "child_table": "contracts",
+      "parent_table": "contract_templates",
+      "constraint_name": "contracts_template_id_fkey",
+      "child_column": "template_id"
+    },
+    {
+      "child_table": "contract_status_history",
+      "parent_table": "users",
+      "constraint_name": "contract_status_history_changed_by_fkey",
+      "child_column": "changed_by"
+    },
+    {
+      "child_table": "contract_tracking_events",
+      "parent_table": "users",
+      "constraint_name": "contract_tracking_events_performed_by_fkey",
+      "child_column": "performed_by"
+    },
+    {
+      "child_table": "contract_versions",
+      "parent_table": "users",
+      "constraint_name": "contract_versions_created_by_fkey",
+      "child_column": "created_by"
+    },
+    {
+      "child_table": "obligations",
+      "parent_table": "clauses",
+      "constraint_name": "obligations_source_clause_id_fkey",
+      "child_column": "source_clause_id"
+    },
+    {
+      "child_table": "qa_sessions",
+      "parent_table": "users",
+      "constraint_name": "qa_sessions_user_id_fkey",
+      "child_column": "user_id"
+    },
+    {
+      "child_table": "risk_findings",
+      "parent_table": "users",
+      "constraint_name": "risk_findings_reviewed_by_fkey",
+      "child_column": "reviewed_by"
+    },
+    {
+      "child_table": "risk_findings",
+      "parent_table": "clauses",
+      "constraint_name": "risk_findings_clause_id_fkey",
+      "child_column": "clause_id"
+    }
+  ],
+  "unused_indexes": [
+    {
+      "schemaname": "public",
+      "table_name": "ai_review_findings",
+      "index_name": "uq_ai_review_finding_key",
+      "size": "192 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "audit_log",
+      "index_name": "ix_audit_hash",
+      "size": "152 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "clauses",
+      "index_name": "ix_clauses_category",
+      "size": "56 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "ai_review_reports",
+      "index_name": "uq_ai_review_contract_role",
+      "size": "40 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "ai_review_findings",
+      "index_name": "ix_ai_review_findings_finding_type",
+      "size": "40 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "ai_review_findings",
+      "index_name": "ix_ai_review_findings_human_review_status",
+      "size": "40 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "ai_review_findings",
+      "index_name": "ix_ai_review_findings_result",
+      "size": "40 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "risk_findings",
+      "index_name": "ix_risk_findings_severity",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "approvals",
+      "index_name": "ix_approvals_contract",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "approvals",
+      "index_name": "ix_approvals_due",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "obligations",
+      "index_name": "ix_obligations_status",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "audit_log",
+      "index_name": "ix_audit_action",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "audit_log",
+      "index_name": "ix_audit_resource_type",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "notifications",
+      "index_name": "ix_notifications_user",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "ai_review_reports",
+      "index_name": "ix_ai_review_reports_reviewer_role",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "ai_review_reports",
+      "index_name": "ix_ai_review_reports_status",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "risk_findings",
+      "index_name": "ix_risk_review_status",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "users",
+      "index_name": "users_email_key",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "users",
+      "index_name": "ix_users_email",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "contracts",
+      "index_name": "contracts_contract_number_key",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "contract_versions",
+      "index_name": "ix_contract_versions_sha",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "contract_versions",
+      "index_name": "ix_contract_versions_created",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "risk_findings",
+      "index_name": "ix_risk_findings_type",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "pending_contract_assignments",
+      "index_name": "ix_pending_contract_assignments_email",
+      "size": "16 kB"
+    },
+    {
+      "schemaname": "public",
+      "table_name": "pending_contract_assignments",
+      "index_name": "ix_pending_contract_assignments_resolved",
+      "size": "16 kB"
+    }
+  ],
+  "table_sizes": [
+    {
+      "table_name": "clauses",
+      "rows": 4,
+      "total_size": "10 MB",
+      "table_size": "6600 kB"
+    },
+    {
+      "table_name": "ai_review_findings",
+      "rows": 27,
+      "total_size": "2120 kB",
+      "table_size": "1552 kB"
+    },
+    {
+      "table_name": "contract_versions",
+      "rows": 1,
+      "total_size": "1672 kB",
+      "table_size": "168 kB"
+    },
+    {
+      "table_name": "audit_log",
+      "rows": 102,
+      "total_size": "912 kB",
+      "table_size": "520 kB"
+    },
+    {
+      "table_name": "obligations",
+      "rows": 1,
+      "total_size": "464 kB",
+      "table_size": "328 kB"
+    },
+    {
+      "table_name": "risk_findings",
+      "rows": 2,
+      "total_size": "464 kB",
+      "table_size": "312 kB"
+    },
+    {
+      "table_name": "contract_tracking_events",
+      "rows": 16,
+      "total_size": "440 kB",
+      "table_size": "192 kB"
+    },
+    {
+      "table_name": "ai_review_reports",
+      "rows": 4,
+      "total_size": "424 kB",
+      "table_size": "264 kB"
+    },
+    {
+      "table_name": "contracts",
+      "rows": 89,
+      "total_size": "328 kB",
+      "table_size": "64 kB"
+    },
+    {
+      "table_name": "notifications",
+      "rows": 10,
+      "total_size": "280 kB",
+      "table_size": "160 kB"
+    },
+    {
+      "table_name": "contract_status_history",
+      "rows": 5,
+      "total_size": "160 kB",
+      "table_size": "64 kB"
+    },
+    {
+      "table_name": "users",
+      "rows": 12,
+      "total_size": "112 kB",
+      "table_size": "8192 bytes"
+    },
+    {
+      "table_name": "pending_contract_assignments",
+      "rows": 0,
+      "total_size": "112 kB",
+      "table_size": "8192 bytes"
+    },
+    {
+      "table_name": "risk_playbook_policies",
+      "rows": 0,
+      "total_size": "80 kB",
+      "table_size": "8192 bytes"
+    },
+    {
+      "table_name": "approvals",
+      "rows": 4,
+      "total_size": "64 kB",
+      "table_size": "8192 bytes"
+    }
+  ],
+  "connections": [
+    {
+      "active_connections": 6,
+      "max_connections": 100,
+      "idle_in_transaction": 0
+    }
+  ],
+  "slow_statements": [
+    {
+      "error": "relation \"pg_stat_statements\" does not exist\nLINE 6: FROM pg_stat_statements\n             ^\n"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "medium",
+      "table": "ai_review_findings",
+      "issue": "foreign key without a leading index",
+      "detail": "reviewed_by -> users"
+    },
+    {
+      "severity": "medium",
+      "table": "ai_review_findings",
+      "issue": "foreign key without a leading index",
+      "detail": "source_clause_id -> clauses"
+    },
+    {
+      "severity": "medium",
+      "table": "ai_review_reports",
+      "issue": "foreign key without a leading index",
+      "detail": "version_id -> contract_versions"
+    },
+    {
+      "severity": "medium",
+      "table": "ai_review_reports",
+      "issue": "foreign key without a leading index",
+      "detail": "reviewed_by -> users"
+    },
+    {
+      "severity": "medium",
+      "table": "analysis_feedback",
+      "issue": "foreign key without a leading index",
+      "detail": "version_id -> contract_versions"
+    },
+    {
+      "severity": "medium",
+      "table": "analysis_feedback",
+      "issue": "foreign key without a leading index",
+      "detail": "finding_id -> risk_findings"
+    },
+    {
+      "severity": "medium",
+      "table": "analysis_feedback",
+      "issue": "foreign key without a leading index",
+      "detail": "created_by -> users"
+    },
+    {
+      "severity": "medium",
+      "table": "analysis_feedback",
+      "issue": "foreign key without a leading index",
+      "detail": "clause_id -> clauses"
+    },
+    {
+      "severity": "medium",
+      "table": "approvals",
+      "issue": "foreign key without a leading index",
+      "detail": "workflow_id -> approval_workflows"
+    },
+    {
+      "severity": "medium",
+      "table": "approvals",
+      "issue": "foreign key without a leading index",
+      "detail": "assignee_id -> users"
+    },
+    {
+      "severity": "medium",
+      "table": "contracts",
+      "issue": "foreign key without a leading index",
+      "detail": "parent_contract_id -> contracts"
+    },
+    {
+      "severity": "medium",
+      "table": "contracts",
+      "issue": "foreign key without a leading index",
+      "detail": "template_id -> contract_templates"
+    },
+    {
+      "severity": "medium",
+      "table": "contract_status_history",
+      "issue": "foreign key without a leading index",
+      "detail": "changed_by -> users"
+    },
+    {
+      "severity": "medium",
+      "table": "contract_tracking_events",
+      "issue": "foreign key without a leading index",
+      "detail": "performed_by -> users"
+    },
+    {
+      "severity": "medium",
+      "table": "contract_versions",
+      "issue": "foreign key without a leading index",
+      "detail": "created_by -> users"
+    },
+    {
+      "severity": "medium",
+      "table": "obligations",
+      "issue": "foreign key without a leading index",
+      "detail": "source_clause_id -> clauses"
+    },
+    {
+      "severity": "medium",
+      "table": "qa_sessions",
+      "issue": "foreign key without a leading index",
+      "detail": "user_id -> users"
+    },
+    {
+      "severity": "medium",
+      "table": "risk_findings",
+      "issue": "foreign key without a leading index",
+      "detail": "reviewed_by -> users"
+    },
+    {
+      "severity": "medium",
+      "table": "risk_findings",
+      "issue": "foreign key without a leading index",
+      "detail": "clause_id -> clauses"
+    },
+    {
+      "severity": "info",
+      "table": "pg_stat_activity",
+      "issue": "connection usage",
+      "detail": "6/100 connections, 0 idle in transaction"
+    }
+  ]
+}

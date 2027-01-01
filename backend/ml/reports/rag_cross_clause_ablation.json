@@ -1,0 +1,3542 @@
+{
+  "generated_at": "2026-12-09T19:14:31.267082+00:00",
+  "task": "Ablation of query decomposition + coverage-aware merge on the 40 cross-clause questions, contract-scoped, top_k = 8.",
+  "protocol": {
+    "corpus_clauses": 4438,
+    "top_k": 8,
+    "scope": "the gold contract only",
+    "arms": {
+      "off": "whole question only",
+      "balanced": "one slot per component, then round-robin",
+      "append": "whole-question ranking first, one result per uncovered component appended"
+    },
+    "same_process": true,
+    "deterministic": "no sampling; every question is run in both arms"
+  },
+  "retrieval_only_latency": {
+    "samples": 10,
+    "median_ms": 24.2,
+    "note": "answer_question adds query embedding, merge and answer generation"
+  },
+  "summary": {
+    "off": {
+      "questions": 40,
+      "exact_both_clauses": 0.25,
+      "exact_at_least_one": 0.7,
+      "category_both_clauses": 0.775,
+      "category_at_least_one": 0.95,
+      "decomposition_triggered": 0,
+      "latency_ms_median": 20.9
+    },
+    "balanced": {
+      "questions": 40,
+      "exact_both_clauses": 0.25,
+      "exact_at_least_one": 0.75,
+      "category_both_clauses": 0.675,
+      "category_at_least_one": 0.975,
+      "decomposition_triggered": 40,
+      "latency_ms_median": 57.2
+    },
+    "append": {
+      "questions": 40,
+      "exact_both_clauses": 0.25,
+      "exact_at_least_one": 0.7,
+      "category_both_clauses": 0.775,
+      "category_at_least_one": 0.95,
+      "decomposition_triggered": 40,
+      "latency_ms_median": 57.4
+    }
+  },
+  "rows": {
+    "off": [
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "39e5792e-e4b6-4160-b2ea-af193faa0b06",
+          "cef8e029-dd1a-496a-bfeb-323f83e9e481"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "3dc05f15-5555-4cd7-9660-1d3bd5519e5c",
+          "39e5792e-e4b6-4160-b2ea-af193faa0b06",
+          "dad67a92-bca8-4807-a892-4c9630d8c839",
+          "9ff0bc4b-d766-4ae3-b0db-ed01dd5c24e1",
+          "246b6720-6461-4931-a428-6685a28e8f20",
+          "2c30c951-e30b-4ac9-bf41-4625a3398c18",
+          "cef8e029-dd1a-496a-bfeb-323f83e9e481",
+          "9abfc00d-0913-4356-af87-53a1203be80d"
+        ],
+        "components": [],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 18.2
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "720babac-3d6d-4fb2-a7e7-d2f4302a94ef",
+          "878bc500-9525-435d-9723-ded150eb8ada"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "c3e83df0-28d2-4b42-a62a-2d59379cfe01",
+          "586326b6-1523-47bd-9421-6a0fe7c90a6c",
+          "6e8ae6ce-2637-400b-826a-c41e6bd58adb",
+          "5575fb18-04ca-4212-9ada-11b48d641b36",
+          "6416ae7f-e5c0-4c1a-8048-174dddbfb75d",
+          "86db1b3f-1860-451c-9fcc-7b642f58c48a",
+          "2137ee94-62a8-4f5e-834b-866005c276b4",
+          "2bd45496-3e25-4576-be57-1ab13f9387d6"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 172.4
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "7ee4cf33-d5ef-49fe-b60a-ddd469d348e1",
+          "dea006cc-e22c-4d00-9806-535c987da205"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "71cb8450-ba87-423e-bbaa-48213ddce69b",
+          "dea006cc-e22c-4d00-9806-535c987da205",
+          "60ea5171-7c5a-4142-aabf-6da61189cc2d",
+          "fd7ab4b8-facd-4d04-bc61-15798fd28cba",
+          "be2f3185-2c4e-425d-b72d-1809cb4325b9",
+          "a7454d9d-1a61-4dfe-b1ee-09cbfbd16423",
+          "7ee4cf33-d5ef-49fe-b60a-ddd469d348e1",
+          "3630ff4c-0ab0-4892-8dea-a0ac54ec9c53"
+        ],
+        "components": [],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 12.4
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "66e6f071-d6bc-4d96-8a12-5eb6e5e04071",
+          "c984c63b-cae3-4b99-8704-bdc08ab95aac"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "80f42562-5bf3-463a-bb40-3af0ae7896f5",
+          "473a7a00-b416-476f-b0f7-40f8188e4152",
+          "13575e6d-149f-405f-8121-8cf73edfcdbc",
+          "7fda258d-5b4d-4cf2-992a-b027a78c2561",
+          "3f4cbda7-09a8-4c0a-bc1d-c5141a7c1412",
+          "80386c1b-07f2-45f0-8f94-ee6f713ec0d5",
+          "b0d48c4f-7787-4bee-80bb-b374694393f9",
+          "c836ce9a-a78e-44ee-9ea3-8fc09e3fbab8"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 115.9
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "0e397df1-3da4-4d5e-b276-1200f3f4eef2",
+          "a8db0537-84a7-4bee-8e84-eff90101d934"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "a8db0537-84a7-4bee-8e84-eff90101d934",
+          "6de9e00d-0c19-4e06-8c3c-7bfd65aa3b67",
+          "958de60e-58c5-41eb-b94d-976eec1348bf",
+          "8bff57d0-9ec6-4ffa-9460-c63a762653a0",
+          "639bc88e-ea7f-4374-8028-2f8720ff0da5",
+          "5363e6df-965f-46d8-a2ce-b247d18adb70",
+          "f90af5fb-448d-49bd-8263-bfbf905d7201",
+          "3f68c6bb-80e3-4c81-960a-6dade226134e"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 135.5
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "9f4618d1-eeb3-47ee-a1ae-0ac1476a4f3e",
+          "fa30c897-76c2-45f9-8c82-1273e3d2701f"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "2648e118-b346-478c-8647-1cd037286583",
+          "6ca0cca3-12d9-482d-9e62-dca28a12e6bd",
+          "b253c247-26f6-4de9-bff2-a57786588155",
+          "38e9efcd-605c-4b6a-bd43-ccdce27ebdda",
+          "04a51916-8303-4931-8ee0-23b83552ea08",
+          "46175041-8f7b-4194-b6e3-6bd9e70c6fde",
+          "8ad2ed1d-f827-4ce9-8d01-25d0930624cb",
+          "4f73d53c-e9c6-44da-965c-d0d93a4f2a60"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 153.8
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "068b71d7-5cbe-4b0f-b8b9-cee503b76701",
+          "821c4111-c120-4056-b847-6c8120264a53"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "7624b536-2567-44a2-a359-cb81075e2ff4",
+          "85e4c1f6-cc33-486a-9e69-e8bf34e54a52",
+          "821c4111-c120-4056-b847-6c8120264a53",
+          "7b21012e-d5bb-429a-95a5-a5787c01b645",
+          "4fd41868-2bb8-4d0b-9c10-66277d5e1bb1",
+          "2759ec2c-2dc1-4b14-af48-85ae2d5aff44",
+          "e5b97eac-3c23-49cf-89d1-9bbe9404e595",
+          "60fae6de-0db3-49da-9251-7e776e9e31bd"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 23.1
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "061cddd2-71b3-4973-bab7-56e44ca93093",
+          "1851f9cb-e6f4-484c-a0bb-13055658da4b"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "50743549-4619-41ea-8486-6680aca05fe6",
+          "1851f9cb-e6f4-484c-a0bb-13055658da4b",
+          "93ee6596-bba7-4866-a7a7-14858f6f712b",
+          "a97a02f4-dc44-4fa9-a4a6-8bb9d53f4beb",
+          "ccd74482-c78b-4c97-b58a-dda73570e9d4",
+          "6ecf9c57-2bbf-40e2-87b9-04b5209315b7",
+          "ef50488c-9012-47c7-88e2-df95f625edf7",
+          "c60ece63-021d-4196-988d-7c273edb6f7f"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 27.3
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "4fdeb74f-f288-493e-9d0d-e91e82036ae4",
+          "5c0fb650-eb20-43e1-a4b3-06a5c9e8dd73"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "56bb8083-8a4c-4f53-a3b5-3f4dfdf0d721",
+          "5c0fb650-eb20-43e1-a4b3-06a5c9e8dd73",
+          "e7304ccd-f952-48c3-b616-d2164c30f31f",
+          "4fdeb74f-f288-493e-9d0d-e91e82036ae4",
+          "9d50c57e-6306-47a1-9f91-49062adab735",
+          "e5e233a7-d059-43d5-bde2-80e35ff875b2",
+          "be1b87e0-ebd1-4868-a033-cc169d849eba",
+          "9f3fb596-bef6-4f85-a847-970900eafe11"
+        ],
+        "components": [],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 12.9
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "2f430b7e-1ce2-405a-8b3d-299490ea6a0a",
+          "4fd6e415-d0a7-4d0d-8c84-ad0ce954887b"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "d8227ccf-a3bc-43fa-8253-fb6150cdf8bd",
+          "676a3539-14b0-4721-877f-5b33b11c37ef",
+          "0a327849-84a7-409b-b520-49a56de7eea8",
+          "d404cc74-080f-4b37-a1a0-388a22f5f7c8",
+          "f23194d0-693c-42bd-98b8-54185ab868f0",
+          "3fb46517-548b-4824-be50-20fd3a9307a9",
+          "2f430b7e-1ce2-405a-8b3d-299490ea6a0a",
+          "16f1dfbf-9365-484e-8c7e-448222b4cb14"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 26.6
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "afa32629-0a42-4372-91c3-a278a447665e",
+          "e983c927-9b1e-4da0-a0c6-bc64c2726eda"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "373faafe-0b4b-44e8-a4d9-919a5e7495f7",
+          "2b296697-e362-496e-a953-3c312e2bd770",
+          "dc3270b8-a7bd-4e95-ada1-d0870396ece8",
+          "f4c3f4cd-c4f9-4507-8baf-eb1976c9e33a",
+          "e983c927-9b1e-4da0-a0c6-bc64c2726eda",
+          "62285e41-a40c-4214-8cab-b38c6063d68f",
+          "a1144676-7f76-49db-8d17-cf106d866ef5",
+          "90afb32a-0f44-43b2-9709-6a57cdd729b1"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 39.9
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "20ef6ddb-829b-4be0-9794-73dbda995aed",
+          "bfa59a0e-7624-437e-b2ec-517df8a2383a"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "bfa59a0e-7624-437e-b2ec-517df8a2383a",
+          "68f36536-06cf-48c4-aff5-3a1ed85776c6",
+          "a9cfd65a-8278-4517-b1f0-7aeae8717983",
+          "20ef6ddb-829b-4be0-9794-73dbda995aed",
+          "9b06c843-ed6c-4ad9-a4e6-d90f5a2bd260",
+          "6492801b-ef20-4a5e-8f1e-1951f5edaec1",
+          "dce47dda-fd46-46b0-8faf-7020624bd708",
+          "9e7b39ad-e07e-4a0f-bf67-0fb3d78468d1"
+        ],
+        "components": [],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 8.6
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "1712f757-8d55-4a5e-9536-377068ac3ae6",
+          "9eb54709-ea7e-4c01-9b3a-69cb346667b8"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "1712f757-8d55-4a5e-9536-377068ac3ae6",
+          "68e111f5-030c-4d3d-aea7-aa7d57e7e4a7",
+          "c9ecd28c-f519-4828-bbb0-b4b9529f7703",
+          "9eb54709-ea7e-4c01-9b3a-69cb346667b8",
+          "15a8fb05-249c-4b9c-bbba-e193de86df8f",
+          "72a6e31f-ccac-46cf-9238-16d1e2683343",
+          "724c8755-5e31-41d2-9d1a-54076373ddf8",
+          "dd9a313b-83e5-4661-8dd4-0be638985f44"
+        ],
+        "components": [],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 10.1
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "3ca58b0c-b61a-45f1-ae63-934e562fb48f",
+          "65102492-9ab9-42ee-982e-63fe0efd8f39"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "a034975a-4233-4a3f-a2b7-50f40693d424",
+          "5dc93f43-0443-475e-82d1-162b903cd4e3",
+          "98def182-ad0f-4653-943f-bdb612fc6dc5",
+          "93d31f1c-17c2-496c-b9e0-2f1a4050bc32",
+          "7b500f21-8286-4ab3-9f95-bf6066d142ea",
+          "bab2ea04-d8df-410d-99a2-9ebfadc2644f",
+          "acfa4ca7-7b6c-45ac-9a9b-8ef95181863c",
+          "65102492-9ab9-42ee-982e-63fe0efd8f39"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 28.6
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "0205e1ba-f63b-4122-a6e0-02f1002bffc1",
+          "bad3926c-52c7-494a-ad2f-8e33d50daa0f"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "172c3d48-876f-47d7-92e5-ea44835d17fa",
+          "5628b193-b9fc-44d7-9316-747b0e25bd24",
+          "52ee3d68-3675-461a-a816-660b75c03cd7",
+          "49bf1771-5895-4864-836a-b58f145f2d8c",
+          "fb41df62-4631-47a6-9587-a9bb28049f58",
+          "90ec0673-085e-497f-90d9-521b3b0ad681",
+          "fb5fc1a6-e544-415a-bca1-a1390e50e0f6",
+          "fee091d0-2a6e-4b04-a90a-701cf51224db"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 58.3
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "a8d7c783-b754-4c79-840d-0545faaf9df3",
+          "f9b390d6-c974-4e3b-a830-85aa52efe814"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "0f3974cd-6fcb-4913-b36f-c272fd3ef3e7",
+          "5d107b86-0702-43f2-8318-5d6153c14896",
+          "ba46e5fd-068d-40a9-bd2b-025643544019",
+          "4845b746-96d7-44b2-a93f-d793587bcf5c",
+          "194b791b-4150-4ce2-9b13-7059dd97551a",
+          "01b4b169-cb20-4ac0-b004-b8984ebda0e5",
+          "a8d7c783-b754-4c79-840d-0545faaf9df3",
+          "d59b33a4-1fc6-4661-8790-90a0b8d73a42"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 33.8
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "202dd9c0-f6f1-4cc6-b278-3685485f11be",
+          "3bba7448-e8c6-4521-8dc7-85436d9e2c69"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "14b85a00-9899-4cf8-a770-eab1b36a5670",
+          "6fd31361-eff0-4d93-ac7d-c39227d1859f",
+          "4f4dd3dd-6f3b-4a24-8874-5dc0183261d0",
+          "ad558310-92f9-4cfb-bf94-4cb7e7e1d8f0",
+          "2b1de65a-0fc8-4dbc-9a64-bfa7bc3f4e62",
+          "592f3ed5-1cf4-463f-8f31-ce9b6f723909",
+          "d86a7f89-473c-4c29-ad50-d4ef51a5bb18",
+          "f3da6842-4955-4c27-9e63-322898ec8db4"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 75.6
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "891321c9-7523-442c-b93b-d8ad1eca6b7b",
+          "b3490275-a57a-43de-a5cc-64a6f3a38278"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "53fd2256-36b5-4632-ac6c-50c50b2a82d4",
+          "b3490275-a57a-43de-a5cc-64a6f3a38278",
+          "d6b6eb53-600c-49e2-98d9-fc0764451416",
+          "d1a45823-2d68-460f-87c3-b3149e078ff7",
+          "28ea1d94-7501-43ba-826e-12aff25e017b",
+          "20911b3d-28cf-4c7d-b25a-311dad0794ec",
+          "54778c37-14b4-42ea-9328-910065b71b68",
+          "891321c9-7523-442c-b93b-d8ad1eca6b7b"
+        ],
+        "components": [],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 27.3
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "c978a8cf-d41b-4d09-9c38-76c91e30781d",
+          "f7ed7fc3-555d-4054-be36-696fef8aaf48"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "0cc875a3-60c1-4fc7-96eb-2e3b21bd776c",
+          "c978a8cf-d41b-4d09-9c38-76c91e30781d",
+          "8d352312-c06f-4b8b-b56b-abbd6dbf98a8",
+          "bf8eb7d7-1d27-446a-8969-9a36938c81c7",
+          "f7ed7fc3-555d-4054-be36-696fef8aaf48",
+          "e236b6e2-c6f6-41c1-8098-20734ba3aa6f",
+          "a5e0fd2c-677a-491c-8a1d-154d9ea10bb0",
+          "ceef256c-772a-4708-b962-be386d4d72a2"
+        ],
+        "components": [],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 26.5
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "5a407c52-6003-422a-ba8f-37b61d110f8c",
+          "aef84773-9b40-41e1-acab-86b582f694c1"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "7ab52801-2abd-42c5-b7df-fa56be13048f",
+          "5cb61507-52b2-40e2-9d84-e39a1f6d9ff4",
+          "79fdccdc-ba6b-4b9f-9d05-0f2f97507e73",
+          "570e35b5-0e2c-4c20-b494-22c1918906ff",
+          "d9a15916-2f8e-46f7-85b7-7e09710ac8e9",
+          "388e9ed1-bae2-49a2-83c1-3c443772774b",
+          "4168a586-95ad-4e68-a0a6-fa32f46b11ec",
+          "02fc01a2-b2b1-448e-a25e-8d758851cd44"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 76.5
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "02498e47-d7c9-4816-8b58-5f28384eb7b1",
+          "b5a60865-491c-4616-808a-c702e52f98a7"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "a525138c-cda5-4be4-9b15-fb8868a035d0",
+          "8f53c998-42fd-4f63-81e5-6e6ab452ac4a",
+          "ee63a1ca-078d-4ee3-b65b-180c44702c5a",
+          "14c2b920-897c-49e5-ac3e-66d22f4d1ea4",
+          "55d80f51-d220-4ece-8c6f-554606de3c0f",
+          "73f3136c-b45e-43b4-ad47-4cf57d636aae",
+          "9a420a19-d97a-4231-ae06-c9a55bc4a651",
+          "aadcde3c-5b6a-4659-bcf7-f422f15e3201"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 86.4
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "249f321c-a509-47a2-83c7-c35ca95dc9a4",
+          "7e683208-b003-498e-8edb-751b74ef1638"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "547a68c1-ee24-47ba-9990-b3bdc7f42c19",
+          "61cd1e64-0d86-43e2-8e18-748cf3f7e05e",
+          "e08c57e8-e384-402d-80c5-9ef84a580572",
+          "fa458c7b-8cd8-432f-8713-ec9292f3649a",
+          "5d3999ce-a6af-4eac-88ed-9f99b6448d23",
+          "f945ec49-e404-4bad-8507-cb8e8adac94b",
+          "a9703b05-c29c-4b27-af44-baa90f546e2f",
+          "6a130c67-f4d2-4c9c-bc33-3b7bed08bf3b"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": false,
+        "category_one": false,
+        "latency_ms": 12.4
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "5b919aa1-a8dd-4fa7-9490-eb5c1402bc40",
+          "92b3d016-7903-4c72-9949-abbc65115cd6"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "13b2f839-1086-4aec-a248-232590b29bf8",
+          "5b919aa1-a8dd-4fa7-9490-eb5c1402bc40",
+          "d416b607-f58a-4e63-b03f-58781917a5de",
+          "ee5632eb-fa60-4732-9aa4-be16bea46f87",
+          "b09e26ea-872b-4050-99be-dfc7d38834d7",
+          "98b8db52-9975-4200-8289-58f437d9c25a",
+          "abd86c98-ed55-4a76-9b02-901296ba1506",
+          "084394a5-dd93-4d4d-97f9-befbac3e0421"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 11.8
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "46b01217-9f5d-48fb-bbb2-cbc183c401de",
+          "84e5bad5-aef9-40cb-a16a-193f4bdac7ef"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "16744abb-45f7-478a-adab-446eee1dc2f0",
+          "101d9d0b-0a6d-4449-ab81-36e6c2227619",
+          "b252858d-2df2-49e3-9110-9bb9721e4255",
+          "2bf8c1e1-d81c-4c93-a74f-2684815d231a",
+          "0c24d1e7-2a59-4693-a2e9-895bc132595f",
+          "36704e6a-25aa-49c3-983e-25b918897799",
+          "889c6dfd-e5ac-4171-9066-c3fb0b36bb81",
+          "cf84cbb1-7700-4207-a171-ce4b1c8c8c7a"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 22.4
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "3908c0d8-ec23-4cbc-9293-302cae32df1d",
+          "bec9c2ec-79b2-4601-8f2b-88543456facf"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "1e2de81b-65b5-45bc-93d8-86ca79fad4f2",
+          "8068a771-f5ba-4f80-88df-a6b27f93ee31",
+          "3908c0d8-ec23-4cbc-9293-302cae32df1d",
+          "a292a761-816c-4234-bffb-ecd9b773396d",
+          "94db074a-556a-49b8-8857-f95463200913",
+          "e42909e6-64ab-4d49-a372-4a69f1fe8e2b",
+          "9c6b9730-2b16-450b-ad4b-7c9b59965e70",
+          "820e3e60-9dd7-4dfb-82dc-3d1b758f1101"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 323.6
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "372fe1ed-aaba-4664-a47d-c0b610ef566d",
+          "92fd2030-d631-48ac-99e0-ab387a5146d6"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "372fe1ed-aaba-4664-a47d-c0b610ef566d",
+          "2259b5c0-fe1f-420b-b145-42072fa11cef",
+          "8c90e8d7-1134-4ab4-879a-8a2a095c36a7",
+          "bfff010d-114b-46ea-ba3d-9db78bb04f4e",
+          "92fd2030-d631-48ac-99e0-ab387a5146d6",
+          "36cd35cb-1681-43fd-b7bd-3bcc17167d03",
+          "ee5a0b11-c047-4da6-9925-5aff2b4bf729",
+          "f31d13a1-0165-402e-80cc-3132954461e0"
+        ],
+        "components": [],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 13.8
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "35e74279-15cc-43e9-90ef-f0b20a02520a",
+          "a35c8576-811b-4e38-a385-890a5f5bdc0a"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "0be7cdb8-6717-4e4a-a9ae-ca2103a167db",
+          "35e74279-15cc-43e9-90ef-f0b20a02520a",
+          "5df3e2d5-12a2-4374-bfb4-855536df74b3",
+          "0c69b438-fdda-4cff-97f5-5feacabea96c",
+          "1b386ecb-2ab6-4b79-83fe-6547081d6f5a",
+          "4613ecda-222c-4023-9e26-e251e38d8069",
+          "68136eec-dd38-414a-a391-df7280c3a7f5",
+          "3bcebc77-aea8-4c8d-b780-69da30f7f493"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 11.3
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "77fcd92e-1bf1-4f9b-a209-6d649755bf66",
+          "e26f085c-403f-4453-aa11-34262b06c538"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "97a93afc-d51c-4eb4-b9bb-6a5814d87d37",
+          "77fcd92e-1bf1-4f9b-a209-6d649755bf66",
+          "e26f085c-403f-4453-aa11-34262b06c538",
+          "804e9c06-8c40-4639-bfd9-185195233593",
+          "6d8fe5f9-c3ba-4ecb-846b-05806565f58c",
+          "f3aa634a-f4f7-48e5-aac8-6c36820689c1",
+          "126edee5-dabe-461c-a981-0a231ec7c9b5",
+          "241d23bc-4254-4d7b-b9ac-3a1e16fb6f59"
+        ],
+        "components": [],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 12.7
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "76029332-894d-47dd-aa07-e27dd7fbcefd",
+          "99339719-1f84-4f2a-ba0a-3eaf4a1f30f0"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "78c22011-7109-48b0-858f-2afe01fd7e5f",
+          "8a1014e0-8e55-44a0-a436-af6fbf898c7d",
+          "f2813634-280b-421b-b878-4f468f13b86c",
+          "f57a6b42-fcd5-42d8-a9b4-34ffdffc1f0d",
+          "99339719-1f84-4f2a-ba0a-3eaf4a1f30f0",
+          "78f87985-ea5e-4b75-ab56-4ce480315baa",
+          "21858659-c681-4869-8961-f36b119692d2",
+          "92a8f979-41d7-41b4-bd33-7ba3a146391c"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 24.8
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "0b081b2e-f554-4671-b1a5-58fd6ac3c8be",
+          "b1806c69-b444-4e72-bf2a-72c6f161bc43"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "5526c773-e337-42bc-991d-f818524eb791",
+          "1fbef0e8-5f13-4dbe-83ec-5d8bd94b167c",
+          "7ebbff68-fb82-477b-ab96-acd112f9d9c4",
+          "633e5ded-939a-40f9-a6f9-62dfd21c96c0",
+          "7ae02727-45e3-433c-b967-4b9fce8787cb",
+          "6c6165e2-1ea7-42fd-a7c4-cc01655914cc",
+          "390f8cc9-6a2b-48e0-8979-c8a86ff76af4",
+          "1a1137d8-849d-4e90-8910-04a564208c07"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 22.9
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "644a9aa7-2530-4a8e-92cd-09973df1e8d3",
+          "726f1eb1-64ae-46c4-84c4-381d0d3bff52"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "726f1eb1-64ae-46c4-84c4-381d0d3bff52",
+          "d2c688e7-7094-49d0-bee6-e320f0a1de6a",
+          "a377a9e3-d0ea-433d-95b3-af0f234793c6",
+          "35618fe4-3a1c-475c-bc70-6f2b2683a165",
+          "981c32ec-fae6-4f5e-bc20-0685700f7487",
+          "a53f43d4-62bb-461e-8af6-34115947b890",
+          "a0d95a1e-378e-4b72-ad99-cbf83ea2356e",
+          "2d2cb29b-0386-4cd2-aa8f-11c97e227443"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 10.2
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "5adc0e78-d8e3-4d53-b5fa-264e5b45bfa1",
+          "d8c1ed3c-7e72-40d4-b886-a13f5e03de8a"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "4219e9e1-9f89-4586-b79d-9675eeebf044",
+          "5adc0e78-d8e3-4d53-b5fa-264e5b45bfa1",
+          "d8c1ed3c-7e72-40d4-b886-a13f5e03de8a",
+          "be920a55-35be-485e-bea8-c1f7d2c781a0",
+          "704f418a-558c-44be-93ab-c9bf86999c27",
+          "20f3049f-1e51-4d2a-bfae-e63ac39b6809",
+          "ec4018af-dc6f-456d-b189-904a22e1356b",
+          "6dd7583f-37c4-4b11-8f06-d85a082566a9"
+        ],
+        "components": [],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 12.7
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "712221d2-e5a5-4f38-a093-7e089a821929",
+          "f2d5fa13-9adb-4195-a98b-6591b6cdcb59"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "956d8f25-2061-4d4f-96ac-32b97a737fd6",
+          "5ebc9b1c-3e6d-4be0-bf86-7cffcc986635",
+          "be861b59-ff83-4718-bd20-3c0f35017bd4",
+          "d36e8f17-e699-440b-a392-97080091104b",
+          "d3bd0367-e26a-4d3e-83d0-17a85282b257",
+          "7507baaa-e940-4dda-8e69-3bc070f14786",
+          "0c0f263c-d435-433e-a2d3-3926df6e43b1",
+          "e575a23a-dc62-4fb7-99bf-ed067bed6f96"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 19.4
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "2e916539-1402-46d6-8ec1-014e12b0a7fb",
+          "f3afd3d4-d3cf-4098-9154-e74f49c9ea2a"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "f3afd3d4-d3cf-4098-9154-e74f49c9ea2a",
+          "3a01a7cc-ebc7-4a3d-b13c-d44a0022dbe8",
+          "db6c66cd-7fd7-4d24-a8dc-ef2ecb8b69b7",
+          "7cc78b91-2f4e-4418-a54a-bf825cc53faf",
+          "c8091b6d-180f-4d6c-acf5-b9fc712bd085",
+          "674c3693-501e-4100-8b4f-2d2290000fd1",
+          "bfc77345-3cb6-451d-b95d-ecc4ec6ac5bb",
+          "080917c3-f858-450a-99f8-b2b3f22f66ec"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 8.8
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "d580092c-807d-4cb7-812d-799b02421b38",
+          "f41ea291-2698-47a9-925f-92a5a71fa20b"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "9419e988-13b2-4492-8b8a-ea13fea22900",
+          "f409e0c3-127e-4ad2-a7e6-32587a30efae",
+          "d580092c-807d-4cb7-812d-799b02421b38",
+          "3b3adee3-5c89-4bd8-9e79-d7be003b9b76",
+          "6cf318f4-b035-4e34-bfd0-964835f35aa3",
+          "7246eeab-0b47-4eba-b9cb-f4ab04f3c207",
+          "f8842f82-373e-4f9e-a98c-3eabb3531463",
+          "1a0aa3db-e8d2-43b1-8271-eadc1e1b2521"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 9.2
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "d3e2706c-fd75-4f32-8f98-121fe357613d",
+          "fcc5fab5-c2b5-41d0-9994-7b8d479c48d6"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "d3e2706c-fd75-4f32-8f98-121fe357613d",
+          "576e8a8a-1ec9-451d-9178-2eae3539aa0e",
+          "562cbdb3-1483-4fb4-a001-36affea7eb5e",
+          "6a576549-7d15-4d07-a45d-bbe87380d6a5",
+          "181c9694-518a-49a4-9223-51470d5eb630",
+          "5e603e94-7bc0-478c-9d8a-db75bd8036e3",
+          "05f2915f-d9df-44c9-9538-0a12a1f9f52c",
+          "ee723c33-372c-4f31-8aca-d12692a28e8d"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 11.5
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "2e2db141-ba1a-4f6e-b7af-3a68a961b85d",
+          "77615b00-6818-4b4f-8c8b-d4805f735d03"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "9918caa7-11d4-4d07-ac35-acd52a9c8baa",
+          "487a7a11-401c-4ade-aded-c36387e7babd",
+          "61369e1e-87a3-4576-a0df-275161308eb7",
+          "6cf6f014-cf2c-4535-88d8-598456dbfd8d",
+          "68a0286f-67b1-45f7-beda-5f49c59081d1",
+          "2e2db141-ba1a-4f6e-b7af-3a68a961b85d",
+          "5cc40eac-7d11-4f9b-bb09-5b06e926b3ad",
+          "55f74250-4afb-4759-bcd3-288f6d0a363c"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 18.4
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "4dee5b17-5e76-4558-a01d-8e27709ffc22",
+          "5a1ce67a-17c4-4c42-9d4f-5af16de273c6"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "4dee5b17-5e76-4558-a01d-8e27709ffc22",
+          "2b874f2a-01b1-4bb7-b55a-3964ea3479bc",
+          "12d8b851-dcea-4687-86de-22300b16c807",
+          "1eed2651-c343-4321-a77b-78bd81417f1a",
+          "7dc6d643-47cf-4ace-a620-de2bebc0f438",
+          "d65a6a4e-a30f-416a-bab4-282889dc7a12",
+          "c23116cc-c928-4abe-bfda-5ba15aa7e44c",
+          "ee4040f5-9a29-4ead-9857-7378d5a2811c"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 12.8
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "b03e6b71-0b47-43a9-bb28-5f722abca487",
+          "fca1021d-837e-43ac-9d8c-3dd434d343c0"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "14eeb985-0a5f-456d-a556-b5c8d430894c",
+          "8164aea4-38c7-440b-99ca-03f82085b73c",
+          "90e1ebe0-c3a4-4de0-b250-e7c95550ad5b",
+          "6941f995-dc62-40eb-b7de-6057f711dac6",
+          "3c22d7f6-e66b-497c-8eb3-880492ae6246",
+          "05e0b986-e7c9-4276-9174-4c386005d76b",
+          "10bed738-6644-4d39-9211-555ec4c67a67",
+          "73cc2165-58c5-4032-8e24-2261239e241c"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": false,
+        "category_one": false,
+        "latency_ms": 18.0
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "cd2f2a9f-08cd-4a7b-945d-3f078b0f6fd9",
+          "e1a0f525-740d-4ad2-ac0e-fabe2a606963"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "1c4e81bd-5ab7-4bfe-a2d8-e642dc80f253",
+          "b5178573-ad0a-40a9-a653-40dfa1f3f71a",
+          "a2ae2ed3-fe0b-4d3a-a135-1dfe289931d6",
+          "6da02689-e1c6-4cf6-8856-cc46aaa319cf",
+          "cd2f2a9f-08cd-4a7b-945d-3f078b0f6fd9",
+          "50765d71-77a9-4881-a25c-0014fea62bb7",
+          "40242e0a-ac7c-4b82-a28c-c5c91100d842",
+          "b126dad4-d787-44ea-8f77-7dd5d0c723db"
+        ],
+        "components": [],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 18.7
+      }
+    ],
+    "balanced": [
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "39e5792e-e4b6-4160-b2ea-af193faa0b06",
+          "cef8e029-dd1a-496a-bfeb-323f83e9e481"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "dad67a92-bca8-4807-a892-4c9630d8c839",
+          "3dc05f15-5555-4cd7-9660-1d3bd5519e5c",
+          "9ff0bc4b-d766-4ae3-b0db-ed01dd5c24e1",
+          "39e5792e-e4b6-4160-b2ea-af193faa0b06",
+          "2c30c951-e30b-4ac9-bf41-4625a3398c18",
+          "246b6720-6461-4931-a428-6685a28e8f20",
+          "cef8e029-dd1a-496a-bfeb-323f83e9e481",
+          "9abfc00d-0913-4356-af87-53a1203be80d"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 30.5
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "720babac-3d6d-4fb2-a7e7-d2f4302a94ef",
+          "878bc500-9525-435d-9723-ded150eb8ada"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "586326b6-1523-47bd-9421-6a0fe7c90a6c",
+          "c3e83df0-28d2-4b42-a62a-2d59379cfe01",
+          "75e60e40-2d24-4f6a-99d5-8c041cff09ba",
+          "12b9fa6d-82fa-45f5-8cf0-a04ccf527364",
+          "9507ae7c-446d-4b13-9ab8-4b1cbf87c1e7",
+          "2a059522-21d0-40e3-bc85-74037a68d816",
+          "5575fb18-04ca-4212-9ada-11b48d641b36",
+          "e2ae517f-cbfd-496f-b191-14f403869675"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 568.4
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "7ee4cf33-d5ef-49fe-b60a-ddd469d348e1",
+          "dea006cc-e22c-4d00-9806-535c987da205"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "cb8bd858-64af-4f5b-94bc-8b52f163af06",
+          "71cb8450-ba87-423e-bbaa-48213ddce69b",
+          "c8291808-7696-4436-bbe7-bfe1e87c7913",
+          "60ea5171-7c5a-4142-aabf-6da61189cc2d",
+          "fd7ab4b8-facd-4d04-bc61-15798fd28cba",
+          "dea006cc-e22c-4d00-9806-535c987da205",
+          "be2f3185-2c4e-425d-b72d-1809cb4325b9",
+          "a7454d9d-1a61-4dfe-b1ee-09cbfbd16423"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 34.7
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "66e6f071-d6bc-4d96-8a12-5eb6e5e04071",
+          "c984c63b-cae3-4b99-8704-bdc08ab95aac"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "426561d9-e057-42c8-a02d-1eafa42a6cfc",
+          "80f42562-5bf3-463a-bb40-3af0ae7896f5",
+          "473a7a00-b416-476f-b0f7-40f8188e4152",
+          "b0d48c4f-7787-4bee-80bb-b374694393f9",
+          "db4c52b4-381d-45ae-b5a1-262e58f1495f",
+          "e073351b-b18e-4f74-a72d-b6213ef9293d",
+          "879eded6-9f12-400b-b241-b70770528f19",
+          "7fda258d-5b4d-4cf2-992a-b027a78c2561"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 293.8
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "0e397df1-3da4-4d5e-b276-1200f3f4eef2",
+          "a8db0537-84a7-4bee-8e84-eff90101d934"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "a8db0537-84a7-4bee-8e84-eff90101d934",
+          "33a319ce-5d9a-4364-8a88-6a65d74621f9",
+          "d1c9b5f2-aa31-4327-b1e5-1e68596809cf",
+          "5363e6df-965f-46d8-a2ce-b247d18adb70",
+          "f90af5fb-448d-49bd-8263-bfbf905d7201",
+          "8bff57d0-9ec6-4ffa-9460-c63a762653a0",
+          "958de60e-58c5-41eb-b94d-976eec1348bf",
+          "12753347-db57-448d-8d5b-3048bbb89084"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 296.0
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "9f4618d1-eeb3-47ee-a1ae-0ac1476a4f3e",
+          "fa30c897-76c2-45f9-8c82-1273e3d2701f"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "6ca0cca3-12d9-482d-9e62-dca28a12e6bd",
+          "2648e118-b346-478c-8647-1cd037286583",
+          "33391db0-6b77-4883-b48a-6e77a1e2dd38",
+          "18384d7b-7a7e-4b2b-87e5-e9ade7d001fc",
+          "8399a230-7371-4690-9e0a-ada218917ecb",
+          "6c237496-4eb0-4196-bc5d-e035a4e4d007",
+          "38e9efcd-605c-4b6a-bd43-ccdce27ebdda",
+          "d58f9e86-17af-4b55-aaba-3ec8ea018937"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 497.8
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "068b71d7-5cbe-4b0f-b8b9-cee503b76701",
+          "821c4111-c120-4056-b847-6c8120264a53"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "821c4111-c120-4056-b847-6c8120264a53",
+          "7624b536-2567-44a2-a359-cb81075e2ff4",
+          "e5b97eac-3c23-49cf-89d1-9bbe9404e595",
+          "1066b7a9-ab54-43c5-9abc-f915db84923e",
+          "85e4c1f6-cc33-486a-9e69-e8bf34e54a52",
+          "7b21012e-d5bb-429a-95a5-a5787c01b645",
+          "2759ec2c-2dc1-4b14-af48-85ae2d5aff44",
+          "4fd41868-2bb8-4d0b-9c10-66277d5e1bb1"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 75.2
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "061cddd2-71b3-4973-bab7-56e44ca93093",
+          "1851f9cb-e6f4-484c-a0bb-13055658da4b"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "1851f9cb-e6f4-484c-a0bb-13055658da4b",
+          "50743549-4619-41ea-8486-6680aca05fe6",
+          "dbe7188f-bd5f-4b22-95f6-562d4b139c05",
+          "a97a02f4-dc44-4fa9-a4a6-8bb9d53f4beb",
+          "720f8dd1-35d8-4bed-b904-d6c1ae2e8165",
+          "6ecf9c57-2bbf-40e2-87b9-04b5209315b7",
+          "ccd74482-c78b-4c97-b58a-dda73570e9d4",
+          "93ee6596-bba7-4866-a7a7-14858f6f712b"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 76.9
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "4fdeb74f-f288-493e-9d0d-e91e82036ae4",
+          "5c0fb650-eb20-43e1-a4b3-06a5c9e8dd73"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "5c0fb650-eb20-43e1-a4b3-06a5c9e8dd73",
+          "c6233ee5-5c0b-4c1d-96df-75778bd8a8b8",
+          "56bb8083-8a4c-4f53-a3b5-3f4dfdf0d721",
+          "be1b87e0-ebd1-4868-a033-cc169d849eba",
+          "4fdeb74f-f288-493e-9d0d-e91e82036ae4",
+          "8541f418-9eca-4bcc-91bc-af34e6ea8f64",
+          "e7304ccd-f952-48c3-b616-d2164c30f31f",
+          "9d50c57e-6306-47a1-9f91-49062adab735"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 24.5
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "2f430b7e-1ce2-405a-8b3d-299490ea6a0a",
+          "4fd6e415-d0a7-4d0d-8c84-ad0ce954887b"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "d8227ccf-a3bc-43fa-8253-fb6150cdf8bd",
+          "676a3539-14b0-4721-877f-5b33b11c37ef",
+          "3c367cd6-2888-490a-9c3d-56a15809ba2a",
+          "d404cc74-080f-4b37-a1a0-388a22f5f7c8",
+          "2f430b7e-1ce2-405a-8b3d-299490ea6a0a",
+          "4fd6e415-d0a7-4d0d-8c84-ad0ce954887b",
+          "0a327849-84a7-409b-b520-49a56de7eea8",
+          "f23194d0-693c-42bd-98b8-54185ab868f0"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 82.5
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "afa32629-0a42-4372-91c3-a278a447665e",
+          "e983c927-9b1e-4da0-a0c6-bc64c2726eda"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "f4c3f4cd-c4f9-4507-8baf-eb1976c9e33a",
+          "373faafe-0b4b-44e8-a4d9-919a5e7495f7",
+          "e983c927-9b1e-4da0-a0c6-bc64c2726eda",
+          "2b296697-e362-496e-a953-3c312e2bd770",
+          "90afb32a-0f44-43b2-9709-6a57cdd729b1",
+          "5ba96c27-b8c8-4956-b30b-1246ac8b8800",
+          "72249a96-edb7-4a81-abd5-6f54e66e34c9",
+          "dc3270b8-a7bd-4e95-ada1-d0870396ece8"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 127.0
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "20ef6ddb-829b-4be0-9794-73dbda995aed",
+          "bfa59a0e-7624-437e-b2ec-517df8a2383a"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "68f36536-06cf-48c4-aff5-3a1ed85776c6",
+          "bfa59a0e-7624-437e-b2ec-517df8a2383a",
+          "20ef6ddb-829b-4be0-9794-73dbda995aed",
+          "9b06c843-ed6c-4ad9-a4e6-d90f5a2bd260",
+          "dce47dda-fd46-46b0-8faf-7020624bd708",
+          "a9cfd65a-8278-4517-b1f0-7aeae8717983",
+          "6492801b-ef20-4a5e-8f1e-1951f5edaec1",
+          "9e7b39ad-e07e-4a0f-bf67-0fb3d78468d1"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 22.3
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "1712f757-8d55-4a5e-9536-377068ac3ae6",
+          "9eb54709-ea7e-4c01-9b3a-69cb346667b8"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "68e111f5-030c-4d3d-aea7-aa7d57e7e4a7",
+          "1712f757-8d55-4a5e-9536-377068ac3ae6",
+          "9eb54709-ea7e-4c01-9b3a-69cb346667b8",
+          "15a8fb05-249c-4b9c-bbba-e193de86df8f",
+          "724c8755-5e31-41d2-9d1a-54076373ddf8",
+          "c9ecd28c-f519-4828-bbb0-b4b9529f7703",
+          "72a6e31f-ccac-46cf-9238-16d1e2683343",
+          "dd9a313b-83e5-4661-8dd4-0be638985f44"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 24.1
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "3ca58b0c-b61a-45f1-ae63-934e562fb48f",
+          "65102492-9ab9-42ee-982e-63fe0efd8f39"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "a034975a-4233-4a3f-a2b7-50f40693d424",
+          "98def182-ad0f-4653-943f-bdb612fc6dc5",
+          "bab2ea04-d8df-410d-99a2-9ebfadc2644f",
+          "5dc93f43-0443-475e-82d1-162b903cd4e3",
+          "7b500f21-8286-4ab3-9f95-bf6066d142ea",
+          "93d31f1c-17c2-496c-b9e0-2f1a4050bc32",
+          "acfa4ca7-7b6c-45ac-9a9b-8ef95181863c",
+          "65102492-9ab9-42ee-982e-63fe0efd8f39"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 57.3
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "0205e1ba-f63b-4122-a6e0-02f1002bffc1",
+          "bad3926c-52c7-494a-ad2f-8e33d50daa0f"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "fb5fc1a6-e544-415a-bca1-a1390e50e0f6",
+          "172c3d48-876f-47d7-92e5-ea44835d17fa",
+          "4b820e7d-d1c4-41f5-9894-26fc06f149a5",
+          "fee091d0-2a6e-4b04-a90a-701cf51224db",
+          "fb41df62-4631-47a6-9587-a9bb28049f58",
+          "bd57c2e9-7c9f-4642-98ea-6e0aafc85ba0",
+          "5628b193-b9fc-44d7-9316-747b0e25bd24",
+          "52ee3d68-3675-461a-a816-660b75c03cd7"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 232.1
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "a8d7c783-b754-4c79-840d-0545faaf9df3",
+          "f9b390d6-c974-4e3b-a830-85aa52efe814"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "51a78c0a-5d09-4c76-9896-4b86dbe48cd4",
+          "0f3974cd-6fcb-4913-b36f-c272fd3ef3e7",
+          "194b791b-4150-4ce2-9b13-7059dd97551a",
+          "c7b85605-7c3a-4b29-a136-e77e88c30802",
+          "a8d7c783-b754-4c79-840d-0545faaf9df3",
+          "4845b746-96d7-44b2-a93f-d793587bcf5c",
+          "21721161-c49e-4966-86be-ddd4a4462680",
+          "ba46e5fd-068d-40a9-bd2b-025643544019"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 116.1
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "202dd9c0-f6f1-4cc6-b278-3685485f11be",
+          "3bba7448-e8c6-4521-8dc7-85436d9e2c69"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "d86a7f89-473c-4c29-ad50-d4ef51a5bb18",
+          "14b85a00-9899-4cf8-a770-eab1b36a5670",
+          "4f4dd3dd-6f3b-4a24-8874-5dc0183261d0",
+          "81b39148-59bb-49d6-ad85-6e705e57d0fe",
+          "2b1de65a-0fc8-4dbc-9a64-bfa7bc3f4e62",
+          "f8500b57-3e35-4abf-9948-af6d3e8f5281",
+          "202dd9c0-f6f1-4cc6-b278-3685485f11be",
+          "ad558310-92f9-4cfb-bf94-4cb7e7e1d8f0"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 174.0
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "891321c9-7523-442c-b93b-d8ad1eca6b7b",
+          "b3490275-a57a-43de-a5cc-64a6f3a38278"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "54778c37-14b4-42ea-9328-910065b71b68",
+          "d1a45823-2d68-460f-87c3-b3149e078ff7",
+          "d6b6eb53-600c-49e2-98d9-fc0764451416",
+          "53fd2256-36b5-4632-ac6c-50c50b2a82d4",
+          "b3490275-a57a-43de-a5cc-64a6f3a38278",
+          "28ea1d94-7501-43ba-826e-12aff25e017b",
+          "20911b3d-28cf-4c7d-b25a-311dad0794ec",
+          "891321c9-7523-442c-b93b-d8ad1eca6b7b"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 62.5
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "c978a8cf-d41b-4d09-9c38-76c91e30781d",
+          "f7ed7fc3-555d-4054-be36-696fef8aaf48"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "0cc875a3-60c1-4fc7-96eb-2e3b21bd776c",
+          "8d352312-c06f-4b8b-b56b-abbd6dbf98a8",
+          "e236b6e2-c6f6-41c1-8098-20734ba3aa6f",
+          "c978a8cf-d41b-4d09-9c38-76c91e30781d",
+          "f7ed7fc3-555d-4054-be36-696fef8aaf48",
+          "bf8eb7d7-1d27-446a-8969-9a36938c81c7",
+          "a5e0fd2c-677a-491c-8a1d-154d9ea10bb0",
+          "ceef256c-772a-4708-b962-be386d4d72a2"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 78.9
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "5a407c52-6003-422a-ba8f-37b61d110f8c",
+          "aef84773-9b40-41e1-acab-86b582f694c1"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "4168a586-95ad-4e68-a0a6-fa32f46b11ec",
+          "7ab52801-2abd-42c5-b7df-fa56be13048f",
+          "4efc09ea-d478-4383-ba50-e085647c00f5",
+          "02fc01a2-b2b1-448e-a25e-8d758851cd44",
+          "79fdccdc-ba6b-4b9f-9d05-0f2f97507e73",
+          "04561caf-71dd-49ed-8318-272977c25ca2",
+          "5cb61507-52b2-40e2-9d84-e39a1f6d9ff4",
+          "570e35b5-0e2c-4c20-b494-22c1918906ff"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 175.2
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "02498e47-d7c9-4816-8b58-5f28384eb7b1",
+          "b5a60865-491c-4616-808a-c702e52f98a7"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "73f3136c-b45e-43b4-ad47-4cf57d636aae",
+          "a525138c-cda5-4be4-9b15-fb8868a035d0",
+          "55d80f51-d220-4ece-8c6f-554606de3c0f",
+          "9a420a19-d97a-4231-ae06-c9a55bc4a651",
+          "9bfe505c-95b5-4f46-9e36-af5497162169",
+          "8f53c998-42fd-4f63-81e5-6e6ab452ac4a",
+          "ee63a1ca-078d-4ee3-b65b-180c44702c5a",
+          "14c2b920-897c-49e5-ac3e-66d22f4d1ea4"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 148.8
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "249f321c-a509-47a2-83c7-c35ca95dc9a4",
+          "7e683208-b003-498e-8edb-751b74ef1638"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "e08c57e8-e384-402d-80c5-9ef84a580572",
+          "6a130c67-f4d2-4c9c-bc33-3b7bed08bf3b",
+          "249f321c-a509-47a2-83c7-c35ca95dc9a4",
+          "39e61047-74a5-4a8a-9657-35d3406171ee",
+          "e7f68d4f-d3d8-4b2d-8b8b-45ce0fdf1b86",
+          "547a68c1-ee24-47ba-9990-b3bdc7f42c19",
+          "6e421191-9f03-489b-894b-f389304d573e",
+          "61cd1e64-0d86-43e2-8e18-748cf3f7e05e"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 36.2
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "5b919aa1-a8dd-4fa7-9490-eb5c1402bc40",
+          "92b3d016-7903-4c72-9949-abbc65115cd6"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "5b919aa1-a8dd-4fa7-9490-eb5c1402bc40",
+          "13b2f839-1086-4aec-a248-232590b29bf8",
+          "657e8cf8-b942-483b-8be7-ed171d2c562e",
+          "ee5632eb-fa60-4732-9aa4-be16bea46f87",
+          "7911da72-002f-4b54-adf5-23b297b1b5d3",
+          "c69e28a5-3454-4e01-8822-4dc398e8106e",
+          "084394a5-dd93-4d4d-97f9-befbac3e0421",
+          "d416b607-f58a-4e63-b03f-58781917a5de"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 34.3
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "46b01217-9f5d-48fb-bbb2-cbc183c401de",
+          "84e5bad5-aef9-40cb-a16a-193f4bdac7ef"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "36704e6a-25aa-49c3-983e-25b918897799",
+          "16744abb-45f7-478a-adab-446eee1dc2f0",
+          "0c24d1e7-2a59-4693-a2e9-895bc132595f",
+          "889c6dfd-e5ac-4171-9066-c3fb0b36bb81",
+          "07e0b2c0-33ef-4ee9-bb24-dc0c3d8dbe73",
+          "101d9d0b-0a6d-4449-ab81-36e6c2227619",
+          "b252858d-2df2-49e3-9110-9bb9721e4255",
+          "2bf8c1e1-d81c-4c93-a74f-2684815d231a"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 89.6
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "3908c0d8-ec23-4cbc-9293-302cae32df1d",
+          "bec9c2ec-79b2-4601-8f2b-88543456facf"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "3908c0d8-ec23-4cbc-9293-302cae32df1d",
+          "1e2de81b-65b5-45bc-93d8-86ca79fad4f2",
+          "9c6b9730-2b16-450b-ad4b-7c9b59965e70",
+          "0c0c8a39-e7ee-49ef-9a75-7fbcb39ec473",
+          "5a105c60-64dc-4dd6-a327-d7660138ec88",
+          "a292a761-816c-4234-bffb-ecd9b773396d",
+          "71a51fc3-031a-4639-b9a9-6c185a656c23",
+          "8068a771-f5ba-4f80-88df-a6b27f93ee31"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 36.0
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "372fe1ed-aaba-4664-a47d-c0b610ef566d",
+          "92fd2030-d631-48ac-99e0-ab387a5146d6"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "372fe1ed-aaba-4664-a47d-c0b610ef566d",
+          "3e32b49f-b4da-4b10-9126-1f4d9ecfeb2b",
+          "549a7529-77d5-4357-826a-1bb446474eed",
+          "92fd2030-d631-48ac-99e0-ab387a5146d6",
+          "2259b5c0-fe1f-420b-b145-42072fa11cef",
+          "36cd35cb-1681-43fd-b7bd-3bcc17167d03",
+          "8c90e8d7-1134-4ab4-879a-8a2a095c36a7",
+          "bfff010d-114b-46ea-ba3d-9db78bb04f4e"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 44.9
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "35e74279-15cc-43e9-90ef-f0b20a02520a",
+          "a35c8576-811b-4e38-a385-890a5f5bdc0a"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "35e74279-15cc-43e9-90ef-f0b20a02520a",
+          "0be7cdb8-6717-4e4a-a9ae-ca2103a167db",
+          "1b386ecb-2ab6-4b79-83fe-6547081d6f5a",
+          "3bcebc77-aea8-4c8d-b780-69da30f7f493",
+          "1e42298e-3874-4670-b54c-e3ac606ee178",
+          "0c69b438-fdda-4cff-97f5-5feacabea96c",
+          "ee01f71b-ac1e-4909-8ed1-8b25d19c7884",
+          "5df3e2d5-12a2-4374-bfb4-855536df74b3"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 28.6
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "77fcd92e-1bf1-4f9b-a209-6d649755bf66",
+          "e26f085c-403f-4453-aa11-34262b06c538"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "77fcd92e-1bf1-4f9b-a209-6d649755bf66",
+          "97a93afc-d51c-4eb4-b9bb-6a5814d87d37",
+          "c7e6e6a2-07ce-4253-b736-9293128ba926",
+          "804e9c06-8c40-4639-bfd9-185195233593",
+          "241d23bc-4254-4d7b-b9ac-3a1e16fb6f59",
+          "d2d15e6c-b5d0-4a88-b3ee-f0613a145907",
+          "2cc8fead-8f68-4e8b-bfd8-c5130f6a4461",
+          "e26f085c-403f-4453-aa11-34262b06c538"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 39.2
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "76029332-894d-47dd-aa07-e27dd7fbcefd",
+          "99339719-1f84-4f2a-ba0a-3eaf4a1f30f0"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "99339719-1f84-4f2a-ba0a-3eaf4a1f30f0",
+          "78c22011-7109-48b0-858f-2afe01fd7e5f",
+          "31c9106e-a749-49db-a285-30b1d1fda29d",
+          "78f87985-ea5e-4b75-ab56-4ce480315baa",
+          "92a8f979-41d7-41b4-bd33-7ba3a146391c",
+          "8a1014e0-8e55-44a0-a436-af6fbf898c7d",
+          "f2813634-280b-421b-b878-4f468f13b86c",
+          "f57a6b42-fcd5-42d8-a9b4-34ffdffc1f0d"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 57.1
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "0b081b2e-f554-4671-b1a5-58fd6ac3c8be",
+          "b1806c69-b444-4e72-bf2a-72c6f161bc43"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "6c6165e2-1ea7-42fd-a7c4-cc01655914cc",
+          "5526c773-e337-42bc-991d-f818524eb791",
+          "7ae02727-45e3-433c-b967-4b9fce8787cb",
+          "390f8cc9-6a2b-48e0-8979-c8a86ff76af4",
+          "c7b157ef-a107-4d90-839d-f15eac64da23",
+          "1fbef0e8-5f13-4dbe-83ec-5d8bd94b167c",
+          "7ebbff68-fb82-477b-ab96-acd112f9d9c4",
+          "633e5ded-939a-40f9-a6f9-62dfd21c96c0"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 60.3
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "644a9aa7-2530-4a8e-92cd-09973df1e8d3",
+          "726f1eb1-64ae-46c4-84c4-381d0d3bff52"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "726f1eb1-64ae-46c4-84c4-381d0d3bff52",
+          "d2c688e7-7094-49d0-bee6-e320f0a1de6a",
+          "a377a9e3-d0ea-433d-95b3-af0f234793c6",
+          "981c32ec-fae6-4f5e-bc20-0685700f7487",
+          "56a08e19-04f9-4367-8d3c-4150e0a9b076",
+          "2d2cb29b-0386-4cd2-aa8f-11c97e227443",
+          "e220dbbb-a18a-49dc-b965-db94cc43b7db",
+          "35618fe4-3a1c-475c-bc70-6f2b2683a165"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 24.4
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "5adc0e78-d8e3-4d53-b5fa-264e5b45bfa1",
+          "d8c1ed3c-7e72-40d4-b886-a13f5e03de8a"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "5adc0e78-d8e3-4d53-b5fa-264e5b45bfa1",
+          "4219e9e1-9f89-4586-b79d-9675eeebf044",
+          "ec4018af-dc6f-456d-b189-904a22e1356b",
+          "adf9b0c3-7864-4698-bf09-5542f07b1d66",
+          "704f418a-558c-44be-93ab-c9bf86999c27",
+          "20f3049f-1e51-4d2a-bfae-e63ac39b6809",
+          "d8c1ed3c-7e72-40d4-b886-a13f5e03de8a",
+          "be920a55-35be-485e-bea8-c1f7d2c781a0"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 36.4
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "712221d2-e5a5-4f38-a093-7e089a821929",
+          "f2d5fa13-9adb-4195-a98b-6591b6cdcb59"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "7507baaa-e940-4dda-8e69-3bc070f14786",
+          "956d8f25-2061-4d4f-96ac-32b97a737fd6",
+          "d3bd0367-e26a-4d3e-83d0-17a85282b257",
+          "e575a23a-dc62-4fb7-99bf-ed067bed6f96",
+          "5ebc9b1c-3e6d-4be0-bf86-7cffcc986635",
+          "6e1551e4-e7f9-4982-8f85-b7915f01a2c6",
+          "be861b59-ff83-4718-bd20-3c0f35017bd4",
+          "d36e8f17-e699-440b-a392-97080091104b"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 57.3
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "2e916539-1402-46d6-8ec1-014e12b0a7fb",
+          "f3afd3d4-d3cf-4098-9154-e74f49c9ea2a"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "f3afd3d4-d3cf-4098-9154-e74f49c9ea2a",
+          "bfc77345-3cb6-451d-b95d-ecc4ec6ac5bb",
+          "db6c66cd-7fd7-4d24-a8dc-ef2ecb8b69b7",
+          "3a01a7cc-ebc7-4a3d-b13c-d44a0022dbe8",
+          "c8091b6d-180f-4d6c-acf5-b9fc712bd085",
+          "080917c3-f858-450a-99f8-b2b3f22f66ec",
+          "7cc78b91-2f4e-4418-a54a-bf825cc53faf",
+          "674c3693-501e-4100-8b4f-2d2290000fd1"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 24.0
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "d580092c-807d-4cb7-812d-799b02421b38",
+          "f41ea291-2698-47a9-925f-92a5a71fa20b"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "d580092c-807d-4cb7-812d-799b02421b38",
+          "9419e988-13b2-4492-8b8a-ea13fea22900",
+          "f8842f82-373e-4f9e-a98c-3eabb3531463",
+          "62f2245c-1ee9-49fc-851e-7e7c4d83b09c",
+          "f409e0c3-127e-4ad2-a7e6-32587a30efae",
+          "3b3adee3-5c89-4bd8-9e79-d7be003b9b76",
+          "1a0aa3db-e8d2-43b1-8271-eadc1e1b2521",
+          "6cf318f4-b035-4e34-bfd0-964835f35aa3"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 31.1
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "d3e2706c-fd75-4f32-8f98-121fe357613d",
+          "fcc5fab5-c2b5-41d0-9994-7b8d479c48d6"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "d3e2706c-fd75-4f32-8f98-121fe357613d",
+          "807cecb9-622d-47e7-b73c-a165f044cfee",
+          "562cbdb3-1483-4fb4-a001-36affea7eb5e",
+          "5e603e94-7bc0-478c-9d8a-db75bd8036e3",
+          "ae78d920-f620-4e8f-867d-07c1dfa7df49",
+          "ee723c33-372c-4f31-8aca-d12692a28e8d",
+          "1611b9b2-0a19-4396-8683-40f4a19bace7",
+          "576e8a8a-1ec9-451d-9178-2eae3539aa0e"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 36.2
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "2e2db141-ba1a-4f6e-b7af-3a68a961b85d",
+          "77615b00-6818-4b4f-8c8b-d4805f735d03"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "487a7a11-401c-4ade-aded-c36387e7babd",
+          "9918caa7-11d4-4d07-ac35-acd52a9c8baa",
+          "2e2db141-ba1a-4f6e-b7af-3a68a961b85d",
+          "68a0286f-67b1-45f7-beda-5f49c59081d1",
+          "55bd04ea-f35c-4acd-b681-62d2675e61f1",
+          "4eeb892a-5122-4ac6-be8c-af3595c7b1d2",
+          "61369e1e-87a3-4576-a0df-275161308eb7",
+          "6cf6f014-cf2c-4535-88d8-598456dbfd8d"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 61.0
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "4dee5b17-5e76-4558-a01d-8e27709ffc22",
+          "5a1ce67a-17c4-4c42-9d4f-5af16de273c6"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "4dee5b17-5e76-4558-a01d-8e27709ffc22",
+          "6c836d93-29a7-40bc-8cd9-43cbf8593064",
+          "beb5f875-fc3f-4d18-9043-088d4c0991d4",
+          "1eed2651-c343-4321-a77b-78bd81417f1a",
+          "2b874f2a-01b1-4bb7-b55a-3964ea3479bc",
+          "ee4040f5-9a29-4ead-9857-7378d5a2811c",
+          "7e40c6cb-af3a-4b67-ac21-2c969c87b0fe",
+          "12d8b851-dcea-4687-86de-22300b16c807"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 33.6
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "b03e6b71-0b47-43a9-bb28-5f722abca487",
+          "fca1021d-837e-43ac-9d8c-3dd434d343c0"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "3c22d7f6-e66b-497c-8eb3-880492ae6246",
+          "14eeb985-0a5f-456d-a556-b5c8d430894c",
+          "6fca86ed-2892-47de-963a-d7767ef057ec",
+          "6941f995-dc62-40eb-b7de-6057f711dac6",
+          "90e1ebe0-c3a4-4de0-b250-e7c95550ad5b",
+          "8164aea4-38c7-440b-99ca-03f82085b73c",
+          "05e0b986-e7c9-4276-9174-4c386005d76b",
+          "10bed738-6644-4d39-9211-555ec4c67a67"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": false,
+        "category_one": false,
+        "latency_ms": 48.8
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "cd2f2a9f-08cd-4a7b-945d-3f078b0f6fd9",
+          "e1a0f525-740d-4ad2-ac0e-fabe2a606963"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "6da02689-e1c6-4cf6-8856-cc46aaa319cf",
+          "1c4e81bd-5ab7-4bfe-a2d8-e642dc80f253",
+          "9c95c50e-d40d-4cb0-925f-5e710ac6fb74",
+          "b5178573-ad0a-40a9-a653-40dfa1f3f71a",
+          "a1d07112-d029-41bc-83e3-ea7d91a7fab2",
+          "4fe88834-abff-4ccf-b3af-1be5c831fd6c",
+          "cd2f2a9f-08cd-4a7b-945d-3f078b0f6fd9",
+          "915972f6-cac5-4663-a3f2-28284aa9723f"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 53.5
+      }
+    ],
+    "append": [
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "39e5792e-e4b6-4160-b2ea-af193faa0b06",
+          "cef8e029-dd1a-496a-bfeb-323f83e9e481"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "3dc05f15-5555-4cd7-9660-1d3bd5519e5c",
+          "39e5792e-e4b6-4160-b2ea-af193faa0b06",
+          "dad67a92-bca8-4807-a892-4c9630d8c839",
+          "9ff0bc4b-d766-4ae3-b0db-ed01dd5c24e1",
+          "246b6720-6461-4931-a428-6685a28e8f20",
+          "2c30c951-e30b-4ac9-bf41-4625a3398c18",
+          "cef8e029-dd1a-496a-bfeb-323f83e9e481",
+          "9abfc00d-0913-4356-af87-53a1203be80d"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 28.2
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "720babac-3d6d-4fb2-a7e7-d2f4302a94ef",
+          "878bc500-9525-435d-9723-ded150eb8ada"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "c3e83df0-28d2-4b42-a62a-2d59379cfe01",
+          "586326b6-1523-47bd-9421-6a0fe7c90a6c",
+          "6e8ae6ce-2637-400b-826a-c41e6bd58adb",
+          "5575fb18-04ca-4212-9ada-11b48d641b36",
+          "6416ae7f-e5c0-4c1a-8048-174dddbfb75d",
+          "86db1b3f-1860-451c-9fcc-7b642f58c48a",
+          "2137ee94-62a8-4f5e-834b-866005c276b4",
+          "2bd45496-3e25-4576-be57-1ab13f9387d6"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 534.2
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "7ee4cf33-d5ef-49fe-b60a-ddd469d348e1",
+          "dea006cc-e22c-4d00-9806-535c987da205"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "71cb8450-ba87-423e-bbaa-48213ddce69b",
+          "dea006cc-e22c-4d00-9806-535c987da205",
+          "60ea5171-7c5a-4142-aabf-6da61189cc2d",
+          "fd7ab4b8-facd-4d04-bc61-15798fd28cba",
+          "be2f3185-2c4e-425d-b72d-1809cb4325b9",
+          "a7454d9d-1a61-4dfe-b1ee-09cbfbd16423",
+          "7ee4cf33-d5ef-49fe-b60a-ddd469d348e1",
+          "3630ff4c-0ab0-4892-8dea-a0ac54ec9c53"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 44.3
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "66e6f071-d6bc-4d96-8a12-5eb6e5e04071",
+          "c984c63b-cae3-4b99-8704-bdc08ab95aac"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "80f42562-5bf3-463a-bb40-3af0ae7896f5",
+          "473a7a00-b416-476f-b0f7-40f8188e4152",
+          "13575e6d-149f-405f-8121-8cf73edfcdbc",
+          "7fda258d-5b4d-4cf2-992a-b027a78c2561",
+          "3f4cbda7-09a8-4c0a-bc1d-c5141a7c1412",
+          "80386c1b-07f2-45f0-8f94-ee6f713ec0d5",
+          "b0d48c4f-7787-4bee-80bb-b374694393f9",
+          "c836ce9a-a78e-44ee-9ea3-8fc09e3fbab8"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 327.5
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "0e397df1-3da4-4d5e-b276-1200f3f4eef2",
+          "a8db0537-84a7-4bee-8e84-eff90101d934"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "a8db0537-84a7-4bee-8e84-eff90101d934",
+          "6de9e00d-0c19-4e06-8c3c-7bfd65aa3b67",
+          "958de60e-58c5-41eb-b94d-976eec1348bf",
+          "8bff57d0-9ec6-4ffa-9460-c63a762653a0",
+          "639bc88e-ea7f-4374-8028-2f8720ff0da5",
+          "5363e6df-965f-46d8-a2ce-b247d18adb70",
+          "f90af5fb-448d-49bd-8263-bfbf905d7201",
+          "3f68c6bb-80e3-4c81-960a-6dade226134e"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 314.9
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "9f4618d1-eeb3-47ee-a1ae-0ac1476a4f3e",
+          "fa30c897-76c2-45f9-8c82-1273e3d2701f"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "2648e118-b346-478c-8647-1cd037286583",
+          "6ca0cca3-12d9-482d-9e62-dca28a12e6bd",
+          "b253c247-26f6-4de9-bff2-a57786588155",
+          "38e9efcd-605c-4b6a-bd43-ccdce27ebdda",
+          "04a51916-8303-4931-8ee0-23b83552ea08",
+          "46175041-8f7b-4194-b6e3-6bd9e70c6fde",
+          "8ad2ed1d-f827-4ce9-8d01-25d0930624cb",
+          "4f73d53c-e9c6-44da-965c-d0d93a4f2a60"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 482.9
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "068b71d7-5cbe-4b0f-b8b9-cee503b76701",
+          "821c4111-c120-4056-b847-6c8120264a53"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "7624b536-2567-44a2-a359-cb81075e2ff4",
+          "85e4c1f6-cc33-486a-9e69-e8bf34e54a52",
+          "821c4111-c120-4056-b847-6c8120264a53",
+          "7b21012e-d5bb-429a-95a5-a5787c01b645",
+          "4fd41868-2bb8-4d0b-9c10-66277d5e1bb1",
+          "2759ec2c-2dc1-4b14-af48-85ae2d5aff44",
+          "e5b97eac-3c23-49cf-89d1-9bbe9404e595",
+          "60fae6de-0db3-49da-9251-7e776e9e31bd"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 77.7
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "061cddd2-71b3-4973-bab7-56e44ca93093",
+          "1851f9cb-e6f4-484c-a0bb-13055658da4b"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "50743549-4619-41ea-8486-6680aca05fe6",
+          "1851f9cb-e6f4-484c-a0bb-13055658da4b",
+          "93ee6596-bba7-4866-a7a7-14858f6f712b",
+          "a97a02f4-dc44-4fa9-a4a6-8bb9d53f4beb",
+          "ccd74482-c78b-4c97-b58a-dda73570e9d4",
+          "6ecf9c57-2bbf-40e2-87b9-04b5209315b7",
+          "ef50488c-9012-47c7-88e2-df95f625edf7",
+          "c60ece63-021d-4196-988d-7c273edb6f7f"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 118.0
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "4fdeb74f-f288-493e-9d0d-e91e82036ae4",
+          "5c0fb650-eb20-43e1-a4b3-06a5c9e8dd73"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "56bb8083-8a4c-4f53-a3b5-3f4dfdf0d721",
+          "5c0fb650-eb20-43e1-a4b3-06a5c9e8dd73",
+          "e7304ccd-f952-48c3-b616-d2164c30f31f",
+          "4fdeb74f-f288-493e-9d0d-e91e82036ae4",
+          "9d50c57e-6306-47a1-9f91-49062adab735",
+          "e5e233a7-d059-43d5-bde2-80e35ff875b2",
+          "be1b87e0-ebd1-4868-a033-cc169d849eba",
+          "9f3fb596-bef6-4f85-a847-970900eafe11"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 22.3
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "2f430b7e-1ce2-405a-8b3d-299490ea6a0a",
+          "4fd6e415-d0a7-4d0d-8c84-ad0ce954887b"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "d8227ccf-a3bc-43fa-8253-fb6150cdf8bd",
+          "676a3539-14b0-4721-877f-5b33b11c37ef",
+          "0a327849-84a7-409b-b520-49a56de7eea8",
+          "d404cc74-080f-4b37-a1a0-388a22f5f7c8",
+          "f23194d0-693c-42bd-98b8-54185ab868f0",
+          "3fb46517-548b-4824-be50-20fd3a9307a9",
+          "2f430b7e-1ce2-405a-8b3d-299490ea6a0a",
+          "16f1dfbf-9365-484e-8c7e-448222b4cb14"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 96.7
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "afa32629-0a42-4372-91c3-a278a447665e",
+          "e983c927-9b1e-4da0-a0c6-bc64c2726eda"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "373faafe-0b4b-44e8-a4d9-919a5e7495f7",
+          "2b296697-e362-496e-a953-3c312e2bd770",
+          "dc3270b8-a7bd-4e95-ada1-d0870396ece8",
+          "f4c3f4cd-c4f9-4507-8baf-eb1976c9e33a",
+          "e983c927-9b1e-4da0-a0c6-bc64c2726eda",
+          "62285e41-a40c-4214-8cab-b38c6063d68f",
+          "a1144676-7f76-49db-8d17-cf106d866ef5",
+          "90afb32a-0f44-43b2-9709-6a57cdd729b1"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 127.4
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "20ef6ddb-829b-4be0-9794-73dbda995aed",
+          "bfa59a0e-7624-437e-b2ec-517df8a2383a"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "bfa59a0e-7624-437e-b2ec-517df8a2383a",
+          "68f36536-06cf-48c4-aff5-3a1ed85776c6",
+          "a9cfd65a-8278-4517-b1f0-7aeae8717983",
+          "20ef6ddb-829b-4be0-9794-73dbda995aed",
+          "9b06c843-ed6c-4ad9-a4e6-d90f5a2bd260",
+          "6492801b-ef20-4a5e-8f1e-1951f5edaec1",
+          "dce47dda-fd46-46b0-8faf-7020624bd708",
+          "9e7b39ad-e07e-4a0f-bf67-0fb3d78468d1"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 24.3
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "1712f757-8d55-4a5e-9536-377068ac3ae6",
+          "9eb54709-ea7e-4c01-9b3a-69cb346667b8"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "1712f757-8d55-4a5e-9536-377068ac3ae6",
+          "68e111f5-030c-4d3d-aea7-aa7d57e7e4a7",
+          "c9ecd28c-f519-4828-bbb0-b4b9529f7703",
+          "9eb54709-ea7e-4c01-9b3a-69cb346667b8",
+          "15a8fb05-249c-4b9c-bbba-e193de86df8f",
+          "72a6e31f-ccac-46cf-9238-16d1e2683343",
+          "724c8755-5e31-41d2-9d1a-54076373ddf8",
+          "dd9a313b-83e5-4661-8dd4-0be638985f44"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 26.3
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "3ca58b0c-b61a-45f1-ae63-934e562fb48f",
+          "65102492-9ab9-42ee-982e-63fe0efd8f39"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "a034975a-4233-4a3f-a2b7-50f40693d424",
+          "5dc93f43-0443-475e-82d1-162b903cd4e3",
+          "98def182-ad0f-4653-943f-bdb612fc6dc5",
+          "93d31f1c-17c2-496c-b9e0-2f1a4050bc32",
+          "7b500f21-8286-4ab3-9f95-bf6066d142ea",
+          "bab2ea04-d8df-410d-99a2-9ebfadc2644f",
+          "acfa4ca7-7b6c-45ac-9a9b-8ef95181863c",
+          "65102492-9ab9-42ee-982e-63fe0efd8f39"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 89.8
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "0205e1ba-f63b-4122-a6e0-02f1002bffc1",
+          "bad3926c-52c7-494a-ad2f-8e33d50daa0f"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "172c3d48-876f-47d7-92e5-ea44835d17fa",
+          "5628b193-b9fc-44d7-9316-747b0e25bd24",
+          "52ee3d68-3675-461a-a816-660b75c03cd7",
+          "49bf1771-5895-4864-836a-b58f145f2d8c",
+          "fb41df62-4631-47a6-9587-a9bb28049f58",
+          "90ec0673-085e-497f-90d9-521b3b0ad681",
+          "fb5fc1a6-e544-415a-bca1-a1390e50e0f6",
+          "fee091d0-2a6e-4b04-a90a-701cf51224db"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 201.3
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "a8d7c783-b754-4c79-840d-0545faaf9df3",
+          "f9b390d6-c974-4e3b-a830-85aa52efe814"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "0f3974cd-6fcb-4913-b36f-c272fd3ef3e7",
+          "5d107b86-0702-43f2-8318-5d6153c14896",
+          "ba46e5fd-068d-40a9-bd2b-025643544019",
+          "4845b746-96d7-44b2-a93f-d793587bcf5c",
+          "194b791b-4150-4ce2-9b13-7059dd97551a",
+          "01b4b169-cb20-4ac0-b004-b8984ebda0e5",
+          "a8d7c783-b754-4c79-840d-0545faaf9df3",
+          "d59b33a4-1fc6-4661-8790-90a0b8d73a42"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 141.8
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "202dd9c0-f6f1-4cc6-b278-3685485f11be",
+          "3bba7448-e8c6-4521-8dc7-85436d9e2c69"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "14b85a00-9899-4cf8-a770-eab1b36a5670",
+          "6fd31361-eff0-4d93-ac7d-c39227d1859f",
+          "4f4dd3dd-6f3b-4a24-8874-5dc0183261d0",
+          "ad558310-92f9-4cfb-bf94-4cb7e7e1d8f0",
+          "2b1de65a-0fc8-4dbc-9a64-bfa7bc3f4e62",
+          "592f3ed5-1cf4-463f-8f31-ce9b6f723909",
+          "d86a7f89-473c-4c29-ad50-d4ef51a5bb18",
+          "f3da6842-4955-4c27-9e63-322898ec8db4"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 158.4
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "891321c9-7523-442c-b93b-d8ad1eca6b7b",
+          "b3490275-a57a-43de-a5cc-64a6f3a38278"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "53fd2256-36b5-4632-ac6c-50c50b2a82d4",
+          "b3490275-a57a-43de-a5cc-64a6f3a38278",
+          "d6b6eb53-600c-49e2-98d9-fc0764451416",
+          "d1a45823-2d68-460f-87c3-b3149e078ff7",
+          "28ea1d94-7501-43ba-826e-12aff25e017b",
+          "20911b3d-28cf-4c7d-b25a-311dad0794ec",
+          "54778c37-14b4-42ea-9328-910065b71b68",
+          "891321c9-7523-442c-b93b-d8ad1eca6b7b"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 68.0
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "c978a8cf-d41b-4d09-9c38-76c91e30781d",
+          "f7ed7fc3-555d-4054-be36-696fef8aaf48"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "0cc875a3-60c1-4fc7-96eb-2e3b21bd776c",
+          "c978a8cf-d41b-4d09-9c38-76c91e30781d",
+          "8d352312-c06f-4b8b-b56b-abbd6dbf98a8",
+          "bf8eb7d7-1d27-446a-8969-9a36938c81c7",
+          "f7ed7fc3-555d-4054-be36-696fef8aaf48",
+          "e236b6e2-c6f6-41c1-8098-20734ba3aa6f",
+          "a5e0fd2c-677a-491c-8a1d-154d9ea10bb0",
+          "ceef256c-772a-4708-b962-be386d4d72a2"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 79.2
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "5a407c52-6003-422a-ba8f-37b61d110f8c",
+          "aef84773-9b40-41e1-acab-86b582f694c1"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "7ab52801-2abd-42c5-b7df-fa56be13048f",
+          "5cb61507-52b2-40e2-9d84-e39a1f6d9ff4",
+          "79fdccdc-ba6b-4b9f-9d05-0f2f97507e73",
+          "570e35b5-0e2c-4c20-b494-22c1918906ff",
+          "d9a15916-2f8e-46f7-85b7-7e09710ac8e9",
+          "388e9ed1-bae2-49a2-83c1-3c443772774b",
+          "4168a586-95ad-4e68-a0a6-fa32f46b11ec",
+          "02fc01a2-b2b1-448e-a25e-8d758851cd44"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 157.2
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "02498e47-d7c9-4816-8b58-5f28384eb7b1",
+          "b5a60865-491c-4616-808a-c702e52f98a7"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "a525138c-cda5-4be4-9b15-fb8868a035d0",
+          "8f53c998-42fd-4f63-81e5-6e6ab452ac4a",
+          "ee63a1ca-078d-4ee3-b65b-180c44702c5a",
+          "14c2b920-897c-49e5-ac3e-66d22f4d1ea4",
+          "55d80f51-d220-4ece-8c6f-554606de3c0f",
+          "73f3136c-b45e-43b4-ad47-4cf57d636aae",
+          "9a420a19-d97a-4231-ae06-c9a55bc4a651",
+          "aadcde3c-5b6a-4659-bcf7-f422f15e3201"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 124.6
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "249f321c-a509-47a2-83c7-c35ca95dc9a4",
+          "7e683208-b003-498e-8edb-751b74ef1638"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "547a68c1-ee24-47ba-9990-b3bdc7f42c19",
+          "61cd1e64-0d86-43e2-8e18-748cf3f7e05e",
+          "e08c57e8-e384-402d-80c5-9ef84a580572",
+          "fa458c7b-8cd8-432f-8713-ec9292f3649a",
+          "5d3999ce-a6af-4eac-88ed-9f99b6448d23",
+          "f945ec49-e404-4bad-8507-cb8e8adac94b",
+          "a9703b05-c29c-4b27-af44-baa90f546e2f",
+          "6a130c67-f4d2-4c9c-bc33-3b7bed08bf3b"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": false,
+        "category_one": false,
+        "latency_ms": 36.0
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "5b919aa1-a8dd-4fa7-9490-eb5c1402bc40",
+          "92b3d016-7903-4c72-9949-abbc65115cd6"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "13b2f839-1086-4aec-a248-232590b29bf8",
+          "5b919aa1-a8dd-4fa7-9490-eb5c1402bc40",
+          "d416b607-f58a-4e63-b03f-58781917a5de",
+          "ee5632eb-fa60-4732-9aa4-be16bea46f87",
+          "b09e26ea-872b-4050-99be-dfc7d38834d7",
+          "98b8db52-9975-4200-8289-58f437d9c25a",
+          "abd86c98-ed55-4a76-9b02-901296ba1506",
+          "084394a5-dd93-4d4d-97f9-befbac3e0421"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 42.9
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "46b01217-9f5d-48fb-bbb2-cbc183c401de",
+          "84e5bad5-aef9-40cb-a16a-193f4bdac7ef"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "16744abb-45f7-478a-adab-446eee1dc2f0",
+          "101d9d0b-0a6d-4449-ab81-36e6c2227619",
+          "b252858d-2df2-49e3-9110-9bb9721e4255",
+          "2bf8c1e1-d81c-4c93-a74f-2684815d231a",
+          "0c24d1e7-2a59-4693-a2e9-895bc132595f",
+          "36704e6a-25aa-49c3-983e-25b918897799",
+          "889c6dfd-e5ac-4171-9066-c3fb0b36bb81",
+          "cf84cbb1-7700-4207-a171-ce4b1c8c8c7a"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 69.9
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "3908c0d8-ec23-4cbc-9293-302cae32df1d",
+          "bec9c2ec-79b2-4601-8f2b-88543456facf"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "1e2de81b-65b5-45bc-93d8-86ca79fad4f2",
+          "8068a771-f5ba-4f80-88df-a6b27f93ee31",
+          "3908c0d8-ec23-4cbc-9293-302cae32df1d",
+          "a292a761-816c-4234-bffb-ecd9b773396d",
+          "94db074a-556a-49b8-8857-f95463200913",
+          "e42909e6-64ab-4d49-a372-4a69f1fe8e2b",
+          "9c6b9730-2b16-450b-ad4b-7c9b59965e70",
+          "820e3e60-9dd7-4dfb-82dc-3d1b758f1101"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 34.0
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "372fe1ed-aaba-4664-a47d-c0b610ef566d",
+          "92fd2030-d631-48ac-99e0-ab387a5146d6"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "372fe1ed-aaba-4664-a47d-c0b610ef566d",
+          "2259b5c0-fe1f-420b-b145-42072fa11cef",
+          "8c90e8d7-1134-4ab4-879a-8a2a095c36a7",
+          "bfff010d-114b-46ea-ba3d-9db78bb04f4e",
+          "92fd2030-d631-48ac-99e0-ab387a5146d6",
+          "36cd35cb-1681-43fd-b7bd-3bcc17167d03",
+          "ee5a0b11-c047-4da6-9925-5aff2b4bf729",
+          "f31d13a1-0165-402e-80cc-3132954461e0"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 33.5
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "35e74279-15cc-43e9-90ef-f0b20a02520a",
+          "a35c8576-811b-4e38-a385-890a5f5bdc0a"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "0be7cdb8-6717-4e4a-a9ae-ca2103a167db",
+          "35e74279-15cc-43e9-90ef-f0b20a02520a",
+          "5df3e2d5-12a2-4374-bfb4-855536df74b3",
+          "0c69b438-fdda-4cff-97f5-5feacabea96c",
+          "1b386ecb-2ab6-4b79-83fe-6547081d6f5a",
+          "4613ecda-222c-4023-9e26-e251e38d8069",
+          "68136eec-dd38-414a-a391-df7280c3a7f5",
+          "3bcebc77-aea8-4c8d-b780-69da30f7f493"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 30.9
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "77fcd92e-1bf1-4f9b-a209-6d649755bf66",
+          "e26f085c-403f-4453-aa11-34262b06c538"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "97a93afc-d51c-4eb4-b9bb-6a5814d87d37",
+          "77fcd92e-1bf1-4f9b-a209-6d649755bf66",
+          "e26f085c-403f-4453-aa11-34262b06c538",
+          "804e9c06-8c40-4639-bfd9-185195233593",
+          "6d8fe5f9-c3ba-4ecb-846b-05806565f58c",
+          "f3aa634a-f4f7-48e5-aac8-6c36820689c1",
+          "126edee5-dabe-461c-a981-0a231ec7c9b5",
+          "241d23bc-4254-4d7b-b9ac-3a1e16fb6f59"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 37.0
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "76029332-894d-47dd-aa07-e27dd7fbcefd",
+          "99339719-1f84-4f2a-ba0a-3eaf4a1f30f0"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "78c22011-7109-48b0-858f-2afe01fd7e5f",
+          "8a1014e0-8e55-44a0-a436-af6fbf898c7d",
+          "f2813634-280b-421b-b878-4f468f13b86c",
+          "f57a6b42-fcd5-42d8-a9b4-34ffdffc1f0d",
+          "99339719-1f84-4f2a-ba0a-3eaf4a1f30f0",
+          "78f87985-ea5e-4b75-ab56-4ce480315baa",
+          "21858659-c681-4869-8961-f36b119692d2",
+          "92a8f979-41d7-41b4-bd33-7ba3a146391c"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 51.4
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "0b081b2e-f554-4671-b1a5-58fd6ac3c8be",
+          "b1806c69-b444-4e72-bf2a-72c6f161bc43"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "5526c773-e337-42bc-991d-f818524eb791",
+          "1fbef0e8-5f13-4dbe-83ec-5d8bd94b167c",
+          "7ebbff68-fb82-477b-ab96-acd112f9d9c4",
+          "633e5ded-939a-40f9-a6f9-62dfd21c96c0",
+          "7ae02727-45e3-433c-b967-4b9fce8787cb",
+          "6c6165e2-1ea7-42fd-a7c4-cc01655914cc",
+          "390f8cc9-6a2b-48e0-8979-c8a86ff76af4",
+          "1a1137d8-849d-4e90-8910-04a564208c07"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 61.0
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "644a9aa7-2530-4a8e-92cd-09973df1e8d3",
+          "726f1eb1-64ae-46c4-84c4-381d0d3bff52"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "726f1eb1-64ae-46c4-84c4-381d0d3bff52",
+          "d2c688e7-7094-49d0-bee6-e320f0a1de6a",
+          "a377a9e3-d0ea-433d-95b3-af0f234793c6",
+          "35618fe4-3a1c-475c-bc70-6f2b2683a165",
+          "981c32ec-fae6-4f5e-bc20-0685700f7487",
+          "a53f43d4-62bb-461e-8af6-34115947b890",
+          "a0d95a1e-378e-4b72-ad99-cbf83ea2356e",
+          "2d2cb29b-0386-4cd2-aa8f-11c97e227443"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 23.7
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "5adc0e78-d8e3-4d53-b5fa-264e5b45bfa1",
+          "d8c1ed3c-7e72-40d4-b886-a13f5e03de8a"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "4219e9e1-9f89-4586-b79d-9675eeebf044",
+          "5adc0e78-d8e3-4d53-b5fa-264e5b45bfa1",
+          "d8c1ed3c-7e72-40d4-b886-a13f5e03de8a",
+          "be920a55-35be-485e-bea8-c1f7d2c781a0",
+          "704f418a-558c-44be-93ab-c9bf86999c27",
+          "20f3049f-1e51-4d2a-bfae-e63ac39b6809",
+          "ec4018af-dc6f-456d-b189-904a22e1356b",
+          "6dd7583f-37c4-4b11-8f06-d85a082566a9"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": true,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 34.6
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "712221d2-e5a5-4f38-a093-7e089a821929",
+          "f2d5fa13-9adb-4195-a98b-6591b6cdcb59"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "956d8f25-2061-4d4f-96ac-32b97a737fd6",
+          "5ebc9b1c-3e6d-4be0-bf86-7cffcc986635",
+          "be861b59-ff83-4718-bd20-3c0f35017bd4",
+          "d36e8f17-e699-440b-a392-97080091104b",
+          "d3bd0367-e26a-4d3e-83d0-17a85282b257",
+          "7507baaa-e940-4dda-8e69-3bc070f14786",
+          "0c0f263c-d435-433e-a2d3-3926df6e43b1",
+          "e575a23a-dc62-4fb7-99bf-ed067bed6f96"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 70.1
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "2e916539-1402-46d6-8ec1-014e12b0a7fb",
+          "f3afd3d4-d3cf-4098-9154-e74f49c9ea2a"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "f3afd3d4-d3cf-4098-9154-e74f49c9ea2a",
+          "3a01a7cc-ebc7-4a3d-b13c-d44a0022dbe8",
+          "db6c66cd-7fd7-4d24-a8dc-ef2ecb8b69b7",
+          "7cc78b91-2f4e-4418-a54a-bf825cc53faf",
+          "c8091b6d-180f-4d6c-acf5-b9fc712bd085",
+          "674c3693-501e-4100-8b4f-2d2290000fd1",
+          "bfc77345-3cb6-451d-b95d-ecc4ec6ac5bb",
+          "080917c3-f858-450a-99f8-b2b3f22f66ec"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 21.6
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "d580092c-807d-4cb7-812d-799b02421b38",
+          "f41ea291-2698-47a9-925f-92a5a71fa20b"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "9419e988-13b2-4492-8b8a-ea13fea22900",
+          "f409e0c3-127e-4ad2-a7e6-32587a30efae",
+          "d580092c-807d-4cb7-812d-799b02421b38",
+          "3b3adee3-5c89-4bd8-9e79-d7be003b9b76",
+          "6cf318f4-b035-4e34-bfd0-964835f35aa3",
+          "7246eeab-0b47-4eba-b9cb-f4ab04f3c207",
+          "f8842f82-373e-4f9e-a98c-3eabb3531463",
+          "1a0aa3db-e8d2-43b1-8271-eadc1e1b2521"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 36.6
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "d3e2706c-fd75-4f32-8f98-121fe357613d",
+          "fcc5fab5-c2b5-41d0-9994-7b8d479c48d6"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "d3e2706c-fd75-4f32-8f98-121fe357613d",
+          "576e8a8a-1ec9-451d-9178-2eae3539aa0e",
+          "562cbdb3-1483-4fb4-a001-36affea7eb5e",
+          "6a576549-7d15-4d07-a45d-bbe87380d6a5",
+          "181c9694-518a-49a4-9223-51470d5eb630",
+          "5e603e94-7bc0-478c-9d8a-db75bd8036e3",
+          "05f2915f-d9df-44c9-9538-0a12a1f9f52c",
+          "ee723c33-372c-4f31-8aca-d12692a28e8d"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 37.1
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "2e2db141-ba1a-4f6e-b7af-3a68a961b85d",
+          "77615b00-6818-4b4f-8c8b-d4805f735d03"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "9918caa7-11d4-4d07-ac35-acd52a9c8baa",
+          "487a7a11-401c-4ade-aded-c36387e7babd",
+          "61369e1e-87a3-4576-a0df-275161308eb7",
+          "6cf6f014-cf2c-4535-88d8-598456dbfd8d",
+          "68a0286f-67b1-45f7-beda-5f49c59081d1",
+          "2e2db141-ba1a-4f6e-b7af-3a68a961b85d",
+          "5cc40eac-7d11-4f9b-bb09-5b06e926b3ad",
+          "55f74250-4afb-4759-bcd3-288f6d0a363c"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 33.4
+      },
+      {
+        "question": "How do the termination and governing law provisions interact?",
+        "gold_ids": [
+          "4dee5b17-5e76-4558-a01d-8e27709ffc22",
+          "5a1ce67a-17c4-4c42-9d4f-5af16de273c6"
+        ],
+        "gold_categories": [
+          "governing_law",
+          "termination"
+        ],
+        "retrieved": [
+          "4dee5b17-5e76-4558-a01d-8e27709ffc22",
+          "2b874f2a-01b1-4bb7-b55a-3964ea3479bc",
+          "12d8b851-dcea-4687-86de-22300b16c807",
+          "1eed2651-c343-4321-a77b-78bd81417f1a",
+          "7dc6d643-47cf-4ace-a620-de2bebc0f438",
+          "d65a6a4e-a30f-416a-bab4-282889dc7a12",
+          "c23116cc-c928-4abe-bfda-5ba15aa7e44c",
+          "ee4040f5-9a29-4ead-9857-7378d5a2811c"
+        ],
+        "components": [
+          "termination",
+          "governing law"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": false,
+        "category_one": true,
+        "latency_ms": 38.0
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "b03e6b71-0b47-43a9-bb28-5f722abca487",
+          "fca1021d-837e-43ac-9d8c-3dd434d343c0"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "14eeb985-0a5f-456d-a556-b5c8d430894c",
+          "8164aea4-38c7-440b-99ca-03f82085b73c",
+          "90e1ebe0-c3a4-4de0-b250-e7c95550ad5b",
+          "6941f995-dc62-40eb-b7de-6057f711dac6",
+          "3c22d7f6-e66b-497c-8eb3-880492ae6246",
+          "05e0b986-e7c9-4276-9174-4c386005d76b",
+          "10bed738-6644-4d39-9211-555ec4c67a67",
+          "73cc2165-58c5-4032-8e24-2261239e241c"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": false,
+        "category_both": false,
+        "category_one": false,
+        "latency_ms": 65.7
+      },
+      {
+        "question": "How do the confidentiality and indemnification provisions interact?",
+        "gold_ids": [
+          "cd2f2a9f-08cd-4a7b-945d-3f078b0f6fd9",
+          "e1a0f525-740d-4ad2-ac0e-fabe2a606963"
+        ],
+        "gold_categories": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "retrieved": [
+          "1c4e81bd-5ab7-4bfe-a2d8-e642dc80f253",
+          "b5178573-ad0a-40a9-a653-40dfa1f3f71a",
+          "a2ae2ed3-fe0b-4d3a-a135-1dfe289931d6",
+          "6da02689-e1c6-4cf6-8856-cc46aaa319cf",
+          "cd2f2a9f-08cd-4a7b-945d-3f078b0f6fd9",
+          "50765d71-77a9-4881-a25c-0014fea62bb7",
+          "40242e0a-ac7c-4b82-a28c-c5c91100d842",
+          "b126dad4-d787-44ea-8f77-7dd5d0c723db"
+        ],
+        "components": [
+          "confidentiality",
+          "indemnification"
+        ],
+        "exact_both": false,
+        "exact_one": true,
+        "category_both": true,
+        "category_one": true,
+        "latency_ms": 53.8
+      }
+    ]
+  },
+  "limitations": [
+    "The gold id is one arbitrary clause of the gold category, so exact-id recall understates coverage; both labels are reported.",
+    "Single machine, one run; latency includes answer generation."
+  ]
+}

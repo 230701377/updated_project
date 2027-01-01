@@ -1,0 +1,40 @@
+{
+  "task": "Concurrent approval decisions and RAG questions against the running API.",
+  "contract_id": "827f12a1-858a-4514-8b74-2eee48875cbc",
+  "approval_concurrency": {
+    "workers": 12,
+    "statuses": {
+      "200": 1,
+      "400": 11
+    },
+    "single_success": true,
+    "latency_ms": {
+      "n": 12,
+      "mean_ms": 420.75,
+      "p50_ms": 421.72,
+      "p95_ms": 453.94,
+      "p99_ms": 455.84,
+      "max_ms": 455.84
+    }
+  },
+  "final_status": "approved",
+  "qa_concurrency": {
+    "requests": 24,
+    "statuses": {
+      "200": 24
+    },
+    "latency_ms": {
+      "n": 24,
+      "mean_ms": 136.88,
+      "p50_ms": 117.85,
+      "p95_ms": 253.12,
+      "p99_ms": 256.63,
+      "max_ms": 256.63
+    }
+  },
+  "audit": {
+    "valid": true,
+    "entries": 823
+  },
+  "notes": "Concurrent decisions on one step must produce exactly one success; the rest are rejected by the row lock and state check."
+}

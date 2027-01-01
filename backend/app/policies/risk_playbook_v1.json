@@ -1,0 +1,234 @@
+{
+  "version": "1.0",
+  "wording_disclaimer": "Draft, for legal review",
+  "company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+  "policies": [
+    {
+      "key": "P1",
+      "name": "Liability must be capped",
+      "clause_category": "limitation_of_liability",
+      "requirement": "prohibited_terms",
+      "applies_to_types": [],
+      "prohibited_patterns": [
+        "\\bunlimited liability\\b",
+        "\\bliability\\b[^.]{0,60}\\buncapped\\b",
+        "\\bno limitation of liability\\b",
+        "\\bshall not be subject to any (?:limitation|cap)\\b"
+      ],
+      "severity": "critical",
+      "guidance": "Liability must be limited to fees paid in the trailing 12 months; carve-outs only for IP, confidentiality and gross negligence.",
+      "finding_types": ["unlimited_liability", "uncapped_damages"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "Uncapped liability puts the whole company balance sheet at risk. One large claim can exceed the value of the contract many times.",
+      "mitigation_steps": [
+        "Set a cap equal to the fees paid in the last 12 months.",
+        "Keep carve-outs narrow: fraud, wilful misconduct, IP infringement and breach of confidentiality.",
+        "Set the cap according to company policy and confirm it with Finance.",
+        "Record the agreed cap in the Limitation of Liability clause."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "Each party's aggregate liability under this Agreement shall not exceed the total fees paid or payable in the twelve (12) months before the event giving rise to the claim. This cap does not apply to fraud, wilful misconduct, infringement of intellectual property rights or breach of confidentiality.",
+          "disclaimer": "Draft, for legal review"
+        },
+        {
+          "text": "Neither party is liable for indirect, incidental, special or consequential damages. Each party's total liability is limited to the fees paid in the twelve (12) months before the claim.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    },
+    {
+      "key": "P2",
+      "name": "Liability cap clause required",
+      "clause_category": "limitation_of_liability",
+      "requirement": "required",
+      "applies_to_types": ["msa", "vendor", "supplier", "service"],
+      "prohibited_patterns": [],
+      "severity": "high",
+      "guidance": "Every master agreement and vendor contract must contain an express liability cap.",
+      "finding_types": ["missing_limitation_of_liability", "missing_clause:limitation_of_liability"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "Without an express cap, local law may decide the limit. That result is hard to predict and can be much higher than the contract value.",
+      "mitigation_steps": [
+        "Add a Limitation of Liability clause to the agreement.",
+        "Tie the cap to the fees paid in the last 12 months.",
+        "List the allowed carve-outs and keep them narrow.",
+        "Ask Legal to review the new clause before signature."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "Each party's aggregate liability under this Agreement shall not exceed the total fees paid or payable in the twelve (12) months before the event giving rise to the claim, except for fraud, wilful misconduct and infringement of intellectual property rights.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    },
+    {
+      "key": "P3",
+      "name": "Indemnity must be mutual",
+      "clause_category": "indemnification",
+      "requirement": "required",
+      "applies_to_types": ["msa", "vendor", "supplier"],
+      "prohibited_patterns": [],
+      "severity": "medium",
+      "guidance": "Prefer mutual indemnities limited to third-party claims and fault-based losses.",
+      "finding_types": ["broad_indemnification", "missing_clause:indemnification"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "A one-sided indemnity makes our company pay for losses caused by the other party. It can turn a normal claim into an unlimited cost.",
+      "mitigation_steps": [
+        "Limit the indemnity to third-party claims.",
+        "Tie the duty to losses caused by the indemnifying party's breach or negligence.",
+        "Offer the same indemnity in both directions.",
+        "Keep the indemnity subject to the liability cap."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "Each party shall indemnify and hold harmless the other party from third-party claims to the extent caused by the indemnifying party's breach of this Agreement or negligence, subject to the Limitation of Liability clause.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    },
+    {
+      "key": "P4",
+      "name": "Payment terms not longer than Net 45",
+      "clause_category": "payment_terms",
+      "requirement": "prohibited_terms",
+      "applies_to_types": [],
+      "prohibited_patterns": [
+        "\\bnet\\s*(?:4[6-9]|[5-9]\\d|\\d{3,})\\b",
+        "within\\s+(?:4[6-9]|[5-9]\\d)\\s+days"
+      ],
+      "severity": "medium",
+      "guidance": "Standard terms are Net 30 to Net 45. Longer terms need finance approval.",
+      "finding_types": ["missing_clause:payment_terms"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "Long payment periods tie up cash and delay revenue. They also make it harder to pay suppliers on time.",
+      "mitigation_steps": [
+        "Shorten the payment period to Net 30 or Net 45.",
+        "Add a late-payment fee or interest limit.",
+        "Split large payments into milestones tied to delivery.",
+        "Get Finance approval if a longer period is still needed."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "Invoices are payable within thirty (30) days of the invoice date. Late payments accrue interest at the lower of 1% per month or the maximum rate allowed by law.",
+          "disclaimer": "Draft, for legal review"
+        },
+        {
+          "text": "Fees are payable in milestones: 40% on signature, 40% on delivery and 20% on acceptance. Each invoice is payable within thirty (30) days.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    },
+    {
+      "key": "P5",
+      "name": "Auto-renewal needs a 60-day opt-out",
+      "clause_category": "auto_renewal",
+      "requirement": "prohibited_terms",
+      "applies_to_types": [],
+      "prohibited_patterns": [
+        "automatic(?:ally)?\\s+renew[^.]{0,160}?(?:ten|fifteen|twenty|thirty|forty[- ]?five|10|15|20|30|45)\\s*(?:\\(\\d{1,2}\\)\\s*)?days"
+      ],
+      "severity": "high",
+      "guidance": "Auto-renewal is acceptable only with at least 60 days' written opt-out notice.",
+      "finding_types": ["auto_renewal_short_notice"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "A short opt-out window makes it easy to miss the deadline. Then the contract renews for another full term without a new budget check.",
+      "mitigation_steps": [
+        "Extend the non-renewal notice period to at least 60 days.",
+        "Add a calendar reminder for the notice deadline.",
+        "Confirm that notice by email is allowed.",
+        "Record the renewal date in the obligation tracker."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "This Agreement renews automatically for successive twelve (12) month terms unless either party gives written notice of non-renewal at least sixty (60) days before the end of the current term.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    },
+    {
+      "key": "P6",
+      "name": "No unilateral termination for convenience",
+      "clause_category": "termination",
+      "requirement": "prohibited_terms",
+      "applies_to_types": [],
+      "prohibited_patterns": [
+        "\\b(?:may|can)\\s+terminate[^.]{0,80}(?:for convenience|at any time|without cause)\\b"
+      ],
+      "severity": "high",
+      "guidance": "Termination for convenience must be mutual, or carry a defined termination fee.",
+      "finding_types": ["unilateral_termination"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "The other party can stop the contract at any time. Our company may be left with sunk costs, idle staff or no service.",
+      "mitigation_steps": [
+        "Make the termination right mutual, or delete it.",
+        "Add a notice period of at least 30 days.",
+        "Add a termination fee that covers committed costs.",
+        "Limit termination for cause to material breach with a cure period."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "Either party may terminate this Agreement for convenience upon sixty (60) days' prior written notice. If the other party terminates for convenience, it shall pay for all work performed and non-cancellable commitments up to the effective date.",
+          "disclaimer": "Draft, for legal review"
+        },
+        {
+          "text": "Either party may terminate this Agreement for material breach upon thirty (30) days' written notice if the breach is not cured within that period.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    },
+    {
+      "key": "P7",
+      "name": "Data protection required for services and licences",
+      "clause_category": "data_protection",
+      "requirement": "required",
+      "applies_to_types": ["service", "license", "software"],
+      "prohibited_patterns": [],
+      "severity": "high",
+      "guidance": "Add a data processing addendum with GDPR/CCPA terms and 72-hour breach notification.",
+      "finding_types": ["missing_data_protection", "missing_clause:data_protection"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "Personal data without agreed terms can cause regulatory fines. A breach without a notice duty also delays our own response.",
+      "mitigation_steps": [
+        "Add a data processing addendum to the contract.",
+        "Include GDPR and CCPA duties.",
+        "Require breach notification within 72 hours.",
+        "List the allowed sub-processors and the security measures."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "The parties shall process personal data only as described in the Data Processing Addendum attached to this Agreement. The processor shall notify the controller of a personal data breach without undue delay and within seventy-two (72) hours after it becomes aware of the breach.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    },
+    {
+      "key": "P8",
+      "name": "No exclusive licence grant",
+      "clause_category": "intellectual_property",
+      "requirement": "prohibited_terms",
+      "applies_to_types": [],
+      "prohibited_patterns": [
+        "\\bexclusive\\s+(?:licen[cs]e|rights?)\\b",
+        "\\birrevocable\\b[^.]{0,60}\\bexclusive\\b"
+      ],
+      "severity": "medium",
+      "guidance": "Grant non-exclusive rights only; exclusivity requires a separate commercial case.",
+      "finding_types": ["exclusivity_without_compensation", "perpetual_license"],
+      "applies_to_company_roles": ["supplier", "service_provider", "customer", "purchaser"],
+      "business_impact": "An exclusive licence blocks our company from using the same asset or market elsewhere. It can remove future revenue options.",
+      "mitigation_steps": [
+        "Change the grant to non-exclusive.",
+        "If exclusivity is required, tie it to minimum volume or extra fees.",
+        "Set a fixed term and a clear territory for any exclusive right.",
+        "Add a right to end exclusivity if the minimum is not met."
+      ],
+      "alternative_wordings": [
+        {
+          "text": "The licensor grants the licensee a non-exclusive, non-transferable, worldwide licence to use the licensed materials for the term of this Agreement.",
+          "disclaimer": "Draft, for legal review"
+        }
+      ]
+    }
+  ]
+}
